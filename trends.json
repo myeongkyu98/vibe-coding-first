@@ -1,275 +1,239 @@
 {
-  "updatedAt": "2026-11-28T23:28:12.290Z",
+  "updatedAt": "2026-11-29T06:23:33.285Z",
   "summary": [
+    {
+      "category": "기타",
+      "count": 5
+    },
     {
       "category": "스포츠",
       "count": 3
     },
     {
-      "category": "기타",
-      "count": 3
-    },
-    {
       "category": "경제",
-      "count": 2
-    },
-    {
-      "category": "연예",
       "count": 1
     },
     {
-      "category": "IT·과학",
+      "category": "정치·사회",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "xrp 레저",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-11-28T21:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQC8SA-tWuUhJ8rZnV8hRRHbR-ZNSNct3u1dIPKIELWIGEsZ2plkMo7x71RBcA",
+      "keyword": "대치동 아파트 화재",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "startedAt": "2026-11-29T04:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuO5yhTB2xbcexjEfLBbdqExVT4sdwSTUvJl8B8c39MpGGI2z03VAZf1grLQ0",
       "category": "경제",
       "news": [
         {
-          "title": "XRP 레저 NFT 플랫폼, 런치패드 취약점·지갑 정보 공개",
-          "url": "https://www.tokenpost.kr/news/breaking/445889",
-          "source": "토큰포스트"
+          "title": "서울 대치동 아파트서 화재‥70대 부부 사망",
+          "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6869410_36967.html",
+          "source": "MBC 뉴스"
         },
         {
-          "title": "엑스알피(리플), 결제망 확대가 반등 이끌까…XRP 연말 투자심리 시험대",
-          "url": "http://www.jemin.com/news/articleView.html?idxno=848776",
-          "source": "제민일보"
-        },
-        {
-          "title": "XRP 원장 볼트 29표로 문턱 넘었지만…대출 제안은 한 표 모자라 28표에 멈췄다",
-          "url": "https://www.wikitree.co.kr/articles/1178506",
-          "source": "위키트리"
-        }
-      ]
-    },
-    {
-      "keyword": "real madrid vs deportivo alavés standings",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-11-28T22:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTkujRtwvwCSBvb4HhJ_ITYsPadMNUUWakFPrBL9MPXz8vDYXopTXqi_QP9VA",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought to end",
-          "url": "https://www.bbc.com/sport/football/live/cwdd12qdyrpmt",
-          "source": "BBC"
-        },
-        {
-          "title": "Jude Bellingham sent off for diving as Real Madrid slump to Alavés defeat",
-          "url": "https://www.espn.com/soccer/story/_/id/50625346/jude-bellingham-diving-real-madrid-alaves-defeat",
-          "source": "ESPN"
-        },
-        {
-          "title": "Immediate Reaction: Real Madrid 1-2 Deportivo Alavés",
-          "url": "https://www.managingmadrid.com/real-madrid-cf-la-liga/115955/immediate-reaction-real-madrid-1-2-deportivo-alaves",
-          "source": "Managing Madrid"
-        }
-      ]
-    },
-    {
-      "keyword": "1박 2일",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-11-28T22:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1DW2IyLW3De24_axYVUBhwQXaDN_6Rn8NlLjunfUgBegVxpOP2ObxQYT5gW8",
-      "category": "연예",
-      "news": [
-        {
-          "title": "김종민, ‘1박2일’ 방송 최초 입수 거부한 이유..“장난인 줄 알았다” (‘1박 2일’)",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/11/28/GJTDEODDGE3TOOBSMUYDEYRRGY/",
+          "title": "\"둘째 아들이 지적 장애\"… 대치동 아파트 화재로 70대 부모 사망",
+          "url": "https://www.chosun.com/national/national_general/2026/11/29/ZKM3FW2FIRAXVHBB2QTHST7J6Y/",
           "source": "조선일보"
         },
         {
-          "title": "이용진-딘딘-이기택 충격 분장에 ‘1박 2일’ 녹화 현장 발칵",
-          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/526357",
-          "source": "iMBC 연예"
-        },
-        {
-          "title": "김종민, ‘1박 2일’ 초창기 제작진 입수 제안 거부 왜?",
-          "url": "https://sports.donga.com/ent/article/all/20261128/135107907/1",
-          "source": "스포츠동아"
+          "title": "대치동 아파트 불로 노부부 사망...인천 선박 충돌",
+          "url": "https://www.ytn.co.kr/_ln/0103_202611291359215859",
+          "source": "YTN"
         }
       ]
     },
     {
-      "keyword": "별자리",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-11-28T21:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyUru7S4grfxhfvYCTPblZfRzDhPYRJ9vo5SR7IbqVCZ_Rah5gGs0aUV1_t5o",
-      "category": "기타",
+      "keyword": "손흥민",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "startedAt": "2026-11-29T03:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLV1iLR3bCXqG-msCBpGMNf2jLO70V5UO-QXXfdQvyJ6PwGN_NIqNQcYyWLbk",
+      "category": "스포츠",
       "news": [
         {
-          "title": "[오늘의 운세] 2026년 11월 28일 띠별 운세",
-          "url": "https://www.ytn.co.kr/_ln/0121_202611280000000001",
-          "source": "YTN"
+          "title": "‘우리가 알던 손’ 2골 터트린 손흥민, 벼랑 끝 LAFC 구했다",
+          "url": "https://www.chosun.com/sports/world-football/2026/11/29/QQU76U7IENFZLIWIRMGGXW6OBI/",
+          "source": "조선일보"
         },
         {
-          "title": "[오늘의 운세] 11월 29일 일요일 (음력 10월 21일) 띠별 운세",
-          "url": "https://www.kyeonggi.com/article/20261116580456",
+          "title": "'손흥민 멀티골' LAFC, 세인트루이스 4-1 완파…PO 3차전으로",
+          "url": "https://www.kyeonggi.com/article/20261129580183",
           "source": "경기일보"
         },
         {
-          "title": "[카드뉴스로 읽는 오늘의 운세] 11월 28일(토요일) 춘강 구박사가 알려주는 생년월일 금전운은?",
-          "url": "https://m.joongdo.co.kr/view.php?key=20261128010007893",
-          "source": "중도일보"
-        }
-      ]
-    },
-    {
-      "keyword": "신발",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-11-28T21:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQus_qhJsiCbPwjvwdIY3jKss9k9VdxqNji8vgm482EzU6oA1HNSh1OZXV6Rqs",
-      "category": "기타",
-      "news": [
-        {
-          "title": "지하철 의자에 신발 신고 발 올린 아이…옆자리 엄마는 통화 중",
-          "url": "https://www.donga.com/news/Society/article/all/20261128/135107350/2",
-          "source": "동아일보"
-        },
-        {
-          "title": "주변 비었는데 임산부석서 고성 통화…발 올린 아이 방치",
-          "url": "https://www.newsis.com/view/NISX20261127_0003885662",
-          "source": "뉴시스"
-        },
-        {
-          "title": "아이는 좌석에 신발, 엄마는 임산부석…지하철 '민폐 모자' - 머니투데이",
-          "url": "https://www.mt.co.kr/society/2026/11/27/2026112719283293583",
+          "title": "기대 득점 0.60으로 두 골 뽑아낸 손흥민의 미친 결정력...정상빈보다 볼 터치 단 2회 많았는데 결과는 극과 극, LAFC 4-1 대승 - 머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/11/29/202611291234770872O",
           "source": "머니투데이"
         }
       ]
     },
     {
-      "keyword": "건설업",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-11-28T21:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShREGuqYhkKrDayZq1YKRsxzFNwLkr5NmQK1h9tpt5r0FT5XUJgGByl07I_qo",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "“중처법 걱정말고, 저한테 맡기세요”…건설현장 누비는 ‘피지컬 AI’ 살펴보니",
-          "url": "https://www.mk.co.kr/news/realestate/12220807",
-          "source": "매일경제"
-        },
-        {
-          "title": "\"AI로 건설현장 혁신\"… 현대건설, '스마트건설 챌린지' 3개 분야 수상 - 머니투데이",
-          "url": "https://www.mt.co.kr/estate/2026/11/27/2026112711330489547",
-          "source": "머니투데이"
-        },
-        {
-          "title": "KCC, 자율주행 도장로봇으로 스마트건설 챌린지 1위…국토부 장관상 수상",
-          "url": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005971343",
-          "source": "매일경제TV"
-        }
-      ]
-    },
-    {
-      "keyword": "강릉시",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-11-28T21:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7jU92JeB_C6F75essNllIAQJ2_BSSOWwCiaAXUS_ZnjiCiqP9eINyuKe6B84",
-      "category": "경제",
-      "news": [
-        {
-          "title": "김치에 버무린 온정으로 따듯한 겨울…금천, 김장 나눔 행사",
-          "url": "https://go.seoul.co.kr/news/newsView.php?id=20261127500178",
-          "source": "서울Pn"
-        },
-        {
-          "title": "농정원·NH농협은행 세종본부, 지역 7개 기관과 김장 나눔",
-          "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72187",
-          "source": "한국영농신문"
-        },
-        {
-          "title": "청학1동 해돋이마을협의회, 「이웃사랑 김장 나눔 행사」 개최",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261127.99099008914",
-          "source": "국제신문"
-        }
-      ]
-    },
-    {
-      "keyword": "реал мадрид – алавес",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-11-28T21:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzDajRFe6B6EfGKB3IcjN-yGBs_LJHNxbIduCf20var_e04k_5UUgyUGFTRIo",
-      "category": "기타",
-      "news": [
-        {
-          "title": "«Реал» проиграл «Алавесу» в матче Ла Лиги, Беллингема удалили после видеопросмотра",
-          "url": "https://news.sportbox.ru/Vidy_sporta/Futbol/Evropejskie_chempionaty/Ispaniya/spbnews_NI2390674_Real_proigral_Alavesu_v_matche_La_Ligi_Bellingema_udalili_posle_videoprosmotra",
-          "source": "Sportbox"
-        },
-        {
-          "title": "Реал Мадрид — Алавес: прогноз (кэф 2.07) и составы команд 28 ноября 2026",
-          "url": "https://stavka.tv/matches/soccer/28-11-2026-real-madrid-deportivo-alaves",
-          "source": "Ставка ТВ"
-        },
-        {
-          "title": "«Турборежим и мучения». Григорян — о разнице между «Реалом» и «Барселоной»",
-          "url": "https://matchtv.ru/football/matchtvnews_NI2390676_Turborezhim_i_muchenija_Grigoran__o_raznice_mezhdu_Realom_i_Barselonoj",
-          "source": "Матч ТВ"
-        }
-      ]
-    },
-    {
-      "keyword": "real madrid đấu với alavés",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-11-28T21:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSotnttylAdCMXMik166KLvionl-MLzAyP9Hn1aCTzj1k4qnGkWA_IiVQpDuE",
+      "keyword": "울산 대 전북",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-11-29T04:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsaQYfRML33b_EIwUIddDlsTnEWgT0P9qTL82BDIdev6sGJIZOTHF3gBVOesg",
       "category": "스포츠",
       "news": [
         {
-          "title": "Video bóng đá Real Madrid - Alaves: Thẻ đỏ & kịch bản khó tin (La Liga)",
-          "url": "https://www.24h.com.vn/bong-da/video-bong-da-real-madrid-alaves-kich-ban-kho-tin-tren-bernabeu-la-liga-c48a1814904.html",
-          "source": "Tin tức 24h"
-        },
-        {
-          "title": "TRỰC TIẾPTrực tiếp Real Madrid vs Alaves: Hết hiệp 1, Alaves dẫn 1-0",
-          "url": "https://twaslnews1.twaslnews.com/8458070/",
-          "source": "شبكة تواصل الإخبارية"
-        },
-        {
-          "title": "Mourinho dè chừng Alaves nhưng đặt mục tiêu 3 điểm cho Real",
-          "url": "https://bongda.com.vn/mourinho-de-chung-alaves-nhung-dat-muc-tieu-3-diem-cho-real-d856640.html",
-          "source": "bongda.com.vn"
-        }
-      ]
-    },
-    {
-      "keyword": "신인감독 김연경 2",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-11-28T21:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGrDgTiPhCWh8x1JVS0gH84osGjn5egqs_1xYdMg--gH-3K9yEuIszi-xI-DA",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "김연경, 베트남 최강팀과 정면승부…황연주 “어떻게든 잡고 가겠다”(‘신인감독2’)",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/11/28/MVTGMMZXGJTGMNRQGQ4WMZJVMM/",
+          "title": "'3연패' 정정용 감독의 각오 \"우리에게 이날 경기는 생존이자 전쟁!\"[현장 인터뷰]",
+          "url": "https://www.chosun.com/sports/football/2026/11/29/GFSDKOJTMM4WINZVMEZTQMBYMI/",
           "source": "조선일보"
         },
         {
-          "title": "195㎝ 장신 앞세운 베트남 최강팀…'신인감독' 김연경 꺼낸 승부수는",
-          "url": "https://www.news1.kr/entertain/broadcast-tv/6369051",
+          "title": "굿바이 레전드! 'K리그 402경기·월드컵 출전 2회' 이용, 데뷔팀 울산서 마지막 인사...29일 '현대가 더비'서 은퇴식 - 머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/11/28/202611281140777597O",
+          "source": "머니투데이"
+        },
+        {
+          "title": "울산·전북서 뛴 '레전드' 이용, 29일 '현대가더비'서 은퇴식",
+          "url": "https://www.newsis.com/view/NISX20261128_0003887078",
+          "source": "뉴시스"
+        }
+      ]
+    },
+    {
+      "keyword": "수원fc 대 충북청주",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-11-29T05:00:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
+    },
+    {
+      "keyword": "박치국",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-11-29T04:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsPFYdrJhL1m983-DlWlZwRVbvS_6kS9ILv5QpMxuBwxzeHuuWdiGMtG8U2ck",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "두산 양의지 “팀에 남을 생각 99%…유종의 미 거두고 싶어”",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725152",
+          "source": "KBS 뉴스"
+        },
+        {
+          "title": "\"韓 야구에 지면, 일본은 수치스러울 정도 '인프라 격차' 좁히기 전에 상대전적 논할 가치도 없다\" 박찬호 충격 소신 발언 [잠실 현장] - 머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/11/29/2026112813021891637",
+          "source": "머니투데이"
+        },
+        {
+          "title": "두산, 잠실 고별행사‥'팬들과 마지막 추억을'",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869355_37004.html",
+          "source": "MBC 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "오윤아",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-11-29T04:50:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": [
+        {
+          "title": "오윤아, 4살 연하 남편과 발리서 웨딩 촬영... 손 꼭 잡고 ‘신혼’이네",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/11/27/GA3TIYRRGRRTIYRVMM3DGZJXMU/",
+          "source": "조선일보"
+        },
+        {
+          "title": "'재혼' 오윤아, 4세 연하 남편에 꿀 뚝뚝…큰 키·듬직 어깨 '훈훈 피지컬'",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6369055",
           "source": "뉴스1"
         },
         {
-          "title": "“지면 너무 억울할 것 같아” 황연주, 승리 향한 의지 활활 (신인감독 김연경2)",
-          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/526304",
-          "source": "iMBC 연예"
+          "title": "오윤아, 발리 웨딩드레스 자태 눈길…몸매 관리 비결은 '단백질'",
+          "url": "https://www.newsis.com/view/NISX20261128_0003887149",
+          "source": "뉴시스"
+        }
+      ]
+    },
+    {
+      "keyword": "노로바이러스",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-11-29T04:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIx-yinkiLHfqkRecGlGbEP4hXUh_52BHBKRRmmwctECDFb-H9fsTIhYCAlY4",
+      "category": "기타",
+      "news": [
+        {
+          "title": "“러시안 ‘굴’렛” 굴 먹고 노로바이러스로 고생…취약한 혈액형은 따로 있다",
+          "url": "https://www.khan.co.kr/article/202611291100001",
+          "source": "경향신문"
+        },
+        {
+          "title": "노로바이러스 검출률 상승…개인 위생 주의",
+          "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8724393",
+          "source": "KBS 뉴스"
+        },
+        {
+          "title": "추울 때 먹어야 제맛이라더니 “화장실 들락날락”...3주 새 환자 52% 급증한 ‘이 병’ [헬시타임]",
+          "url": "https://www.sedaily.com/article/20120097",
+          "source": "서울경제"
+        }
+      ]
+    },
+    {
+      "keyword": "박성웅",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-11-29T05:00:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
+    },
+    {
+      "keyword": "김용범",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-11-29T04:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROn-A4isT47T3yoaEvb0RRifdRUszMQiRG0WeYsQ445i8Nlo66BO-J3jA5b7E",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "이 대통령, 자본시장 대전환위 민관 공동위원장안에 “단박에 NO”",
+          "url": "https://www.khan.co.kr/article/202611291125001",
+          "source": "경향신문"
+        },
+        {
+          "title": "李대통령, 자본시장대전환위 공동위원장안 거절…\"김용범 원톱\"",
+          "url": "https://www.mt.co.kr/politics/2026/11/29/2026112914014138709",
+          "source": "머니투데이"
+        },
+        {
+          "title": "임광현 \"대통령, 자본시장위 민간위원 '원톱'·직보 지시\"",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/6869396_36911.html",
+          "source": "MBC 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "hardik pandya",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-11-29T04:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTK6TY_gtVER2Sf36Rwg9_2xbb1HawN8R7dunGyLbt0OiOrfi7quOc3zQQAlsk",
+      "category": "기타",
+      "news": [
+        {
+          "title": "Suryakumar Yadav Sends One-Line Message To MI Fans After Rohit Sharma's Appointment As Captain For IPL 2027",
+          "url": "https://sports.ndtv.com/ipl-2027/suryakumar-yadav-sends-one-line-message-to-mi-fans-after-rohit-sharmas-appointment-as-captain-for-ipl-2027-12386805",
+          "source": "NDTV Sports"
+        },
+        {
+          "title": "Top five oldest captains in IPL history ft. MS Dhoni",
+          "url": "https://khelnow.com/cricket/five-oldest-captains-ipl-history-ft-ms-dhoni",
+          "source": "Khel Now"
+        },
+        {
+          "title": "Mumbai Indians hand captaincy back to Rohit Sharma after three-year gap",
+          "url": "https://sports.yahoo.com/cricket/articles/mumbai-indians-hand-captaincy-back-064700646.html",
+          "source": "Yahoo Sports"
         }
       ]
     }
