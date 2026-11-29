@@ -1,233 +1,233 @@
 {
-  "updatedAt": "2026-11-29T16:04:23.979Z",
+  "updatedAt": "2026-11-29T22:38:15.655Z",
   "summary": [
     {
       "category": "스포츠",
-      "count": 5
+      "count": 4
+    },
+    {
+      "category": "경제",
+      "count": 2
     },
     {
       "category": "기타",
       "count": 2
     },
     {
-      "category": "연예",
+      "category": "생활·날씨",
       "count": 1
     },
     {
       "category": "정치·사회",
       "count": 1
-    },
-    {
-      "category": "IT·과학",
-      "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "토트넘",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-11-29T13:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD00vHPcLIyBELNqMDaM26nYZz5-qHCVvWlZfWpO75dni2d3vC7XEtYMbVoeA",
+      "keyword": "투수",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-11-29T21:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQK-8BrKviquMr3qlazQVz5c347NoVj_0f6Skrx1JZJpGhXCh9qWkCq9mAmNPU",
       "category": "스포츠",
       "news": [
         {
-          "title": "'손흥민 은혜' 입은 토트넘 충격! 매년 1000억 벌어줬는데 파급력 여전…계속되는 수익 \"팬들은 쏘니 절대 잊지 못할 것\"",
-          "url": "https://www.sportschosun.com/football/2026-11-29/202611290100177870016456",
-          "source": "스포츠조선"
-        },
-        {
-          "title": "\"내가 함께 뛴 최고의 선수? 쏘니\" 토트넘 주장 후배, 망설임도 없었다...\"모두가 봤을 것, 손흥민은 정말 좋은 선수\" - 머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/11/27/202611262310771406O",
-          "source": "머니투데이"
-        },
-        {
-          "title": "손흥민 ‘70m 단독 돌파 골’ 완벽하게 재현한 ‘토트넘 에이스’ 여전한 쏘니 사랑 “SON, 내가 함께 뛴 선...",
-          "url": "https://sports.khan.co.kr/article/202611270808003",
-          "source": "스포츠경향"
-        }
-      ]
-    },
-    {
-      "keyword": "채권",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-11-29T13:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQthdCTEiGjbekU160s92a6awcGQVO1FIVP0jMiaJrZxmJ40FAUpKmtMkBl4Gs",
-      "category": "기타",
-      "news": [
-        {
-          "title": "건설매출 작년 7.3% 감소…매출채권 회수기간 5년째 증가",
-          "url": "https://www.yna.co.kr/view/AKR20261129033500003",
+          "title": "MLB 메츠, 스쿠벌 이어 베시아까지 3년 3천900만달러 영입",
+          "url": "https://www.yna.co.kr/view/AKR20261129016100007",
           "source": "연합뉴스"
         },
         {
-          "title": "건설업 매출 10년 만에 최저치…공사대금 회수도 역대 최장",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01797446645650640",
-          "source": "마켓인"
+          "title": "다저스 왜 이렇게 조용하지? 스쿠발도 빼앗겼는데…사라진 FA 큰손, 마이너리그 시장만 바라본다",
+          "url": "https://www.chosun.com/sports/world-baseball/2026/11/29/MUZDSOBXHBRGEOJWMVQTAMBVGA/",
+          "source": "조선일보"
         },
         {
-          "title": "원가율 낮췄지만 판관비는 증가…대형건설사, 비용 관리 '숙제'",
-          "url": "https://www.news1.kr/realestate/general/6367118",
-          "source": "뉴스1"
-        }
-      ]
-    },
-    {
-      "keyword": "크리스털 팰리스 대 헐 시티",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-11-29T13:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgmiLVs2wYwgpAciMNCZ-51rHNDfumnmW3AYoAaOogWqFb5Z9blhh1Fuq0ats",
-      "category": "기타",
-      "news": [
-        {
-          "title": "Premier League: Hull put three past Palace, Spurs, Newcastle and Bournemouth lead",
-          "url": "https://www.bbc.com/sport/football/live/ckjwex22n6qvt",
-          "source": "BBC"
-        },
-        {
-          "title": "Oli McBurnie heads Hull City 1-0 in front of Crystal Palace",
-          "url": "https://www.nbcsports.com/watch/watch/premier-league/oli-mcburnie-heads-hull-city-1-0-in-front-of-crystal-palace",
-          "source": "NBC Sports"
-        },
-        {
-          "title": "Crystal Palace 0-0 Hull City: LIVE Match Day Hub",
-          "url": "https://sports.yahoo.com/soccer/articles/crystal-palace-0-0-hull-140117044.html",
-          "source": "Yahoo Sports"
-        }
-      ]
-    },
-    {
-      "keyword": "deportivo vs barcelona",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-11-29T14:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP-7K3Nuq2aeYsW7yzfkGs6VWiCpfSyZhXpyP290NFU8FOInCAlYjRVmVXtdA",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Pronóstico Deportivo vs Barcelona: probabilidades, estadísticas, bajas y predicción IA",
-          "url": "https://www.si.com/es-us/pronostico-deportivo-vs-barcelona-probabilidades-estadisticas-bajas-y-prediccion-ia",
-          "source": "Sports Illustrated"
-        },
-        {
-          "title": "El Barça ya está en A Coruña para su partido contra el Depor",
-          "url": "https://www.sport.es/es/videos/barca/20261129/barca-coruna-partido-depor/136980397.shtml",
-          "source": "SPORT"
-        },
-        {
-          "title": "Lamine Yamal volvió a la titularidad en Barcelona tras descansar por Champions League",
-          "url": "https://es-us.noticias.yahoo.com/deportes/lamine-yamal-volvi%C3%B3-titularidad-barcelona-145900672.html",
-          "source": "Yahoo"
-        }
-      ]
-    },
-    {
-      "keyword": "100일의 거짓말 결말",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-11-29T14:00:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJZAa03TKphHOtajFfje0U_4VmFDd0WK-JVsRaKNSM4g1jzGbY6ikGDwrXkqQ",
-      "category": "연예",
-      "news": [
-        {
-          "title": "‘100일의 거짓말’ 오늘 종영…김유정·박진영, 경성역서 마지막 작전",
-          "url": "https://www.mk.co.kr/news/broadcasting-service/12220915",
-          "source": "매일경제"
-        },
-        {
-          "title": "'100일의 거짓말' 최종회 앞두고..시청률 한 자릿수로 '뚝' [종합] - 머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/11/29/2026112909207266215",
-          "source": "머니투데이"
-        },
-        {
-          "title": "송지효, 본업 배우 맞네…특별출연 그 이상의 존재감 (100일의 거짓말)",
-          "url": "https://sports.donga.com/ent/article/all/20261129/135110947/1",
+          "title": "‘메츠가 부르면 가야지’ 코헨의 ‘Show me the money’ 또 1조 원 쐈다",
+          "url": "https://sports.donga.com/sports/article/all/20261130/135112268/1",
           "source": "스포츠동아"
         }
       ]
     },
     {
-      "keyword": "프리미어리그 순위",
+      "keyword": "앨리스 황",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-11-29T14:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvaJ1bZX1hE13KbjnoNiAzIYJ3M6qXzKaAM5KredyuYeDrhLjTNnwoT-CgqDA",
-      "category": "스포츠",
+      "startedAt": "2026-11-29T21:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQObcC--PV1_PlKpPVBXbaXNKGM2CRILcf3NF535mJL_c7W-vKFUxkDsRmovC8",
+      "category": "경제",
       "news": [
         {
-          "title": "마레스카, \"우리는 발전과 미래를 만드는 데 집중하고 있다\"",
-          "url": "https://kr.mancity.com/news/mens/enzo-maresca-arsenal-manchester-city-manager-preview-63931398",
-          "source": "Manchester City FC"
+          "title": "“中스파이 아니라며”…앨리스 황 데이터센터서 ‘젠슨황 비밀병기’ 발견",
+          "url": "https://www.mk.co.kr/news/world/12221217",
+          "source": "매일경제"
         },
         {
-          "title": "“우리는 아직 그 수준에 도달하지 못했다”…우승도 성에 차지 않는 아르테타, 맨시티의 ‘승점 100’ 기록에 도...",
-          "url": "https://sports.khan.co.kr/article/202611280937003",
-          "source": "스포츠경향"
+          "title": "백악관 \"첨단 반도체 中유입 확인시 수출통제 강화\"",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01266086645650968",
+          "source": "마켓인"
         },
         {
-          "title": "5연속 무승→경기장에서 분노 폭발! 부쩍 화 많아진 홀란드 감싼 마레스카 감독, \"지면 화나는 건 당연한 일\"",
-          "url": "https://yourfield.nexon.com/today/view/2025052909553739381?type=all",
-          "source": "Your Field"
+          "title": "\"GPU 우회반출 증거 없다\"던 젠슨 황... 중국서 'GB300' 발견",
+          "url": "https://zdnet.co.kr/view/?no=20261129025205",
+          "source": "지디넷코리아"
         }
       ]
     },
     {
-      "keyword": "프리미어리그 경기",
+      "keyword": "화장실",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-11-29T14:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0dm6oymCvdV8YhRLZu6X1JUJu-nkn6ABNMDJueaVrfQSBXP850B5GHErY90I",
-      "category": "스포츠",
+      "startedAt": "2026-11-29T21:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpqQz6q7biPz_a39nsH1dsbSmBxGvLDUhpwMqdZp2jP0rhs_GDaCznSGXfw5Y",
+      "category": "기타",
       "news": [
         {
-          "title": "호앙 안 지아 라이, 맨체스터 유나이티드, 레알 마드리드 경기를 어디서 생중계로 볼 수 있나요?",
-          "url": "https://www.vietnam.vn/ko/xem-truc-tiep-hoang-anh-gia-lai-man-united-va-real-madrid-tren-kenh-nao",
-          "source": "Vietnam.vn"
+          "title": "\"고약한 유행\"… 휴지 뭉치로 '탕탕' 초토화된 놀이터 화장실 [어떻게 생각하세요]",
+          "url": "https://www.fnnews.com/news/202611270842566921",
+          "source": "파이낸셜뉴스"
         },
         {
-          "title": "11월 29일 오늘 축구 경기 일정: 프리미어 리그, 라리가, 세리에 A, V리그",
-          "url": "https://www.vietnam.vn/ko/lich-thi-dau-bong-da-hom-nay-29-11-ngoai-hang-anh-la-liga-serie-a-va-v-league",
-          "source": "Vietnam.vn"
+          "title": "“이게 장난으로 보이냐”…화장실 갔다가 분노, 요즘 아이들 사이에 유행?",
+          "url": "https://www.mk.co.kr/news/society/12220902",
+          "source": "매일경제"
         },
         {
-          "title": "유럽 ​​축구 경기 일정: 맨체스터 유나이티드, 레알 마드리드, 파리 생제르맹 경기 개최.",
-          "url": "https://www.vietnam.vn/ko/lich-truc-tiep-bong-da-chau-au-man-united-real-madrid-psg-thi-dau",
-          "source": "Vietnam.vn"
+          "title": "‘폭행 소리인가?’ 달려갔더니…젖은 휴지로 화장실 테러한 학생들",
+          "url": "https://www.koreadaily.com/article/20261129140638922",
+          "source": "미주중앙일보"
         }
       ]
     },
     {
-      "keyword": "sunderland vs spurs",
+      "keyword": "이승우",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-11-29T14:10:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2RcLOsrci32Wm10inKjZJN9bwFVxq7mw7EppBUFRS_PwiKAU4-6Tf8KLmpK8",
+      "startedAt": "2026-11-29T21:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsqqzefDcR39P6Wl7MZBfM06AuepIONeA2kXXdF4oK052KSzbHUcUMOMqQ9y4",
       "category": "스포츠",
       "news": [
         {
-          "title": "Tottenham predicted team vs Sunderland - Williams-Barnett, Bentancur and Maddison decisions made",
-          "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-predicted-team-vs-sunderland-34981716",
-          "source": "Football London"
+          "title": "박문성, 이승우 '멱살 잡기'에 쓴소리…\"쉴드 안 된다\"",
+          "url": "https://www.newsis.com/view/NISX20261129_0003887378",
+          "source": "뉴시스"
         },
         {
-          "title": "Licensable picture: Premier League - Sunderland v Tottenham Hotspur",
-          "url": "https://www.reutersconnect.com/item/premier-league-sunderland-v-tottenham-hotspur/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQwWkxSWjc",
-          "source": "Reuters Connect"
+          "title": "격차 이 정도로 커졌나···‘5전 전패에 0골 11실점’ 일본 원정서 ‘벽 느꼈다’ 망신 당한 K리그",
+          "url": "https://www.khan.co.kr/article/202611261438001",
+          "source": "경향신문"
         },
         {
-          "title": "Le Bris on player illness, Danso form and Premier League focus",
-          "url": "https://sports.yahoo.com/soccer/articles/le-bris-player-illness-danso-143352961.html",
-          "source": "Yahoo Sports"
+          "title": "\"이승우 멱살잡이 용납 못 해! 레드카드 받아야 했다\" 일본 팬들 맹비난…마쓰모토 태클은 정당하다고 주장",
+          "url": "https://www.chosun.com/sports/football/2026/11/28/MI4DOYRUMQZGCYLCGE3TOZJYGA/",
+          "source": "조선일보"
         }
       ]
     },
     {
-      "keyword": "불교",
+      "keyword": "치어리더",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-11-29T13:50:00.000Z",
+      "startedAt": "2026-11-29T21:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl0jk3A6y4bye0X-JBsxvWhdcrlTZ83flAmlisZO4BeEyGEwXXUmB7haDC4B4",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "막판 대역전! 박성한·안지현, 스포츠서울 ‘올해의 상’ 인기상 주인공",
+          "url": "https://www.sportsseoul.com/news/read/1652827",
+          "source": "스포츠서울"
+        },
+        {
+          "title": "'2026 팔색미인 치어리더 스타 대상', 사직구장 특유의 응원 열기를 이어간 롯데 치어리더단",
+          "url": "https://www.osen.co.kr/article/G1112915405",
+          "source": "OSEN"
+        },
+        {
+          "title": "'2026 팔색미인 치어리더 스타 대상', 우승을 함께한 '엘도라도' 삼성 치어리더들 - 머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/11/29/202611281410778675O",
+          "source": "머니투데이"
+        }
+      ]
+    },
+    {
+      "keyword": "가스 터빈",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-11-29T20:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFV1Bvh5lH8ufsP-590Mhnb32YYh0uzZc4Ltg8Ehcr74lfo8jjbF9lYW0sIfI",
+      "category": "경제",
+      "news": [
+        {
+          "title": "\"5년 뒤에도 AI 연산 공급난\"…AIDC가 한국의 새 성장동력 될까",
+          "url": "https://www.yna.co.kr/view/AKR20261127085200017",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "[알림]'AI인프라' 포럼 12월8일 개최…\"AI 강국 도약 해법 논한다\" - 머니투데이",
+          "url": "https://www.mt.co.kr/index.php/tech/2026/11/30/2026111515214782976",
+          "source": "머니투데이"
+        },
+        {
+          "title": "AI 전력戰 격화…가스터빈 지난달 美수출 6500만弗 찍었다",
+          "url": "https://www.hankyung.com/article/2026112972701",
+          "source": "한국경제"
+        }
+      ]
+    },
+    {
+      "keyword": "como vs juventus",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-11-29T21:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzjpjBMtX1EMZYiJLeUJQXZlI9qebmCRS43cRb6eX3kuzfaqAk6jGNvMDbquQ",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Holo Muani se hizo expulsar comenzando el duelo",
+          "url": "https://fdpradio.com/holo-muani-se-hizo-expulsar-comenzando-el-duelo/",
+          "source": "FDP Radio"
+        },
+        {
+          "title": "Cesc Fàbregas: sus jóvenes sueñan con City o Juventus",
+          "url": "https://www.tufutbolero.com/novedades/cesc-fabregas-sus-jovenes-suenan-con-city-o-juventus-c30434",
+          "source": "Tu Futbolero"
+        },
+        {
+          "title": "¡Gol de Tasos Douvikas! Como aprovecha un rebote y aumenta su ventaja ante Juventus",
+          "url": "https://www.telemundo.com/deportes/serie-a/video/gol-de-tasos-douvikas-como-aprovecha-un-rebote-y-aumenta-su-ventaja-ante-juventus-tmvo13249412",
+          "source": "Telemundo"
+        }
+      ]
+    },
+    {
+      "keyword": "비행기",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-11-29T21:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtCriD14RKTQ-ZPNKI0fCjjR8LMHWmadwerEkKuI_1N6-xEaAoztllLKng_88",
+      "category": "생활·날씨",
+      "news": [
+        {
+          "title": "\"착륙 중단!\"‥12년 만의 LA 강진에 착륙 직전 비행기 기수 올려",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869491_37004.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "[쇼츠] \"델타 1972, 고어라운드!\"…5.0 지진에 긴박했던 LA공항",
+          "url": "https://www.yna.co.kr/view/AKR20261129040900704",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "美 LA에서 강진 발생…착륙하던 비행기까지 다급히 재이륙 [지금이뉴스]",
+          "url": "https://www.ytn.co.kr/_ln/0545_202611291010406977",
+          "source": "YTN"
+        }
+      ]
+    },
+    {
+      "keyword": "명진",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-11-29T21:00:00.000Z",
       "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3-iPxX5EQ9yWfpbYfnt0smwZKscwP4dhfEjr6_HzT4GgXOIsLi7kyKQS858A",
       "category": "정치·사회",
       "news": [
@@ -238,7 +238,7 @@
         },
         {
           "title": "정부, 고 명진스님에 무궁화장 추서…“불교 신뢰 높이는 데 이바지”",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725366",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725366",
           "source": "KBS 뉴스"
         },
         {
@@ -249,27 +249,27 @@
       ]
     },
     {
-      "keyword": "rsa",
+      "keyword": "러시아",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-11-29T14:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTltr61kfrsMWdvhbSiEWW6QHg-mYZEEc9Wk6fpOwSFJy-QJ9Ee1Df80Pq-lFo",
-      "category": "IT·과학",
+      "startedAt": "2026-11-29T21:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTstlrbkDJQ6MBfkXb-vqJbNtdbP_OPnw62tV6IACUOoLgMhBc6Bv8JGrZhCRc",
+      "category": "기타",
       "news": [
         {
-          "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-          "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-          "source": "The Guardian"
+          "title": "푸틴 “우크라는 러시아 땅”에… 최측근의 반론[지금, 이 사람]",
+          "url": "https://www.donga.com/news/Inter/article/all/20261129/135111653/2",
+          "source": "동아일보"
         },
         {
-          "title": "Can AI crack encryption?",
-          "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
-          "source": "Financial Times"
+          "title": "루카셴코, 푸틴에 이례적 반론‥\"푸틴 논리면 러시아는 몽골땅?\"",
+          "url": "https://imnews.imbc.com/news/2026/world/article/6869311_36925.html",
+          "source": "MBC 뉴스"
         },
         {
-          "title": "AI on brink of making online security useless, mathematicians fear",
-          "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-          "source": "The Times"
+          "title": "“우크라가 러시아 땅이면 러시아는 몽골 땅”…푸틴 역사관에 허찌른 최측근",
+          "url": "https://www.munhwa.com/article/11634769",
+          "source": "문화일보"
         }
       ]
     }
