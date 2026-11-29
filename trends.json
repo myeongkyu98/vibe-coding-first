@@ -1,239 +1,275 @@
 {
-  "updatedAt": "2026-11-29T06:23:33.285Z",
+  "updatedAt": "2026-11-29T16:04:23.979Z",
   "summary": [
     {
-      "category": "기타",
+      "category": "스포츠",
       "count": 5
     },
     {
-      "category": "스포츠",
-      "count": 3
+      "category": "기타",
+      "count": 2
     },
     {
-      "category": "경제",
+      "category": "연예",
       "count": 1
     },
     {
       "category": "정치·사회",
+      "count": 1
+    },
+    {
+      "category": "IT·과학",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "대치동 아파트 화재",
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "startedAt": "2026-11-29T04:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuO5yhTB2xbcexjEfLBbdqExVT4sdwSTUvJl8B8c39MpGGI2z03VAZf1grLQ0",
-      "category": "경제",
-      "news": [
-        {
-          "title": "서울 대치동 아파트서 화재‥70대 부부 사망",
-          "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6869410_36967.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "\"둘째 아들이 지적 장애\"… 대치동 아파트 화재로 70대 부모 사망",
-          "url": "https://www.chosun.com/national/national_general/2026/11/29/ZKM3FW2FIRAXVHBB2QTHST7J6Y/",
-          "source": "조선일보"
-        },
-        {
-          "title": "대치동 아파트 불로 노부부 사망...인천 선박 충돌",
-          "url": "https://www.ytn.co.kr/_ln/0103_202611291359215859",
-          "source": "YTN"
-        }
-      ]
-    },
-    {
-      "keyword": "손흥민",
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "startedAt": "2026-11-29T03:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLV1iLR3bCXqG-msCBpGMNf2jLO70V5UO-QXXfdQvyJ6PwGN_NIqNQcYyWLbk",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "‘우리가 알던 손’ 2골 터트린 손흥민, 벼랑 끝 LAFC 구했다",
-          "url": "https://www.chosun.com/sports/world-football/2026/11/29/QQU76U7IENFZLIWIRMGGXW6OBI/",
-          "source": "조선일보"
-        },
-        {
-          "title": "'손흥민 멀티골' LAFC, 세인트루이스 4-1 완파…PO 3차전으로",
-          "url": "https://www.kyeonggi.com/article/20261129580183",
-          "source": "경기일보"
-        },
-        {
-          "title": "기대 득점 0.60으로 두 골 뽑아낸 손흥민의 미친 결정력...정상빈보다 볼 터치 단 2회 많았는데 결과는 극과 극, LAFC 4-1 대승 - 머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/11/29/202611291234770872O",
-          "source": "머니투데이"
-        }
-      ]
-    },
-    {
-      "keyword": "울산 대 전북",
+      "keyword": "토트넘",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-11-29T04:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsaQYfRML33b_EIwUIddDlsTnEWgT0P9qTL82BDIdev6sGJIZOTHF3gBVOesg",
+      "startedAt": "2026-11-29T13:50:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD00vHPcLIyBELNqMDaM26nYZz5-qHCVvWlZfWpO75dni2d3vC7XEtYMbVoeA",
       "category": "스포츠",
       "news": [
         {
-          "title": "'3연패' 정정용 감독의 각오 \"우리에게 이날 경기는 생존이자 전쟁!\"[현장 인터뷰]",
-          "url": "https://www.chosun.com/sports/football/2026/11/29/GFSDKOJTMM4WINZVMEZTQMBYMI/",
-          "source": "조선일보"
+          "title": "'손흥민 은혜' 입은 토트넘 충격! 매년 1000억 벌어줬는데 파급력 여전…계속되는 수익 \"팬들은 쏘니 절대 잊지 못할 것\"",
+          "url": "https://www.sportschosun.com/football/2026-11-29/202611290100177870016456",
+          "source": "스포츠조선"
         },
         {
-          "title": "굿바이 레전드! 'K리그 402경기·월드컵 출전 2회' 이용, 데뷔팀 울산서 마지막 인사...29일 '현대가 더비'서 은퇴식 - 머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/11/28/202611281140777597O",
+          "title": "\"내가 함께 뛴 최고의 선수? 쏘니\" 토트넘 주장 후배, 망설임도 없었다...\"모두가 봤을 것, 손흥민은 정말 좋은 선수\" - 머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/11/27/202611262310771406O",
           "source": "머니투데이"
         },
         {
-          "title": "울산·전북서 뛴 '레전드' 이용, 29일 '현대가더비'서 은퇴식",
-          "url": "https://www.newsis.com/view/NISX20261128_0003887078",
-          "source": "뉴시스"
+          "title": "손흥민 ‘70m 단독 돌파 골’ 완벽하게 재현한 ‘토트넘 에이스’ 여전한 쏘니 사랑 “SON, 내가 함께 뛴 선...",
+          "url": "https://sports.khan.co.kr/article/202611270808003",
+          "source": "스포츠경향"
         }
       ]
     },
     {
-      "keyword": "수원fc 대 충북청주",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-11-29T05:00:00.000Z",
-      "picture": "",
-      "category": "기타",
-      "news": []
-    },
-    {
-      "keyword": "박치국",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-11-29T04:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsPFYdrJhL1m983-DlWlZwRVbvS_6kS9ILv5QpMxuBwxzeHuuWdiGMtG8U2ck",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "두산 양의지 “팀에 남을 생각 99%…유종의 미 거두고 싶어”",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725152",
-          "source": "KBS 뉴스"
-        },
-        {
-          "title": "\"韓 야구에 지면, 일본은 수치스러울 정도 '인프라 격차' 좁히기 전에 상대전적 논할 가치도 없다\" 박찬호 충격 소신 발언 [잠실 현장] - 머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/11/29/2026112813021891637",
-          "source": "머니투데이"
-        },
-        {
-          "title": "두산, 잠실 고별행사‥'팬들과 마지막 추억을'",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869355_37004.html",
-          "source": "MBC 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "오윤아",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-11-29T04:50:00.000Z",
-      "picture": "",
+      "keyword": "채권",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-11-29T13:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQthdCTEiGjbekU160s92a6awcGQVO1FIVP0jMiaJrZxmJ40FAUpKmtMkBl4Gs",
       "category": "기타",
       "news": [
         {
-          "title": "오윤아, 4살 연하 남편과 발리서 웨딩 촬영... 손 꼭 잡고 ‘신혼’이네",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/11/27/GA3TIYRRGRRTIYRVMM3DGZJXMU/",
-          "source": "조선일보"
+          "title": "건설매출 작년 7.3% 감소…매출채권 회수기간 5년째 증가",
+          "url": "https://www.yna.co.kr/view/AKR20261129033500003",
+          "source": "연합뉴스"
         },
         {
-          "title": "'재혼' 오윤아, 4세 연하 남편에 꿀 뚝뚝…큰 키·듬직 어깨 '훈훈 피지컬'",
-          "url": "https://www.news1.kr/entertain/broadcast-tv/6369055",
+          "title": "건설업 매출 10년 만에 최저치…공사대금 회수도 역대 최장",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01797446645650640",
+          "source": "마켓인"
+        },
+        {
+          "title": "원가율 낮췄지만 판관비는 증가…대형건설사, 비용 관리 '숙제'",
+          "url": "https://www.news1.kr/realestate/general/6367118",
           "source": "뉴스1"
-        },
-        {
-          "title": "오윤아, 발리 웨딩드레스 자태 눈길…몸매 관리 비결은 '단백질'",
-          "url": "https://www.newsis.com/view/NISX20261128_0003887149",
-          "source": "뉴시스"
         }
       ]
     },
     {
-      "keyword": "노로바이러스",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-11-29T04:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIx-yinkiLHfqkRecGlGbEP4hXUh_52BHBKRRmmwctECDFb-H9fsTIhYCAlY4",
+      "keyword": "크리스털 팰리스 대 헐 시티",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-11-29T13:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgmiLVs2wYwgpAciMNCZ-51rHNDfumnmW3AYoAaOogWqFb5Z9blhh1Fuq0ats",
       "category": "기타",
       "news": [
         {
-          "title": "“러시안 ‘굴’렛” 굴 먹고 노로바이러스로 고생…취약한 혈액형은 따로 있다",
-          "url": "https://www.khan.co.kr/article/202611291100001",
-          "source": "경향신문"
+          "title": "Premier League: Hull put three past Palace, Spurs, Newcastle and Bournemouth lead",
+          "url": "https://www.bbc.com/sport/football/live/ckjwex22n6qvt",
+          "source": "BBC"
         },
         {
-          "title": "노로바이러스 검출률 상승…개인 위생 주의",
-          "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8724393",
-          "source": "KBS 뉴스"
+          "title": "Oli McBurnie heads Hull City 1-0 in front of Crystal Palace",
+          "url": "https://www.nbcsports.com/watch/watch/premier-league/oli-mcburnie-heads-hull-city-1-0-in-front-of-crystal-palace",
+          "source": "NBC Sports"
         },
         {
-          "title": "추울 때 먹어야 제맛이라더니 “화장실 들락날락”...3주 새 환자 52% 급증한 ‘이 병’ [헬시타임]",
-          "url": "https://www.sedaily.com/article/20120097",
-          "source": "서울경제"
+          "title": "Crystal Palace 0-0 Hull City: LIVE Match Day Hub",
+          "url": "https://sports.yahoo.com/soccer/articles/crystal-palace-0-0-hull-140117044.html",
+          "source": "Yahoo Sports"
         }
       ]
     },
     {
-      "keyword": "박성웅",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-11-29T05:00:00.000Z",
-      "picture": "",
-      "category": "기타",
-      "news": []
+      "keyword": "deportivo vs barcelona",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-11-29T14:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP-7K3Nuq2aeYsW7yzfkGs6VWiCpfSyZhXpyP290NFU8FOInCAlYjRVmVXtdA",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Pronóstico Deportivo vs Barcelona: probabilidades, estadísticas, bajas y predicción IA",
+          "url": "https://www.si.com/es-us/pronostico-deportivo-vs-barcelona-probabilidades-estadisticas-bajas-y-prediccion-ia",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "El Barça ya está en A Coruña para su partido contra el Depor",
+          "url": "https://www.sport.es/es/videos/barca/20261129/barca-coruna-partido-depor/136980397.shtml",
+          "source": "SPORT"
+        },
+        {
+          "title": "Lamine Yamal volvió a la titularidad en Barcelona tras descansar por Champions League",
+          "url": "https://es-us.noticias.yahoo.com/deportes/lamine-yamal-volvi%C3%B3-titularidad-barcelona-145900672.html",
+          "source": "Yahoo"
+        }
+      ]
     },
     {
-      "keyword": "김용범",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-11-29T04:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROn-A4isT47T3yoaEvb0RRifdRUszMQiRG0WeYsQ445i8Nlo66BO-J3jA5b7E",
+      "keyword": "100일의 거짓말 결말",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-11-29T14:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJZAa03TKphHOtajFfje0U_4VmFDd0WK-JVsRaKNSM4g1jzGbY6ikGDwrXkqQ",
+      "category": "연예",
+      "news": [
+        {
+          "title": "‘100일의 거짓말’ 오늘 종영…김유정·박진영, 경성역서 마지막 작전",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12220915",
+          "source": "매일경제"
+        },
+        {
+          "title": "'100일의 거짓말' 최종회 앞두고..시청률 한 자릿수로 '뚝' [종합] - 머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/11/29/2026112909207266215",
+          "source": "머니투데이"
+        },
+        {
+          "title": "송지효, 본업 배우 맞네…특별출연 그 이상의 존재감 (100일의 거짓말)",
+          "url": "https://sports.donga.com/ent/article/all/20261129/135110947/1",
+          "source": "스포츠동아"
+        }
+      ]
+    },
+    {
+      "keyword": "프리미어리그 순위",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-11-29T14:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvaJ1bZX1hE13KbjnoNiAzIYJ3M6qXzKaAM5KredyuYeDrhLjTNnwoT-CgqDA",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "마레스카, \"우리는 발전과 미래를 만드는 데 집중하고 있다\"",
+          "url": "https://kr.mancity.com/news/mens/enzo-maresca-arsenal-manchester-city-manager-preview-63931398",
+          "source": "Manchester City FC"
+        },
+        {
+          "title": "“우리는 아직 그 수준에 도달하지 못했다”…우승도 성에 차지 않는 아르테타, 맨시티의 ‘승점 100’ 기록에 도...",
+          "url": "https://sports.khan.co.kr/article/202611280937003",
+          "source": "스포츠경향"
+        },
+        {
+          "title": "5연속 무승→경기장에서 분노 폭발! 부쩍 화 많아진 홀란드 감싼 마레스카 감독, \"지면 화나는 건 당연한 일\"",
+          "url": "https://yourfield.nexon.com/today/view/2025052909553739381?type=all",
+          "source": "Your Field"
+        }
+      ]
+    },
+    {
+      "keyword": "프리미어리그 경기",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-11-29T14:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0dm6oymCvdV8YhRLZu6X1JUJu-nkn6ABNMDJueaVrfQSBXP850B5GHErY90I",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "호앙 안 지아 라이, 맨체스터 유나이티드, 레알 마드리드 경기를 어디서 생중계로 볼 수 있나요?",
+          "url": "https://www.vietnam.vn/ko/xem-truc-tiep-hoang-anh-gia-lai-man-united-va-real-madrid-tren-kenh-nao",
+          "source": "Vietnam.vn"
+        },
+        {
+          "title": "11월 29일 오늘 축구 경기 일정: 프리미어 리그, 라리가, 세리에 A, V리그",
+          "url": "https://www.vietnam.vn/ko/lich-thi-dau-bong-da-hom-nay-29-11-ngoai-hang-anh-la-liga-serie-a-va-v-league",
+          "source": "Vietnam.vn"
+        },
+        {
+          "title": "유럽 ​​축구 경기 일정: 맨체스터 유나이티드, 레알 마드리드, 파리 생제르맹 경기 개최.",
+          "url": "https://www.vietnam.vn/ko/lich-truc-tiep-bong-da-chau-au-man-united-real-madrid-psg-thi-dau",
+          "source": "Vietnam.vn"
+        }
+      ]
+    },
+    {
+      "keyword": "sunderland vs spurs",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-11-29T14:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2RcLOsrci32Wm10inKjZJN9bwFVxq7mw7EppBUFRS_PwiKAU4-6Tf8KLmpK8",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Tottenham predicted team vs Sunderland - Williams-Barnett, Bentancur and Maddison decisions made",
+          "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-predicted-team-vs-sunderland-34981716",
+          "source": "Football London"
+        },
+        {
+          "title": "Licensable picture: Premier League - Sunderland v Tottenham Hotspur",
+          "url": "https://www.reutersconnect.com/item/premier-league-sunderland-v-tottenham-hotspur/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQwWkxSWjc",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "Le Bris on player illness, Danso form and Premier League focus",
+          "url": "https://sports.yahoo.com/soccer/articles/le-bris-player-illness-danso-143352961.html",
+          "source": "Yahoo Sports"
+        }
+      ]
+    },
+    {
+      "keyword": "불교",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-11-29T13:50:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3-iPxX5EQ9yWfpbYfnt0smwZKscwP4dhfEjr6_HzT4GgXOIsLi7kyKQS858A",
       "category": "정치·사회",
       "news": [
         {
-          "title": "이 대통령, 자본시장 대전환위 민관 공동위원장안에 “단박에 NO”",
-          "url": "https://www.khan.co.kr/article/202611291125001",
-          "source": "경향신문"
+          "title": "故 명진 스님에 국민훈장 무궁화장 추서",
+          "url": "https://www.chosun.com/culture-life/relion-academia/2026/11/29/FWYKUIRDY5CY3AWL42LMWYBKQE/",
+          "source": "조선일보"
         },
         {
-          "title": "李대통령, 자본시장대전환위 공동위원장안 거절…\"김용범 원톱\"",
-          "url": "https://www.mt.co.kr/politics/2026/11/29/2026112914014138709",
-          "source": "머니투데이"
+          "title": "정부, 고 명진스님에 무궁화장 추서…“불교 신뢰 높이는 데 이바지”",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725366",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "임광현 \"대통령, 자본시장위 민간위원 '원톱'·직보 지시\"",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/6869396_36911.html",
-          "source": "MBC 뉴스"
+          "title": "정부, 전 봉은사 주지 故 명진스님에 무궁화장 추서…\"불교 개혁으로 신뢰 높여\"",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261129133200W7R",
+          "source": "연합뉴스TV"
         }
       ]
     },
     {
-      "keyword": "hardik pandya",
+      "keyword": "rsa",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-11-29T04:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTK6TY_gtVER2Sf36Rwg9_2xbb1HawN8R7dunGyLbt0OiOrfi7quOc3zQQAlsk",
-      "category": "기타",
+      "startedAt": "2026-11-29T14:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTltr61kfrsMWdvhbSiEWW6QHg-mYZEEc9Wk6fpOwSFJy-QJ9Ee1Df80Pq-lFo",
+      "category": "IT·과학",
       "news": [
         {
-          "title": "Suryakumar Yadav Sends One-Line Message To MI Fans After Rohit Sharma's Appointment As Captain For IPL 2027",
-          "url": "https://sports.ndtv.com/ipl-2027/suryakumar-yadav-sends-one-line-message-to-mi-fans-after-rohit-sharmas-appointment-as-captain-for-ipl-2027-12386805",
-          "source": "NDTV Sports"
+          "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+          "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+          "source": "The Guardian"
         },
         {
-          "title": "Top five oldest captains in IPL history ft. MS Dhoni",
-          "url": "https://khelnow.com/cricket/five-oldest-captains-ipl-history-ft-ms-dhoni",
-          "source": "Khel Now"
+          "title": "Can AI crack encryption?",
+          "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
+          "source": "Financial Times"
         },
         {
-          "title": "Mumbai Indians hand captaincy back to Rohit Sharma after three-year gap",
-          "url": "https://sports.yahoo.com/cricket/articles/mumbai-indians-hand-captaincy-back-064700646.html",
-          "source": "Yahoo Sports"
+          "title": "AI on brink of making online security useless, mathematicians fear",
+          "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+          "source": "The Times"
         }
       ]
     }
