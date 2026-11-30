@@ -1,16 +1,12 @@
 {
-  "updatedAt": "2026-11-30T04:00:14.440Z",
+  "updatedAt": "2026-11-30T15:00:42.363Z",
   "summary": [
     {
       "category": "기타",
       "count": 3
     },
     {
-      "category": "정치·사회",
-      "count": 2
-    },
-    {
-      "category": "IT·과학",
+      "category": "스포츠",
       "count": 2
     },
     {
@@ -18,258 +14,262 @@
       "count": 2
     },
     {
-      "category": "스포츠",
+      "category": "정치·사회",
+      "count": 2
+    },
+    {
+      "category": "연예",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "혼인",
-      "traffic": "20000+",
-      "trafficValue": 20000,
-      "startedAt": "2026-11-30T01:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2SL-nWZ9Qek9p79JkZ2s6fJeohmZJi6KONpgM3DRqQtnKidYBMU0W3mqctG8",
-      "category": "기타",
+      "keyword": "김지찬",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "startedAt": "2026-11-30T11:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS56mnr1qG4eFux2qEMyItptBC3M4GHbayqnlwQQEL6UXYQabWAukIqGZ1clr4",
+      "category": "스포츠",
       "news": [
         {
-          "title": "출생신고서 '혼인 외 출생' 표현 없앤다…호적법 시행후 67년만",
-          "url": "https://www.yna.co.kr/view/AKR20261130059300530",
-          "source": "연합뉴스"
+          "title": "흥행에 기부까지 ‘겨울 야구’ 붐…야구팬들은 즐겁다",
+          "url": "https://www.donga.com/news/Sports/article/all/20261130/135115940/1",
+          "source": "동아일보"
         },
         {
-          "title": "출생신고서에서 ‘혼인 외 출생자’ 표현 67년 만에 사라진다",
-          "url": "https://www.khan.co.kr/article/202611301200011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-          "source": "경향신문"
-        },
-        {
-          "title": "출생신고서 '혼인 외 출생' 표현 없앤다…출생 시점으로 표기",
-          "url": "https://www.nocutnews.co.kr/news/6614508",
-          "source": "노컷뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "주일석",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-11-30T02:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-HGcbnYSW7e8-xd1xqXEyJrGk2rPqvBddzmcZi_64-SGlpvoD-Mg1vZpI1Rw",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "[속보] 장성인사 발표…합참의장에 김규하 현 육군총장, 주일석 해병대사령관 대장 진급해 합참 차장 내정",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725916",
+          "title": "삼성은 카퍼레이드, LG는 영구결번 출동",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725468",
           "source": "KBS 뉴스"
         },
         {
-          "title": "[속보] 해병대사령관, 55년 만에 대장 진급…합참차장 임명",
-          "url": "https://www.chosun.com/politics/diplomacy-defense/2026/11/30/MVJG5XIKXBATXG6YHZRCCS4PGQ/",
+          "title": "\"우승 감독님!\" 축하 세례 이렇게 좋을 수 없다…이제는 V10 정조준 \"목표 의식 생겼네요\"",
+          "url": "https://www.chosun.com/sports/baseball/2026/11/30/GQZDAYJQMZSGMY3FHFTDCN3FMQ/",
           "source": "조선일보"
-        },
-        {
-          "title": "[속보] 정부, 합참의장·육군참모총장 등 대장급 6명 인선",
-          "url": "https://www.ytn.co.kr/_cs/_ln_0101_202611301110505179_005.html",
-          "source": "YTN"
         }
       ]
     },
     {
-      "keyword": "세종 중학교",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-11-30T02:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQY7vgTv5DlGN30Oj9osIOwhqC_QPgGU-7FEzduotnV4WlQVlE7U_fQ4PbvPXw",
-      "category": "정치·사회",
+      "keyword": "함덕주",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-11-30T13:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQiKVHUW2kYrenyG4YHWGe1tAEc_Fr6wqu6cz5Pxc256M0d8PammJzAN8Ibmc",
+      "category": "스포츠",
       "news": [
         {
-          "title": "세종시 소담동 중학교서 흉기 난동 신고...3명 중상",
-          "url": "https://www.ytn.co.kr/_ln/0115_202611301129104572",
-          "source": "YTN"
-        },
-        {
-          "title": "세종 중학교 흉기난동 피의자, 스토킹 처벌 전력 前교육청 공무원",
-          "url": "https://www.yna.co.kr/view/AKR20261130090800063",
+          "title": "KBO, 2027년 보류 선수 명단 공시…롯데 최다 62명",
+          "url": "https://www.yna.co.kr/view/AKR20261130161200007",
           "source": "연합뉴스"
         },
         {
-          "title": "세종 중학교 칼부림…여성 교사 1명 심정지 등 3명 중상",
-          "url": "https://news.jtbc.co.kr/article/NB12330451",
-          "source": "JTBC"
+          "title": "[오피셜] '38억 FA' 좌완 함덕주, 옵트 아웃→LG 떠났다...'보상금 없다' 어느 팀과 계약할까",
+          "url": "https://www.chosun.com/sports/baseball/2026/11/30/GA3DOYTFGBRDMNTBMQ4TIOLEHA/",
+          "source": "조선일보"
+        },
+        {
+          "title": "[프로야구] KBO, 2027시즌 보류선수 568명 공시…두산 외인 3명 전원 제외",
+          "url": "https://www.newspim.com/news/view/20261130001339",
+          "source": "뉴스핌"
         }
       ]
     },
     {
-      "keyword": "리조트",
+      "keyword": "세종특별자치시",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-11-30T02:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoEZWjub7CVhUkX13Q4b7X6gO22ha8LieoJWucqXL9srSs17g9mpIbR1j3G3o",
+      "startedAt": "2026-11-30T11:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqD0_QT-KpOwFavJJStIcL-NhNBFQs4jCoFaHZMimC9UMxpOLQdZxWZBeYrtY",
       "category": "기타",
       "news": [
         {
-          "title": "한화리조트 평창, 겨울 패키지 ‘스노우 플레이 IN 평창’ 선보여",
-          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316515",
-          "source": "스트레이트뉴스"
+          "title": "전국 연극인들 “행정수도 완성, 문화자치와 함께 이뤄져야”",
+          "url": "https://www.dtnews24.com/news/articleView.html?idxno=817858",
+          "source": "디트NEWS24"
         },
         {
-          "title": "\"눈썰매·스키 렌털권에 조식·숙박까지\" 한화리조트 평창, 겨울 올인원 패키지",
-          "url": "https://www.newsis.com/view/NISX20261130_0003887994",
-          "source": "뉴시스"
+          "title": "전국 연극인연대, “행정수도 완성의 열쇠는 ‘문화 분권’에 있다”",
+          "url": "https://www.ccnnews.co.kr/news/articleView.html?idxno=418698",
+          "source": "충청뉴스"
         },
         {
-          "title": "\"숙박은 한화, 스키는 휘닉스\"…평창 두 리조트 묶은 겨울 패키지",
-          "url": "https://www.news1.kr/industry/hotel-tourism/6369900",
+          "title": "연극인 연대, \"행정수도 특별법 연내 통과\" 한목소리",
+          "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2317562",
+          "source": "대전일보"
+        }
+      ]
+    },
+    {
+      "keyword": "에코프로 비엠",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-11-30T12:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSU3Vutk00UBIOl8Ir2FZfFRyYYTfs0lFeloqolDiaCtXsF1g4xnR9KObf55j4",
+      "category": "경제",
+      "news": [
+        {
+          "title": "에코프로비엠, 목표가 48% 하향…실적 회복 지연에 눈높이 조정-다올",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01420246645650968",
+          "source": "마켓인"
+        },
+        {
+          "title": "다올투자 \"에코프로비엠 목표주가 하향, 대규모 유상증자로 주가 눈높이 낮아져\"",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453208",
+          "source": "비즈니스포스트"
+        },
+        {
+          "title": "에코프로비엠, 비관론 대부분 반영…내년 실적 반등 및 유럽 EV 수혜 기대-다올 By 인포스탁데일리",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2192529",
+          "source": "Investing.com 한국어"
+        }
+      ]
+    },
+    {
+      "keyword": "마라톤",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-11-30T11:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRNmbPsvnK9nGQw1Wv9LSJwPB3r6YMixwxyoT0jRd_RFMGUWI63gT7BLBnaAQ",
+      "category": "기타",
+      "news": [
+        {
+          "title": "마라톤 뛰던 30명 집단실신…약물의혹 조사해보니 ‘이것’ 때문",
+          "url": "https://www.donga.com/news/Inter/article/all/20261130/135116469/2",
+          "source": "동아일보"
+        },
+        {
+          "title": "미 하프마라톤 참가자 30명 집단 실신...당국 \"이상고온 탓\"",
+          "url": "https://www.ytn.co.kr/_ln/0104_202611301023319250",
+          "source": "YTN"
+        },
+        {
+          "title": "‘약물 의혹’ 불거진 30명 집단탈진 마라톤⋯혈액 검사 결과는",
+          "url": "https://www.kmib.co.kr/article/20261130500690",
+          "source": "국민일보"
+        }
+      ]
+    },
+    {
+      "keyword": "보통주",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-11-30T11:00:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-Igz1NqZg69HlE3CqaDNhDzSJKnM2muV5dG9Rz8THzULkir3E5JIFTcJsw4E",
+      "category": "경제",
+      "news": [
+        {
+          "title": "3분기 은행 자본건전성 개선…보통주자본비율 13.87%",
+          "url": "https://www.yna.co.kr/view/AKR20261129050600002",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "국내은행 3분기 BIS비율 16.02%…전분기比 0.23%p↑",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447117",
+          "source": "연합인포맥스"
+        },
+        {
+          "title": "우리금융, 자본비율 '꼴찌'→1등 역전..지방지주들 13% 밑돌아 - 머니투데이",
+          "url": "https://www.mt.co.kr/index.php/finance/2026/11/30/2026112914142012807",
+          "source": "머니투데이"
+        }
+      ]
+    },
+    {
+      "keyword": "유지애",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-11-30T13:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM4BISOZ-Xrf3xsxpJbbRhCLurWG-GV9bPNcJI-kMLI9VKynm1-AtUyTeHBW8",
+      "category": "연예",
+      "news": [
+        {
+          "title": "'♥유지애' 곽시양, 결혼 소감 \"서로 아끼고 존중하며 잘 살 것\"",
+          "url": "https://m.imbc.com/enews/view/526426",
+          "source": "MBC"
+        },
+        {
+          "title": "곽시양♥유지애 결혼식 포착…‘아츄’ 입장에 노브레인 축가까지",
+          "url": "https://sports.donga.com/ent/article/all/20261129/135108244/1",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "'곽시양♥' 유지애, 결혼식서 웨딩드레스 입은 모습 공개…\"현모양처 꿈 이루길\"",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6369340",
           "source": "뉴스1"
         }
       ]
     },
     {
-      "keyword": "수소 자동차",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-11-30T02:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQazrOpVphZApbDycjfIIqr1KjxRYmPAKIiUN0CkM9nOLBi5co275XmD3JEDEo",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "수소차 10만대 보급 앞둔 중국… 현대차 28년 기술력으로 도전장",
-          "url": "https://www.chosun.com/economy/industry-company/2026/11/30/OCNNT7NBY5CT3PIAZVG663U3UA/",
-          "source": "조선일보"
-        },
-        {
-          "title": "중국, AI 전력 공급에도 수소 활용 추진…수소산업 육성 가속",
-          "url": "https://www.yna.co.kr/view/AKR20261129032500003",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "'수소차 심장' 만드는 현대차 中공장의 3일[르포] - 머니투데이",
-          "url": "https://www.mt.co.kr/industry/2026/11/30/2026113008421567663",
-          "source": "머니투데이"
-        }
-      ]
-    },
-    {
-      "keyword": "김영익",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-11-30T02:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv2UKm8K3nrcG4H5ZRWsZR9SXZ2zGf2jocHfiANvHgJxHS-cj0LvHja3Y6kNw",
-      "category": "경제",
-      "news": [
-        {
-          "title": "\"코스피, 내년 상반기 4100선 하락 가능\"…韓 '닥터둠' 김영익 교수",
-          "url": "https://www.newsis.com/view/NISX20261127_0003885580",
-          "source": "뉴시스"
-        },
-        {
-          "title": "김영익 교수, 기준금리 3.25% 인상 “마지막일 가능성” 제기",
-          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491728",
-          "source": "스페셜타임스"
-        },
-        {
-          "title": "“코스피 4100까지 떨어질 수도”…한국의 '닥터둠' 김영익, 내년 상반기 충격 경고",
-          "url": "https://www.daily25news.com/news/articleView.html?idxno=9585",
-          "source": "데일리25"
-        }
-      ]
-    },
-    {
-      "keyword": "증안펀드",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-11-30T02:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0ky6PfumHFDtgzkkLHmdK1t4UpqMD7i5LOGyXY1CuT0i7LS4EtfW17BWiyrU",
-      "category": "경제",
-      "news": [
-        {
-          "title": "증안펀드 10.7조원 오늘부터 납입‥펀드 규모도 키운다",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/6869646_36932.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "증안펀드 2배 증액 본격화, 금융당국-업계 논의…\"RWA 완화 건의\" - 머니투데이",
-          "url": "https://www.mt.co.kr/stock/2026/11/30/2026113010440334043",
-          "source": "머니투데이"
-        },
-        {
-          "title": "증시 변동성 확대에 정부, 증시안정펀드 즉시 가동 준비",
-          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976310",
-          "source": "대한민국 정책브리핑"
-        }
-      ]
-    },
-    {
-      "keyword": "안드레아 바바소리",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-11-30T01:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAuJXqdKU6SftcEu3H5C45b2PqzVaBVSSLRwHkB_ZCer_49fqx4ZyRxPx_98o",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "이탈리아의 데이비스컵 4연패 이끈 바바소리, ATP가 추진 중인 복식 축소안에 강력 반발",
-          "url": "https://www.tennis.co.kr/news/articleView.html?idxno=54416",
-          "source": "테니스코리아"
-        },
-        {
-          "title": "ATP, 선수 보상 3억5000만 달러 확대 추진 : 테니스",
-          "url": "https://news.jkn.co.kr/post/1111119",
-          "source": "재경일보"
-        },
-        {
-          "title": "ATP의 변화로 남자 테니스 상금이 3억 5000만 달러를 넘어설 전망, 시점은 2028이다",
-          "url": "https://mezha.net/ko/news/mezha-663328f73385913658eaa688_atp-changes-will-lift-men-s/",
-          "source": "Mezha.net"
-        }
-      ]
-    },
-    {
-      "keyword": "정재승",
+      "keyword": "김성원",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-11-30T02:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMTA-_U_0DoVlyaFc-4JFyFq5ZKW96nXqDoNNNhOKGBNrb_M6Ua0pHX2uk9xg",
-      "category": "IT·과학",
+      "startedAt": "2026-11-30T12:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfx5Idu6H1tMQ2oNK9U1p4NNH8MoCm8KaKF00T77m3DNfv51fW6-d8owE9lMQ",
+      "category": "정치·사회",
       "news": [
         {
-          "title": "정재승, 세 딸 이렇게 가르친다…AI 이기는 ‘도파민 공부법’",
-          "url": "https://www.joongang.co.kr/article/25482836",
-          "source": "중앙일보"
-        },
-        {
-          "title": "[디지털 리터러시] 생각의 근육 키우자",
-          "url": "https://mobile.busan.com/view/busan/view.php?code=2026112517535535866",
-          "source": "부산일보"
-        },
-        {
-          "title": "정재승, 세 딸 이렇게 가르친다…AI 이기는 ‘도파민 공부법’",
-          "url": "https://www.koreadaily.com/article/20261129120049688",
-          "source": "미주중앙일보"
-        }
-      ]
-    },
-    {
-      "keyword": "폐기물",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-11-30T02:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbDfkVsnv_3fLVvZ-uoIkjv-qJnZmggNQCkWG2pQTH2YuNCoBX0z3uPhqZ8VM",
-      "category": "기타",
-      "news": [
-        {
-          "title": "오도창 영양군수 “깨끗하고 안전한 농촌환경 조성할 수 있도록 최선”",
-          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=807252",
+          "title": "김성원 국회의원, 의용소방대원 수당지급 의무화 법안 대표발의!",
+          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=807080",
           "source": "일간투데이"
         },
         {
-          "title": "농협 천안시지부 영농폐기물 수거 캠페인 실시",
-          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196014",
-          "source": "금강일보"
+          "title": "김성원 국회의원, 의용소방대원 수당 지급 의무화 법안 대표발의 > 뉴스데스크",
+          "url": "https://www.mbceg.co.kr/post/142460",
+          "source": "MBC 강원영동"
         },
         {
-          "title": "‘가을걷이 끝낸 들녘과 바닷가 새 단장’ 태안군, 올해 마지막 숨은자원 찾기 시동",
-          "url": "https://www.tanews.co.kr/news/articleView.html?idxno=35987",
-          "source": "태안미래"
+          "title": "김성원 의원, 의용소방대원 수당 지급 의무화 법안 대표발의",
+          "url": "https://www.1gan.co.kr/news/articleView.html?idxno=427244",
+          "source": "일간경기"
+        }
+      ]
+    },
+    {
+      "keyword": "조진웅",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-11-30T12:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKU2ChfyfUHy3wXD79Gf7WGp8bkZ4IbdywytB4s2_27bSM488WQitHSy2OXJE",
+      "category": "기타",
+      "news": [
+        {
+          "title": "'달이 뜨는 강’은 주연 교체까지 감행했다…‘시그널2’와 무엇이 달랐나",
+          "url": "https://www.ytn.co.kr/_sn/0117_202611260823416232",
+          "source": "YTN"
+        },
+        {
+          "title": "‘두번째 시그널’, 예고편 공개…김혜수X이제훈 있고, 조진웅은 없었다",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12221675",
+          "source": "매일경제"
+        },
+        {
+          "title": "'소년범 은퇴' 조진웅 없고 안재홍 있다..'시그널' 김혜수, \"15년이나 기다렸어요\" 절박 심정",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/11/30/MJRWGNDCMNRGKNBYME4DIZDBGE/",
+          "source": "조선일보"
+        }
+      ]
+    },
+    {
+      "keyword": "부산일보",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-11-30T11:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvxHLIzTxdA9vFTB_93hFIZkUCblBY7Ln_IDSSSS5QAoglJ3y0Bel5rnq2VsQ",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "지지율 하락에 \"솔직히 두렵다… 결국 사필귀정할 것\"",
+          "url": "https://www.chosun.com/politics/politics_general/2026/11/30/LZNZYXM7WJFSZFDYTIFDKADPVY/",
+          "source": "조선일보"
+        },
+        {
+          "title": "李대통령 등산화에 다시 소환된 '정치인의 낡은 신발'",
+          "url": "https://www.newsis.com/view/NISX20261130_0003888638",
+          "source": "뉴시스"
+        },
+        {
+          "title": "출입기자단과 산행·점심·간담회···이 대통령의 ‘1일 3소통’",
+          "url": "https://www.khan.co.kr/article/202611291859001",
+          "source": "경향신문"
         }
       ]
     }
