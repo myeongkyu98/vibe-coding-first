@@ -1,275 +1,259 @@
 {
-  "updatedAt": "2026-12-01T05:37:02.149Z",
+  "updatedAt": "2026-12-02T01:39:44.515Z",
   "summary": [
     {
-      "category": "스포츠",
-      "count": 4
+      "category": "기타",
+      "count": 3
     },
     {
-      "category": "IT·과학",
-      "count": 2
+      "category": "스포츠",
+      "count": 3
     },
     {
       "category": "경제",
       "count": 2
     },
     {
-      "category": "연예",
+      "category": "정치·사회",
       "count": 1
     },
     {
-      "category": "기타",
+      "category": "IT·과학",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "삼성전자",
+      "keyword": "퇴직",
       "traffic": "10000+",
       "trafficValue": 10000,
-      "startedAt": "2026-12-01T03:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLGfvkhKGGrqzWJqFC9WI350dXBe6OzolIR3qJFnqnI8VthUQ4EQ7eB4f2nU0",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "올해도 500억 통 크게 내놨다…이재용의 삼성 '1조 눈앞'",
-          "url": "https://www.hankyung.com/article/202612011482g",
-          "source": "한국경제"
-        },
-        {
-          "title": "삼성, 올해도 이웃돕기 성금 기탁…28년째 연말 나눔",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872018",
-          "source": "SBS 뉴스"
-        },
-        {
-          "title": "삼성, 연말 이웃사랑 성금 기부 “약자와 동행”",
-          "url": "https://www.khan.co.kr/article/202612011200011",
-          "source": "경향신문"
-        }
-      ]
-    },
-    {
-      "keyword": "박동원",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-01T04:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTADii8x4K4W1xV-FnAL4N1yq2AhScJw3zjYPJgjqipPhBKUKU5CybhyQBZFuM",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "\"밑으로 내려가라고 했다, 남쪽으로\" LG 2023년 우승 멤버였는데…FA 박동원에게 왜 이런 말을",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022710",
-          "source": "SPOTV NEWS"
-        },
-        {
-          "title": "2027 KBO FA 일정·현황 총정리",
-          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196700",
-          "source": "금강일보"
-        },
-        {
-          "title": "\"박동원에 밑으로 내려가라 했다...원하지 않는 팀에 있을 필요 없어\" 허도환 'FA 포수'에 왜 이런 말은? LG팬들은 '납득 불가'",
-          "url": "https://mydaily.co.kr/page/view/2026120109185869983",
-          "source": "마이데일리"
-        }
-      ]
-    },
-    {
-      "keyword": "유해란",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-01T04:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzDRyxI1lKVgQjtiGM1_wlhavAPATEemxsZqXCQPTSTOr0UBcNP21svNNG33s",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "유해란, 세계랭킹 3위 유지…김효주·김세영·최혜진·윤이나·황유민은? [LPGA]",
-          "url": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022790",
-          "source": "골프한국"
-        },
-        {
-          "title": "공의 출발 방향이 퍼트 성공 좌우 [톱골퍼 비밀노트]",
-          "url": "https://www.mk.co.kr/news/columnists/12220298",
-          "source": "매일경제"
-        },
-        {
-          "title": "유해란은 한국 선수 중 시즌 상금 1위, 김세영은 박인비 통산 상금 추월 눈앞…LPGA 상금 순위 살펴보니",
-          "url": "https://sports.khan.co.kr/article/202611291112003",
-          "source": "스포츠경향"
-        }
-      ]
-    },
-    {
-      "keyword": "강유정",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-01T03:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXa7D-10pVVJJDYJ1x9blaIFKT0fx75jj3s2aoAzDLFFg7fqO8OPHvqZ6QFz8",
-      "category": "경제",
-      "news": [
-        {
-          "title": "[단독]강유정, 세금 체납으로 아파트 압류 이력",
-          "url": "https://www.munhwa.com/article/11635339",
-          "source": "문화일보"
-        },
-        {
-          "title": "출판·영상업계 “강유정 문체장관 후보 지명 환영…현장 이해하는 전문가”",
-          "url": "https://www.khan.co.kr/article/202611301921001",
-          "source": "경향신문"
-        },
-        {
-          "title": "[광화문·뷰] ‘신춘문예 3관왕’ 강유정 장관 후보자께",
-          "url": "https://www.chosun.com/opinion/2026/11/30/VRPBPYBWGBGOFJWZ6DGKNIMO5U/",
-          "source": "조선일보"
-        }
-      ]
-    },
-    {
-      "keyword": "법학적성시험",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-01T03:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBrib4rhIX4ya4l2DgKsJH86fheI6-3JOJfuZ2kmcjYC1FTFm84L3qzSPZD9Y",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "'사망' 리트 만점자, 교도소에서 수능 공부했나...문제집 2권 반입",
-          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612010840240372_005.html",
-          "source": "YTN"
-        },
-        {
-          "title": "[단독] 3년 전 수능 화학I 고득점?‥\"기초 원리도 몰랐다\" 진술",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869799_37004.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "리트 만점자 고려대 입학 수능시험지는 폐기…세무사 ‘가짜 수석’ 오늘 공소청 면담",
-          "url": "https://news.jtbc.co.kr/article/NB12330497",
-          "source": "JTBC"
-        }
-      ]
-    },
-    {
-      "keyword": "빌보드",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-01T03:50:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRojG1FUjwCT1CcJ7ey5Wp3jaBPkrnVZC_Ft9bvCMnKDjjanHZXfYspwlk6dtY",
-      "category": "연예",
-      "news": [
-        {
-          "title": "BTS, 美빌보드 '올해의 아티스트' 그룹 부문 정상…전체 18위",
-          "url": "https://www.yna.co.kr/view/AKR20261201008200075",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "방탄소년단, 2026 美 빌보드 연말 결산 1위 휩쓸었다",
-          "url": "https://www.chosun.com/entertainments/music/2026/12/01/HAZDGNBUHEZDSODBGZSDIMRUGI/",
-          "source": "조선일보"
-        },
-        {
-          "title": "스트레이 키즈, K팝 최초 빌보드 연말 결산 ‘앨범 판매 아티스트’ 1위",
-          "url": "https://www.mk.co.kr/news/hot-issues/12222685",
-          "source": "매일경제"
-        }
-      ]
-    },
-    {
-      "keyword": "sk텔레콤",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-01T03:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWCDV84-pTl6W7qpgeDzWT5rsAxlDxBF93SrI35TwUhdzyY-mGCS8WanNl3M4",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "[정재헌 SKT 취임 1년] 통신 본업 집중…고객 이탈 줄고 신뢰 회복세 : 네이버 블로그",
-          "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224496381114&redirect=Dlog",
-          "source": "Naver Blog"
-        },
-        {
-          "title": "해킹 사고 5개사 신뢰 `부분 회복`…통신 3사 회복세",
-          "url": "https://m.ddaily.co.kr/page/view/2026112510183821834",
-          "source": "디지털데일리"
-        },
-        {
-          "title": "정재헌 SK텔레콤 CEO, 취임 1년…신뢰 되찾고 'AI 성장 기어' 돌린다",
-          "url": "https://www.ceojhn.com/news/articleView.html?idxno=11180",
-          "source": "CEO저널"
-        }
-      ]
-    },
-    {
-      "keyword": "박해민",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-01T04:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNyg5D8Dq-7uDxyEK3NVD3wJbjWvm3NJhZU4Yx30eilm5HlB8VJG_cyRbmWWU",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "믿고 맡길 중견수가 없다?…LG 박해민이 짚은 '차세대 중견수' 조건",
-          "url": "https://www.newsis.com/view/NISX20261130_0003889291",
-          "source": "뉴시스"
-        },
-        {
-          "title": "ADT캡스, ‘2026 KBO 수비상’ 시상하며 야구의 ‘지키는 힘’으로 물리보안 가치 확산",
-          "url": "https://www.boannews.com/news/articleView.html?idxno=147622",
-          "source": "보안뉴스"
-        },
-        {
-          "title": "오늘도 ‘수비 달인’은 실수를 복기한다",
-          "url": "https://sports.khan.co.kr/article/202612010600006",
-          "source": "스포츠경향"
-        }
-      ]
-    },
-    {
-      "keyword": "인플레이션",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-01T03:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThUr1KDQZfhWTnY9JIXmXxyl7QVMQYkQxd7YoR2QR4ZcO0s_1cT8dEFQopkDQ",
-      "category": "경제",
-      "news": [
-        {
-          "title": "[PLUS 경제] 금리는 인플레이션만 보고 결정되지 않는다- Ⅱ",
-          "url": "https://www.fpn119.co.kr/260266",
-          "source": "소방방재신문"
-        },
-        {
-          "title": "댓글 : [인사이트] 고금리 디플레에도 폭등할 시장이 있고, 여지없이 폭락할 시장이 있다 / 서울 아파트값 이거 하나만 알면 된다 (금 2부)",
-          "url": "https://contents.premium.naver.com/cryptolerance/ctolerance/comment/261127185410055wf",
-          "source": "네이버 프리미엄콘텐츠"
-        },
-        {
-          "title": "이란 리알화 가치 사상최저로 추락…美봉쇄 속 경제난 심화",
-          "url": "https://www.yna.co.kr/view/AKR20261201052600009",
-          "source": "연합뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "아시아나",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-01T03:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_X0bZoR9wp8ha35PVsj3AgGSrwYXjmJYWhnEBVcorz5rJ2sKIwZ9Ifto4yR8",
+      "startedAt": "2026-12-01T23:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHDvOGYJpUyWg9XMSGE88vphxbwQAFZvxvYi0xDz2eYomYGSC1YdLibFIR5SA",
       "category": "기타",
       "news": [
         {
-          "title": "통합 대한항공, 정비 내재화·공동구매로 '규모의 경제' 구축",
-          "url": "https://www.newsis.com/view/NISX20261130_0003888741",
+          "title": "1인당 224만원…안 찾아간 퇴직연금 1710억, 모바일로 확인해보세요",
+          "url": "https://www.hani.co.kr/arti/society/labor/1289995.html",
+          "source": "한겨레"
+        },
+        {
+          "title": "\"회사가 망했다고 퇴직금 그냥 날리나\"…'몾 찾은 1710억', 챙겨준다",
+          "url": "https://www.etnews.com/20261201000423",
+          "source": "전자신문"
+        },
+        {
+          "title": "“회사 문 닫아 포기했던 퇴직금, 통장에 꽂혔다”…모바일로 찾은 ‘숨은 내 돈’",
+          "url": "https://stock.mk.co.kr/news/view/1208978",
+          "source": "매일경제 마켓"
+        }
+      ]
+    },
+    {
+      "keyword": "김유정",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-01T23:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQe1dAQ2QGOH6m0ppgGuW42IMrCulyLq1Z3zF5ZI5tVks3AzOTPka_xOqxgEw8",
+      "category": "기타",
+      "news": [
+        {
+          "title": "[Y터뷰] '100일의 거짓말' 진선규 \"아내 박보경 허락받고 일본행…영통하며 울기도\"",
+          "url": "https://www.ytn.co.kr/_sn/0117_202612011150141157",
+          "source": "YTN"
+        },
+        {
+          "title": "‘경성의 빌런’ 진선규 “일본서 하루 7시간씩 대사 연습…호평 뿌듯”",
+          "url": "https://www.hani.co.kr/arti/culture/culture_general/1289986.html",
+          "source": "한겨레"
+        },
+        {
+          "title": "진선규 \"가슴 뜨거워진 대본…'사토'라 불리니 대표작 바뀌었죠\"",
+          "url": "https://www.yna.co.kr/view/AKR20261130112200005",
+          "source": "연합뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "엔화",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-02T00:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxd0UbLuKBl4oTHnEV1SIrHyfxKaoDHb4_Ok3_ShAaV0lnMOQl84QzN2-XmCU",
+      "category": "경제",
+      "news": [
+        {
+          "title": "1320원대 안착한 환율…연말 '24조 역외송금' 변수될까 [분석+]",
+          "url": "https://www.hankyung.com/article/2026120121136",
+          "source": "한국경제"
+        },
+        {
+          "title": "[신윤우의 외환분석] 축적된 상승 에너지",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447600",
+          "source": "연합인포맥스"
+        },
+        {
+          "title": "19년 만에 최저 수준으로 떨어진 엔화 가치",
+          "url": "https://www.newsis.com/view/NISI20261202_0021552398",
+          "source": "뉴시스"
+        }
+      ]
+    },
+    {
+      "keyword": "필라데피아 대 멤피스",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-02T00:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoc9bo2pvL6kYC1BiGB8sgPf3aH5QtZVr4CNqK6gUlG1UYftveppRu_SwyJ7A",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Grizzlies vs. 76ers Injury Report: 9 Players Ruled Out",
+          "url": "https://sports.yahoo.com/nba/articles/grizzlies-vs-76ers-injury-report-194752197.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Sixers welcome some returning starters as Memphis arrives in Philadelphia",
+          "url": "https://www.libertyballers.com/76ers-game-previews/103104/philadelphia-76ers-sixers-welcome-returning-starters-memphis-grizzlies-arrives-philadelphia-nba",
+          "source": "Liberty Ballers"
+        },
+        {
+          "title": "Embiid and James both in vs. Grizzlies as Sixers hone back-to-backs plan",
+          "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injuries-lebron-james-joel-embiid-sixers-vs-grizzlies/770704/",
+          "source": "NBC Sports Philadelphia"
+        }
+      ]
+    },
+    {
+      "keyword": "인천발 ktx",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-01T23:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrAd4vOZsEdiIi3oPLriic3uLZOiRTCEG4CEDi9Tl2FHtKYLGRz_DVFPcl7Vk",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "박해철 의원, 초지역 KTX 공사 현장 점검...역사 증축 공정률 84.7%",
+          "url": "https://www.kmaeil.com/news/articleView.html?idxno=660530",
+          "source": "경인매일"
+        },
+        {
+          "title": "인천발 KTX 개통, 빨라야 내년 4월…변수는 기관사 실무수습? [PICK]",
+          "url": "https://www.redaily.co.kr/news/articleView.html?idxno=18337",
+          "source": "철도경제신문"
+        },
+        {
+          "title": "인천발 KTX, 14일 영업시운전 예정… 안산 초지역 증축 공정률 84.7%",
+          "url": "https://www.thereport.co.kr/news/articleView.html?idxno=93908",
+          "source": "더리포트"
+        }
+      ]
+    },
+    {
+      "keyword": "일본 u-17 축구 국가대표팀",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-01T23:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmXWi-U3tfdYaJoSdpzhp43AvT0GBsgChrj979_8IMYJNi93Xxiu7ltIKhHHM",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "조별리그에만 9만 6천 관중 운집, 한국 해트트릭 작렬한 월드컵 ‘U-17 분위기 활활’",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022604",
+          "source": "SPOTV NEWS"
+        },
+        {
+          "title": "이제 토너먼트다! 32강전 스타트→크로아티아 vs 우루과이, 멕시코 vs 아르헨티나 '빅뱅'[U17월드컵]",
+          "url": "https://www.mydaily.co.kr/page/view/2026113018195892980",
+          "source": "마이데일리"
+        },
+        {
+          "title": "U17 월드컵 한일전 앞두고 달아오르는 현지 분위기! ‘여기서 잘해서 빅리그 가겠습니다’",
+          "url": "https://www.footballist.co.kr/news/articleView.html?idxno=217434",
+          "source": "풋볼리스트"
+        }
+      ]
+    },
+    {
+      "keyword": "필라델피아 필리스",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-01T23:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU3y-9McNv2LCNqwBxCRd-C1oY8F-IZRBMYsAv_IKc5gqoQXpf1E558wkBzXA",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "중견수 FA 드디어 터졌다! → 1년 계약으로 사실상 재수. 2할치고 나름 거액",
+          "url": "https://www.chosun.com/sports/world-baseball/2026/12/01/GFRDGZDDHFSGCMBRMQZTQMRUMI/",
+          "source": "조선일보"
+        },
+        {
+          "title": "MLB 필라델피아, 바쇼·토레스 영입 합의…각각 1년 1200만 달러",
+          "url": "https://www.newsis.com/view/NISX20261201_0003890579",
           "source": "뉴시스"
         },
         {
-          "title": "경북보건대 스마트물류과 대한항공/아시아나항공 합병 주제 전문가 특강.. '여객 노선부터 항공화물 시장 재편까지'",
-          "url": "https://www.veritas-a.com/news/articleView.html?idxno=640245",
-          "source": "베리타스알파"
+          "title": "필라델피아, 계속되는 타선 보강...외야수 라우레아노 영입",
+          "url": "https://www.mk.co.kr/news/sports/12223554",
+          "source": "매일경제"
+        }
+      ]
+    },
+    {
+      "keyword": "전주시장",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-02T00:00:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1-qWUCUzufAYJHPFjZxP5Iqz007lYMldDT5uqheTJu5-gLCKzCuzLv_gV17Q",
+      "category": "기타",
+      "news": [
+        {
+          "title": "전북시민단체 \"전주시장, 옛 대한방직 부지 협약 해지해야\"",
+          "url": "https://www.yna.co.kr/view/AKR20261130084600055",
+          "source": "연합뉴스"
         },
         {
-          "title": "통합 대한항공, '규모의 경제'로 비용 절감·신사업 확대 나선다",
-          "url": "https://www.mt.co.kr/industry/2026/12/01/2026120108503866351",
-          "source": "머니투데이"
+          "title": "“대한방직 부지개발 조속 정상화 위해 조지훈 시장에 협약해지 결단“ 촉구",
+          "url": "https://www.naewoeilbo.com/news/articleView.html?idxno=2466787",
+          "source": "내외일보"
+        },
+        {
+          "title": "전주시의회 “자광 관광타워 착공 지연 책임져야”···협약 원점 재검토 촉구",
+          "url": "https://www.jeonmin.co.kr/news/articleView.html?idxno=450963",
+          "source": "전민일보"
+        }
+      ]
+    },
+    {
+      "keyword": "용인반도체클러스터",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-01T23:30:00.000Z",
+      "picture": "",
+      "category": "IT·과학",
+      "news": []
+    },
+    {
+      "keyword": "마벨",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-01T23:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q",
+      "category": "경제",
+      "news": [
+        {
+          "title": "마벨, 실적 발표 후 시간외거래서↓…4Q 가이던스 '실망'",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01659686645674584",
+          "source": "마켓인"
+        },
+        {
+          "title": "오늘 Lumentum 주가가 반등하는 이유는?",
+          "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2193350",
+          "source": "Investing.com 한국어"
+        },
+        {
+          "title": "[미국 특징주] 마벨, 분기 가이던스 낙관론 충족 실패...시간 외 2% 하락",
+          "url": "https://www.newspim.com/news/view/20261202000056",
+          "source": "뉴스핌"
         }
       ]
     }
