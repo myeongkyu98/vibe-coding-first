@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-02T01:39:44.515Z",
+  "updatedAt": "2026-12-03T00:03:41.184Z",
   "summary": [
     {
       "category": "기타",
-      "count": 3
+      "count": 5
     },
     {
       "category": "스포츠",
@@ -11,249 +11,245 @@
     },
     {
       "category": "경제",
-      "count": 2
-    },
-    {
-      "category": "정치·사회",
       "count": 1
     },
     {
-      "category": "IT·과학",
+      "category": "정치·사회",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "퇴직",
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "startedAt": "2026-12-01T23:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHDvOGYJpUyWg9XMSGE88vphxbwQAFZvxvYi0xDz2eYomYGSC1YdLibFIR5SA",
-      "category": "기타",
-      "news": [
-        {
-          "title": "1인당 224만원…안 찾아간 퇴직연금 1710억, 모바일로 확인해보세요",
-          "url": "https://www.hani.co.kr/arti/society/labor/1289995.html",
-          "source": "한겨레"
-        },
-        {
-          "title": "\"회사가 망했다고 퇴직금 그냥 날리나\"…'몾 찾은 1710억', 챙겨준다",
-          "url": "https://www.etnews.com/20261201000423",
-          "source": "전자신문"
-        },
-        {
-          "title": "“회사 문 닫아 포기했던 퇴직금, 통장에 꽂혔다”…모바일로 찾은 ‘숨은 내 돈’",
-          "url": "https://stock.mk.co.kr/news/view/1208978",
-          "source": "매일경제 마켓"
-        }
-      ]
-    },
-    {
-      "keyword": "김유정",
+      "keyword": "구룡마을",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-01T23:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQe1dAQ2QGOH6m0ppgGuW42IMrCulyLq1Z3zF5ZI5tVks3AzOTPka_xOqxgEw8",
-      "category": "기타",
-      "news": [
-        {
-          "title": "[Y터뷰] '100일의 거짓말' 진선규 \"아내 박보경 허락받고 일본행…영통하며 울기도\"",
-          "url": "https://www.ytn.co.kr/_sn/0117_202612011150141157",
-          "source": "YTN"
-        },
-        {
-          "title": "‘경성의 빌런’ 진선규 “일본서 하루 7시간씩 대사 연습…호평 뿌듯”",
-          "url": "https://www.hani.co.kr/arti/culture/culture_general/1289986.html",
-          "source": "한겨레"
-        },
-        {
-          "title": "진선규 \"가슴 뜨거워진 대본…'사토'라 불리니 대표작 바뀌었죠\"",
-          "url": "https://www.yna.co.kr/view/AKR20261130112200005",
-          "source": "연합뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "엔화",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-02T00:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxd0UbLuKBl4oTHnEV1SIrHyfxKaoDHb4_Ok3_ShAaV0lnMOQl84QzN2-XmCU",
-      "category": "경제",
-      "news": [
-        {
-          "title": "1320원대 안착한 환율…연말 '24조 역외송금' 변수될까 [분석+]",
-          "url": "https://www.hankyung.com/article/2026120121136",
-          "source": "한국경제"
-        },
-        {
-          "title": "[신윤우의 외환분석] 축적된 상승 에너지",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447600",
-          "source": "연합인포맥스"
-        },
-        {
-          "title": "19년 만에 최저 수준으로 떨어진 엔화 가치",
-          "url": "https://www.newsis.com/view/NISI20261202_0021552398",
-          "source": "뉴시스"
-        }
-      ]
-    },
-    {
-      "keyword": "필라데피아 대 멤피스",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-02T00:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoc9bo2pvL6kYC1BiGB8sgPf3aH5QtZVr4CNqK6gUlG1UYftveppRu_SwyJ7A",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Grizzlies vs. 76ers Injury Report: 9 Players Ruled Out",
-          "url": "https://sports.yahoo.com/nba/articles/grizzlies-vs-76ers-injury-report-194752197.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Sixers welcome some returning starters as Memphis arrives in Philadelphia",
-          "url": "https://www.libertyballers.com/76ers-game-previews/103104/philadelphia-76ers-sixers-welcome-returning-starters-memphis-grizzlies-arrives-philadelphia-nba",
-          "source": "Liberty Ballers"
-        },
-        {
-          "title": "Embiid and James both in vs. Grizzlies as Sixers hone back-to-backs plan",
-          "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injuries-lebron-james-joel-embiid-sixers-vs-grizzlies/770704/",
-          "source": "NBC Sports Philadelphia"
-        }
-      ]
-    },
-    {
-      "keyword": "인천발 ktx",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-01T23:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrAd4vOZsEdiIi3oPLriic3uLZOiRTCEG4CEDi9Tl2FHtKYLGRz_DVFPcl7Vk",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "박해철 의원, 초지역 KTX 공사 현장 점검...역사 증축 공정률 84.7%",
-          "url": "https://www.kmaeil.com/news/articleView.html?idxno=660530",
-          "source": "경인매일"
-        },
-        {
-          "title": "인천발 KTX 개통, 빨라야 내년 4월…변수는 기관사 실무수습? [PICK]",
-          "url": "https://www.redaily.co.kr/news/articleView.html?idxno=18337",
-          "source": "철도경제신문"
-        },
-        {
-          "title": "인천발 KTX, 14일 영업시운전 예정… 안산 초지역 증축 공정률 84.7%",
-          "url": "https://www.thereport.co.kr/news/articleView.html?idxno=93908",
-          "source": "더리포트"
-        }
-      ]
-    },
-    {
-      "keyword": "일본 u-17 축구 국가대표팀",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-01T23:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmXWi-U3tfdYaJoSdpzhp43AvT0GBsgChrj979_8IMYJNi93Xxiu7ltIKhHHM",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "조별리그에만 9만 6천 관중 운집, 한국 해트트릭 작렬한 월드컵 ‘U-17 분위기 활활’",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022604",
-          "source": "SPOTV NEWS"
-        },
-        {
-          "title": "이제 토너먼트다! 32강전 스타트→크로아티아 vs 우루과이, 멕시코 vs 아르헨티나 '빅뱅'[U17월드컵]",
-          "url": "https://www.mydaily.co.kr/page/view/2026113018195892980",
-          "source": "마이데일리"
-        },
-        {
-          "title": "U17 월드컵 한일전 앞두고 달아오르는 현지 분위기! ‘여기서 잘해서 빅리그 가겠습니다’",
-          "url": "https://www.footballist.co.kr/news/articleView.html?idxno=217434",
-          "source": "풋볼리스트"
-        }
-      ]
-    },
-    {
-      "keyword": "필라델피아 필리스",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-01T23:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU3y-9McNv2LCNqwBxCRd-C1oY8F-IZRBMYsAv_IKc5gqoQXpf1E558wkBzXA",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "중견수 FA 드디어 터졌다! → 1년 계약으로 사실상 재수. 2할치고 나름 거액",
-          "url": "https://www.chosun.com/sports/world-baseball/2026/12/01/GFRDGZDDHFSGCMBRMQZTQMRUMI/",
-          "source": "조선일보"
-        },
-        {
-          "title": "MLB 필라델피아, 바쇼·토레스 영입 합의…각각 1년 1200만 달러",
-          "url": "https://www.newsis.com/view/NISX20261201_0003890579",
-          "source": "뉴시스"
-        },
-        {
-          "title": "필라델피아, 계속되는 타선 보강...외야수 라우레아노 영입",
-          "url": "https://www.mk.co.kr/news/sports/12223554",
-          "source": "매일경제"
-        }
-      ]
-    },
-    {
-      "keyword": "전주시장",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-02T00:00:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1-qWUCUzufAYJHPFjZxP5Iqz007lYMldDT5uqheTJu5-gLCKzCuzLv_gV17Q",
-      "category": "기타",
-      "news": [
-        {
-          "title": "전북시민단체 \"전주시장, 옛 대한방직 부지 협약 해지해야\"",
-          "url": "https://www.yna.co.kr/view/AKR20261130084600055",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "“대한방직 부지개발 조속 정상화 위해 조지훈 시장에 협약해지 결단“ 촉구",
-          "url": "https://www.naewoeilbo.com/news/articleView.html?idxno=2466787",
-          "source": "내외일보"
-        },
-        {
-          "title": "전주시의회 “자광 관광타워 착공 지연 책임져야”···협약 원점 재검토 촉구",
-          "url": "https://www.jeonmin.co.kr/news/articleView.html?idxno=450963",
-          "source": "전민일보"
-        }
-      ]
-    },
-    {
-      "keyword": "용인반도체클러스터",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-01T23:30:00.000Z",
+      "startedAt": "2026-12-02T22:50:00.000Z",
       "picture": "",
-      "category": "IT·과학",
+      "category": "기타",
       "news": []
     },
     {
-      "keyword": "마벨",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-01T23:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q",
+      "keyword": "상장폐지",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-02T22:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9M2mkkD5x5rFrrnYrGmfco5DANFxTgM9UK9XUbCjVrCx9lan0u8luLpZOOj4",
       "category": "경제",
       "news": [
         {
-          "title": "마벨, 실적 발표 후 시간외거래서↓…4Q 가이던스 '실망'",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01659686645674584",
-          "source": "마켓인"
+          "title": "시가총액만 보지 않고 기업의 '실질 가치'도 함께 봅니다! - 카드/한컷 | 멀티미디어",
+          "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148976979&pWise=mSub&pWiseSub=C4",
+          "source": "대한민국 정책브리핑"
         },
         {
-          "title": "오늘 Lumentum 주가가 반등하는 이유는?",
-          "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2193350",
-          "source": "Investing.com 한국어"
+          "title": "“상장만 하면 지원 끊겨”…1천원 동전주 퇴출에 중기 아우성 [경기·인천 코스닥을 묻다 ③]",
+          "url": "https://www.kyeonggi.com/article/20261201580463",
+          "source": "경기일보"
         },
         {
-          "title": "[미국 특징주] 마벨, 분기 가이던스 낙관론 충족 실패...시간 외 2% 하락",
-          "url": "https://www.newspim.com/news/view/20261202000056",
-          "source": "뉴스핌"
+          "title": "중기부 “코스닥 상폐기준에 수익 반영…시총 300억 미만 20∼30% 구제”",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8726974",
+          "source": "KBS 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "미인 대회",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-02T22:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKKSgWbRC37EfIR0wwHiOTzY2jzq8vaBB-Dwl5YvLuDTfwfORq4xDleoF05PQ",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "韓·베트남 혼혈 최초 미인대회 입상 \"내 정체성? 나는 그냥 나다\"",
+          "url": "https://www.chosun.com/international/international_general/2026/12/03/F67BGRRSFBH25OOJR3H6M32AJA/",
+          "source": "조선일보"
+        },
+        {
+          "title": "미인대회 우승자, 왕관 빼앗겼다…단톡방 충격 대화 뭐길래",
+          "url": "https://www.joongang.co.kr/article/25483101",
+          "source": "중앙일보"
+        },
+        {
+          "title": "\"미스유니버스 단톡방서 모욕, 조롱\"…2026년 우승자 왕관 박탈당했다",
+          "url": "https://www.news1.kr/world/global-topic/6368497",
+          "source": "뉴스1"
+        }
+      ]
+    },
+    {
+      "keyword": "fc barcelona vs atlético madrid standings",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-02T22:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRy2GCn64No6uZW9BAWdz6Oq2S4MWqoB4LA2zPhf5M6OC2e7LDgb-56MK7nBRI",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Barcelona beat Atletico to restore six-point lead",
+          "url": "https://www.bbc.com/sport/football/live/crp3ev58j54lt",
+          "source": "BBC"
+        },
+        {
+          "title": "Barcelona lead Atletico Madrid 1-0 at halftime after Raphinha penalty",
+          "url": "https://biz.chosun.com/en/en-sports/2026/12/03/NEDYBBCBXVAS5HGCH3E4BXJAYA/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "Licensable picture: LaLiga - FC Barcelona v Atletico Madrid",
+          "url": "https://www.reutersconnect.com/item/laliga-fc-barcelona-v-atletico-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzIxUU05WFo",
+          "source": "Reuters Connect"
+        }
+      ]
+    },
+    {
+      "keyword": "별자리",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-02T23:00:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF8fVZ52FRFPFRB-04zOc0QnhEYA9SlXykVi9VR2mYrF6XuXDzG79fI52vLAI",
+      "category": "기타",
+      "news": [
+        {
+          "title": "[오늘의 운세] 2026년 12월 03일 별자리 운세",
+          "url": "https://m.ytn.co.kr/news_view.amp.php?param=0121_202612030000000002",
+          "source": "YTN"
+        },
+        {
+          "title": "[오늘의 운세] 12월 3일 목요일 (음력 10월 25일 辛亥)",
+          "url": "https://www.chosun.com/national/national_general/2026/12/02/JDDTUSXHMRCLDDSIDX3BJUCXCE/",
+          "source": "조선일보"
+        },
+        {
+          "title": "[오늘의 운세/12월 3일]",
+          "url": "https://www.donga.com/news/Culture/article/all/20261203/135133721/2",
+          "source": "동아일보"
+        }
+      ]
+    },
+    {
+      "keyword": "이삭토스트",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-02T22:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZrbs4GCNRfzTWYhqgVmBSEFgG0A5jgktb5YomBjXhZmRxNe63qznDz7RHfRQ",
+      "category": "기타",
+      "news": [
+        {
+          "title": "\"사장님은 전생에 나라를 구했나?\"...600만 뷰 알바생 [나우쇼츠]",
+          "url": "https://www.ytn.co.kr/_ln/0103_202612021222316790",
+          "source": "YTN"
+        },
+        {
+          "title": "’어떻게 굽길래?’ 토스트 영상 하나로 650만여 뷰…“1인 3역“ 알바생",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261202142245bSe",
+          "source": "연합뉴스TV"
+        },
+        {
+          "title": "이삭토스트 알바 영상 500만 회 돌파…왜? [현장영상]",
+          "url": "https://ichannela.com/news/detail/000000562526.do",
+          "source": "채널A"
+        }
+      ]
+    },
+    {
+      "keyword": "보조금",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-02T22:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr6Z1eEUmSfz2_apKJDArX9SqCUUn4ttTVEft5zAUAJKY5P5LEvc6cjAw88Xo",
+      "category": "기타",
+      "news": [
+        {
+          "title": "배터리 빌려 타면‥국산 전기차 얼마나 싸질까?",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870528_37012.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "기아 'EV5' 244만원 세액공제땐 … 中 BYD보다 131만원 싸진다",
+          "url": "https://www.mk.co.kr/news/business/12224307",
+          "source": "매일경제"
+        },
+        {
+          "title": "\"테슬라 사려고 했는데\" 1000만원 못 받나...보조금 '중단' 가능성",
+          "url": "https://www.mt.co.kr/economy/2026/12/03/2026120219280349287",
+          "source": "머니투데이"
+        }
+      ]
+    },
+    {
+      "keyword": "오마이 뉴스",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-02T22:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4TPjYaThXQdZDtVPZdm7i61okaiz4H7y4lWOAJhehy_XGWIckIGgylwMD88I",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "“유시민, 정권 비판에 너무 열심···진단·대안이 정치권이나 언론이 늘 하던 소리”",
+          "url": "https://weekly.khan.co.kr/article/202612022305001",
+          "source": "주간경향"
+        },
+        {
+          "title": "\"유시민 작가, 고맙다\"는 박용진의 반어법",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290525",
+          "source": "OhmyNews"
+        },
+        {
+          "title": "유시민, 이번엔 李 경제정책 호된 비판···“당장 죽는데 뭔 미래?”",
+          "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026204",
+          "source": "CNB뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "라요 마하다혼다 대 마요르카",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-02T22:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjULej2fq8UIB50Kl9IbaV__cJX41NtqMMhd1siGN7bqicVaVQldVMwl9HDhw",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Rayo Majadahonda vs Mallorca Live Stream – Where to Watch Copa del Rey Free in HD | All Football",
+          "url": "https://m.dongqiudi.com/en/live/4673364",
+          "source": "懂球帝"
+        },
+        {
+          "title": "Rayo Majadahonda vs Mallorca Predictions, Picks & Odds – 02/12/2026",
+          "url": "https://www.toffeeweb.com/int/rayo-majadahonda-vs-mallorca-predictions-picks-odds-02-12-2026/",
+          "source": "ToffeeWeb"
+        },
+        {
+          "title": "Rayo Majadahonda vs Mallorca: where to watch and prediction",
+          "url": "https://www.tufutbolero.com/en/match/rayo-majadahonda-mallorca-copa-del-rey-2026-27-round-2",
+          "source": "Tu Futbolero"
+        }
+      ]
+    },
+    {
+      "keyword": "барселона – атлетико мадрид",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-02T22:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkTQXWDs8U2KXsW0RxREm8ZbJvGhIRXrI2Z4_xmgLEJ9pAY3ymvSrWs7WQLyY",
+      "category": "기타",
+      "news": [
+        {
+          "title": "«Барселона» победила «Атлетико» в матче Ла Лиги, Ямаль не смог доиграть встречу",
+          "url": "https://news.sportbox.ru/Vidy_sporta/Futbol/Evropejskie_chempionaty/Ispaniya/spbnews_NI2392316_Barselona_pobedila_Atletiko_v_matche_La_Ligi_Jamal_ne_smog_doigrat_vstrechu",
+          "source": "Sportbox"
+        },
+        {
+          "title": "В пользу «Барсы» назначили пенальти после подножки Коке Ямалю в штрафной «Атлетико». Рафинья забил с точки",
+          "url": "https://sportmail.ru/news/others/72993364/",
+          "source": "Спорт Mail"
+        },
+        {
+          "title": "Испания готовится к битве между \"Барселоной\" и \"Атлетико\" в Ла Лиге",
+          "url": "https://www.zakon.kz/sport/6540752-ispaniya-gotovitsya-k-bitve-mezhdu-barselonoy-i-atletiko-v-la-lige.html",
+          "source": "Новости Zakon.kz"
         }
       ]
     }
