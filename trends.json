@@ -1,271 +1,275 @@
 {
-  "updatedAt": "2026-12-04T13:30:38.048Z",
+  "updatedAt": "2026-12-04T21:52:46.105Z",
   "summary": [
     {
-      "category": "기타",
-      "count": 7
-    },
-    {
-      "category": "생활·날씨",
-      "count": 1
-    },
-    {
       "category": "스포츠",
+      "count": 3
+    },
+    {
+      "category": "기타",
+      "count": 3
+    },
+    {
+      "category": "경제",
+      "count": 2
+    },
+    {
+      "category": "IT·과학",
       "count": 1
     },
     {
-      "category": "연예",
+      "category": "정치·사회",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "내일 날씨",
-      "traffic": "200000+",
-      "trafficValue": 200000,
-      "startedAt": "2026-12-04T11:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToUUTEeUapFtMn0tPX60GHlH4Nwyo7KKXTQKDdYl7BHZdTyBO7q9i0k_JzlVI",
-      "category": "생활·날씨",
-      "news": [
-        {
-          "title": "주말 최고 120㎜ 이상 많은 비…내주 중반까지 '겨울 장마'",
-          "url": "https://www.yna.co.kr/view/AKR20261204148900530",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "[날씨] 토요일·일요일 전국에 큰비...강풍과 벼락도 주의",
-          "url": "https://www.ytn.co.kr/_ln/0108_202612042150364798",
-          "source": "YTN"
-        },
-        {
-          "title": "12월 첫 주말 ‘한겨울 장대비’…강원·제주 산지 120㎜ 넘는 곳도",
-          "url": "https://www.hani.co.kr/arti/science/science_general/1290613.html",
-          "source": "한겨레"
-        }
-      ]
-    },
-    {
-      "keyword": "weather tomorrow",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-04T11:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTKDaEHxM9HZV5HyTUMeF7g5rmZbnBL1sv06kRs7oFouMcsHt9BTpb1IIfsIg",
-      "category": "기타",
-      "news": [
-        {
-          "title": "Milwaukee weather: Afternoon and evening showers",
-          "url": "https://www.fox6now.com/video/fmc-lnju8hxb65o557mi",
-          "source": "FOX6 News Milwaukee"
-        },
-        {
-          "title": "Soaking rain moves in as temperatures remain mild",
-          "url": "https://fox11online.com/weather/weather-stories/soaking-rain-moves-in-as-temperatures-remain-mild",
-          "source": "WLUK"
-        },
-        {
-          "title": "Rain and not snow on Friday in SE Wisconsin",
-          "url": "https://www.wisn.com/article/rain-and-not-snow-on-friday-in-se-wisconsin/74606020",
-          "source": "WISN"
-        }
-      ]
-    },
-    {
-      "keyword": "thời tiết ngày mai",
+      "keyword": "치어리더",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-04T11:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ059AmvVHWwOjIF2JAJOvJ78Zro0vgKgj7gtCflOV89mWhOtN4xc-6MsMplig",
-      "category": "기타",
-      "news": [
-        {
-          "title": "Ngày 5/12 có sương mù và sương mù nhẹ rải rác, ngày trời nắng",
-          "url": "https://baocaobang.vn/ngay-5-12-co-suong-mu-va-suong-mu-nhe-rai-rac-ngay-troi-nang-3195120.html",
-          "source": "Báo Cao Bằng"
-        },
-        {
-          "title": "Dự báo thời tiết ở TPHCM và Nam Bộ ngày 5.12",
-          "url": "https://laodong.vn/ldt/moi-truong/du-bao-thoi-tiet-o-tphcm-va-nam-bo-ngay-512-1811517.ldo",
-          "source": "Laodong.vn"
-        },
-        {
-          "title": "Dự báo thời tiết ngày mai 5.12 trên cả nước",
-          "url": "https://laodong.vn/moi-truong/du-bao-thoi-tiet-ngay-mai-512-tren-ca-nuoc-1811509.ldo",
-          "source": "Laodong.vn"
-        }
-      ]
-    },
-    {
-      "keyword": "south africa vs bangladesh",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-04T11:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcwnjT5gaqzP8-Vpmka7ZCyH_pYm0-2Oxdpz-i1Tf0aGOf1HWgsjGANmjNE58",
+      "startedAt": "2026-12-04T19:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyfEwHwA67k8mhtQ_gf_TFTJ4DoYXI978GHU2CJ0sC01NktJldCqwa46Ru1Co",
       "category": "스포츠",
       "news": [
         {
-          "title": "SA vs BAN 2026/27, SA vs BAN 2nd ODI Match Preview - Super South Africa look to continue hot streak",
-          "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-odi-1525665/match-preview",
-          "source": "Cricinfo"
+          "title": "25점 차를 뒤집었다! '종료 2초 전 신동혁 위닝샷' 삼성, KCC에 94-93 대역전승...단독 선두 질주",
+          "url": "https://www.mt.co.kr/sports/2026/12/05/202612050037778908O",
+          "source": "머니투데이"
         },
         {
-          "title": "Bangladesh Elects to Bowl as South Africa Changes Three Players",
-          "url": "https://cwibc.co.id/en/bangladesh-bowl-south-africa-changes",
-          "source": "cwibc.co.id"
+          "title": "프로농구 삼성, KCC에 25점 뒤지다 역전승…2연승+선두 질주",
+          "url": "https://www.donga.com/news/Sports/article/all/20261205/135147257/1",
+          "source": "동아일보"
         },
         {
-          "title": "No room for complacency as Tristan Stubbs calls for sharper Proteas execution in Gqeberha",
-          "url": "https://sundayindependent.co.za/sport/cricket/proteas/2026-12-03-no-room-for-complacency-as-tristan-stubbs-calls-for-sharper-proteas-execution-in-gqeberha/",
-          "source": "sundayindependent.co.za"
+          "title": "'25점차 뒤집기' 삼성, 대역전극으로 KCC 제압…단독 선두 유지",
+          "url": "https://www.newsis.com/view/NISX20261204_0003896803",
+          "source": "뉴시스"
         }
       ]
     },
     {
-      "keyword": "погода завтра",
+      "keyword": "툴루즈 대 psg",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-04T19:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOZSdd2ECdor5kd0VrFY8lG4GMXqLjT3yIMfHYdR2ulf-xF3dN4X_bHm3pOvA",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "축구: PSG, 2026년 리그 1 첫 30경기에서 모두 득점",
+          "url": "https://www.sortiraparis.com/ko/palieseo-hal-il/psg/articles/360343-chuggu-psg-2026nyeon-ligeu-1-cheos-30gyeong-gieseo-deugjeom",
+          "source": "Sortir à Paris"
+        },
+        {
+          "title": "툴루즈 vs 파리 생제르맹 경기 예측: 우승 경쟁의 뜨거운 승부",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-toulouse-vs-paris-saint-germain-diem-nong-cuoc-dua-top-dau",
+          "source": "Vietnam.vn"
+        },
+        {
+          "title": "랑스, 앙제 5-2 완파…파리 생제르맹, 로리앙 2-0 제압 : 리그1",
+          "url": "https://news.jkn.co.kr/post/1130484",
+          "source": "재경일보"
+        }
+      ]
+    },
+    {
+      "keyword": "아시안 게임",
       "traffic": "1000+",
       "trafficValue": 1000,
-      "startedAt": "2026-12-04T11:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYDoNNsmwyp_2JFmOmf8QG1rgY0YGWhc8nazFDnn641MD_ggiS64rRcJx_LEs",
-      "category": "기타",
+      "startedAt": "2026-12-04T19:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_8_Osb8R0GwJgGrNTlYJxN-lT-yYDzvvLhW77pAtOs4e5bWbraUuAuUa0WyY",
+      "category": "IT·과학",
       "news": [
         {
-          "title": "В выходные в Иркутске прогнозируют до -25 градусов",
-          "url": "https://www.irk.ru/news/20261204/weather/",
-          "source": "Твой Иркутск"
+          "title": "[단독] 아시안게임 병역특례 '제외' 권고‥올림픽 3위 기준은 유지",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6870796_37004.html",
+          "source": "MBC 뉴스"
         },
         {
-          "title": "Морозы до −45 градусов и температурные качели: синоптики дали прогноз на декабрь в Приангарье",
-          "url": "https://bst.bratsk.ru/news/83124",
-          "source": "Братская студия телевидения"
+          "title": "‘전역모 세레모니’ 영향 미쳤나…AG 金 병특 폐지, 올림픽은 유지",
+          "url": "https://www.koreadaily.com/article/20261203011810854",
+          "source": "미주중앙일보"
         },
         {
-          "title": "Иркутскую область засыплет в декабре: аномальное количество осадков выпадет в регионе",
-          "url": "https://irkutskmedia.ru/news/2700675/",
-          "source": "IrkutskMedia"
+          "title": "[에디터픽] 금메달 따도 \"군대는 가야지?\"..'병특' 후폭풍 결국",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878248",
+          "source": "SBS 뉴스"
         }
       ]
     },
     {
-      "keyword": "cuaca besok",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-04T11:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXx1nxJZ51XqU2PYVrqkOqC0Zz2Bk5dikiFAQ2TBr8bsLJzCYbBHrVn0VbjV8",
-      "category": "기타",
-      "news": [
-        {
-          "title": "BMKG Peringatkan Hujan di Jabodetabek 5-6 Desember, Bogor hingga Jakarta Waspada",
-          "url": "https://megapolitan.kompas.com/read/2026/12/04/20013071/bmkg-peringatkan-hujan-di-jabodetabek-5-6-desember-bogor-hingga-jakarta",
-          "source": "Kompas.com"
-        },
-        {
-          "title": "Kalsel Terancam Hujan Petir Hari Ini, Bagaimana Cuaca Kaltim dan Kalteng?",
-          "url": "https://www.eksposkaltim.com/berita-19636-kalsel-terancam-hujan-petir-hari-ini-bagaimana-cuaca-kaltim-dan-kalteng-.html",
-          "source": "EKSPOSKALTIM"
-        },
-        {
-          "title": "Prakiraan Cuaca Jakarta Hari Ini, BMKG: Seluruh Wilayah Diprediksi Berawan",
-          "url": "https://sudutpandang.id/prakiraan-cuaca-jakarta-hari-ini-bmkg-seluruh-wilayah-diprediksi-berawan/",
-          "source": "Sudutpandang.id"
-        }
-      ]
-    },
-    {
-      "keyword": "xsmb",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-04T11:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQonR3_DBCZHMuTzs6fYVZyy2bKFievzp_8vpqz7QtcCKH_xawbVAgWZSxC-_8",
-      "category": "기타",
-      "news": [
-        {
-          "title": "XSMB 4/12 - Kết quả xổ số miền Bắc hôm nay 4/12/2026",
-          "url": "https://cafef.vn/xsmb-4-12-ket-qua-xo-so-mien-bac-hom-nay-4-12-2026-188261204175947044.chn",
-          "source": "CafeF"
-        },
-        {
-          "title": "kết quả 200 ngày xổ số miền bắc - Ứng dụng trên Google Play",
-          "url": "https://www.haui.edu.vn/diemdanh-20261204/ket-qua-200-ngay-xo-so-mien-bac/",
-          "source": "ĐẠI HỌC CÔNG NGHIỆP HÀ NỘI || HaUI"
-        },
-        {
-          "title": "Kết quả xổ số miền Bắc hôm nay ngày 3/12/2026: XSMB thứ Năm 3/12",
-          "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-3-12-2026-xsmb-thu-nam-3-12-2581089.html",
-          "source": "Báo VietNamNet"
-        }
-      ]
-    },
-    {
-      "keyword": "정연",
+      "keyword": "폐암",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-04T12:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT0gGccFbPEvnMY_PrZwT_HGED_MKlEPtlZYflWOMXF9YSabD_oeaoj22l2Pk",
-      "category": "연예",
-      "news": [
-        {
-          "title": "트와이스 정연, 슬림해지니 청순미 폭발..시선강탈",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/03/HFSDGZBWMJRGMNBXMM3TGN3GGQ/",
-          "source": "조선일보"
-        },
-        {
-          "title": "트와이스 아닌 배우 유정연, 허광한과 설렘 케미",
-          "url": "https://sports.khan.co.kr/article/202612041713003",
-          "source": "스포츠경향"
-        },
-        {
-          "title": "트와이스 정연, 허광한 만났다…뮤비 속 격투하다 포옹하는 '엽기 커플'",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6373893",
-          "source": "뉴스1"
-        }
-      ]
-    },
-    {
-      "keyword": "김용건",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-04T11:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxren0jqay6KySlSgOmwnpsQzqUFsEmdQxKJZQIp0Vn9vO0ja36Z6NGGBirnY",
+      "startedAt": "2026-12-04T20:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQScT_mnnePpnkVxKkJJMIQoTRtjMKk2jm7frKFoNL-0jKzf3K3EwRnFGVH8s0",
       "category": "기타",
       "news": [
         {
-          "title": "\"31년 떨어져 지냈다\"...박정수, 둘째 딸 생각에 '울컥'",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120320541450505",
+          "title": "장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계 입증 어렵다고?",
+          "url": "https://www.khan.co.kr/article/202612041321001",
+          "source": "경향신문"
+        },
+        {
+          "title": "WHO FCTC 수장 \"한국, '로고 없는' 표준담뱃갑 도입할 때…판촉도 막아야\"",
+          "url": "https://www.mt.co.kr/thebio/2026/12/04/2026120411071824909",
           "source": "머니투데이"
         },
         {
-          "title": "박정수 230억 빌딩, 정을영 명의로 바꾸면?…증여세가 '헉'",
-          "url": "https://www.hankyung.com/article/202612037235H",
-          "source": "한국경제"
-        },
-        {
-          "title": "박정수, ‘정경호父’ ♥정을영과 25년째 사실혼…압구정 건물도 공개 (유퀴즈)",
-          "url": "https://sports.donga.com/ent/article/all/20261203/135136015/1",
-          "source": "스포츠동아"
+          "title": "\"흡연자 책임 따질 때 담배회사가 공개 안 한 정보도 고려해야\"",
+          "url": "https://stock.mk.co.kr/news/view/1211460",
+          "source": "매일경제 마켓"
         }
       ]
     },
     {
-      "keyword": "조윤희",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-04T11:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRXdriz-ySLXQBnlIK0c9pNZE6BoJnwRMjFFO0aQwdRD9X3mq-d8Enj1aiAS0",
-      "category": "기타",
+      "keyword": "대공황",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-04T19:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0eDNnawCZ_LNLGj4or0eqTpMNMXy7xJkEh7fUQythlLgmgp6EsAlHjFKscDM",
+      "category": "경제",
       "news": [
         {
-          "title": "\"딸, 아빠 닮아 고맙다\"…'이혼' 조윤희, 전남편 이동건 언급",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120409164223537",
-          "source": "머니투데이"
+          "title": "AI發 암호 위협에 빅테크 경고…정부 \"PQC전환 가이드라인 준비\"(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261204120551017",
+          "source": "연합뉴스"
         },
         {
-          "title": "조윤희, 훌쩍 자란 딸 로아 공개…전남편 이동건에 \"고맙다\"",
-          "url": "https://www.newsis.com/view/NISX20261204_0003896189",
+          "title": "[비트코인 폭락] \"비트코인 720만개, 양자컴 위협 노출\"",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002629",
+          "source": "IT조선"
+        },
+        {
+          "title": "양자컴·보안주, AI발 보안 위협 우려에 라닉스 상한가·엑스게이트 24% 급등",
+          "url": "https://stock.mk.co.kr/news/view/1211520",
+          "source": "매일경제 마켓"
+        }
+      ]
+    },
+    {
+      "keyword": "쇼트트랙",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-04T19:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLgn2xcpE6HFwQqzNF7mr-J7IWtGq1cruqpnMnn53VfCP2kwWfUeE0TDZ05ho",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "쇼트트랙 최민정, 월드투어 5차대회 첫날 전종목 1위 예선 통과",
+          "url": "https://www.yna.co.kr/view/AKR20261204171200007",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "쇼트트랙 최민정, 월드투어 1000m 5연속 우승 도전…전 종목 예선 통과",
+          "url": "https://www.newsis.com/view/NISX20261204_0003896752",
           "source": "뉴시스"
         },
         {
-          "title": "조윤희, 이동건 닮은 딸 로아 말솜씨에 “너무 고맙다” (솔로라서2)",
-          "url": "https://sports.donga.com/ent/article/all/20261204/135142935/1",
-          "source": "스포츠동아"
+          "title": "'은퇴 예고' 쇼트트랙 에이스 최민정, 월드투어 5차 대회 첫날 '전종목 1위' 예선 통과",
+          "url": "https://www.chosun.com/sports/sports_general/2026/12/05/GAZDOOBVGZSGKNJYGZRWMOJTMU/",
+          "source": "조선일보"
+        }
+      ]
+    },
+    {
+      "keyword": "테니스",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-04T20:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGe1iP4sRw3nnf_IPsiuapg0bkUzBQr2R-13IPAhoMfIuDDsE6BghtGaN56HQ",
+      "category": "기타",
+      "news": [
+        {
+          "title": "평창군 테니스 동호인들, 평창 인재 육성 장학금 200만원 기탁…대회 수익금 모아",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772916",
+          "source": "국제뉴스"
+        },
+        {
+          "title": "한국부인회 평창군지회, 지역인재 육성 장학금 100만 원 기탁",
+          "url": "https://www.ysshinmun.com/news/articleView.html?idxno=13854",
+          "source": "영서신문"
+        },
+        {
+          "title": "[포토뉴스]진부면 삼형제, 평창군에 장학금 2천만원 기탁",
+          "url": "https://www.kwnews.co.kr/article/20261201500531",
+          "source": "강원일보"
+        }
+      ]
+    },
+    {
+      "keyword": "코인판",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-04T20:20:00.000Z",
+      "picture": "",
+      "category": "경제",
+      "news": [
+        {
+          "title": "\"비트코인 (지금은) 안전해\" 모호했던 일런 머스크 \"장기미래 밝다\"",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01820406645675240",
+          "source": "마켓인"
+        },
+        {
+          "title": "AI가 언젠가 비트코인 암호 장벽까지 뚫을까 [트럼프 스톡커]",
+          "url": "https://www.sedaily.com/article/20122718",
+          "source": "서울경제"
+        },
+        {
+          "title": "비트코인 보안 논란에 머스크·세일러·허이…엇갈린 시각",
+          "url": "https://news.tf.co.kr/read/world/2396885.htm",
+          "source": "더팩트"
+        }
+      ]
+    },
+    {
+      "keyword": "psg",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-04T20:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTq5jrAdQN_nbLnaMWbx-UQnn3bHtwRfFA5VuP9VmFt49a9sJoqUGbQV4GPN3g",
+      "category": "기타",
+      "news": [
+        {
+          "title": "Nuno Mendes de retour dans le groupe du PSG à Toulouse",
+          "url": "https://www.tufutbolero.com/fr/actualites/nuno-mendes-de-retour-dans-le-groupe-du-psg-a-toulouse-8b4b76",
+          "source": "Tu Futbolero"
+        },
+        {
+          "title": "Onze de départ au Stadium",
+          "url": "https://www.psg.fr/content/onze-de-depart-au-stadium-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/",
+          "source": "Paris Saint-Germain"
+        },
+        {
+          "title": "Ligue 1 - Les notes du PSG face au TFC : Paris enchaîne un 10e succès de rang en championnat et se rassure avant Aston Villa",
+          "url": "https://madeinparisiens.ouest-france.fr/infos/article-ligue-1-les-notes-du-psg-face-au-tfc-paris-enchaine-un-10e-succes-de-rang-en-championnat-et-se-rassure-avant-aston-villa-547978.html",
+          "source": "MadeInParisiens"
+        }
+      ]
+    },
+    {
+      "keyword": "김주애",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-04T20:00:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQc4qaieojk5YxfSeeO7dO7grc2TksZcyrtHhcGuOu57qd4aA8BqtCC2-SRAnk",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "국정원 \"북한 김주애 오빠 있어도 후계자 될 상황 아냐\"",
+          "url": "https://www.ytn.co.kr/_cs/_ln_0101_202612042303434809_005.html",
+          "source": "YTN"
+        },
+        {
+          "title": "국정원 \"김주애 오빠 있더라도 김정은 후계자 될 수 없는 상황\"",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60455",
+          "source": "주간조선"
+        },
+        {
+          "title": "국정원 \"김주애 동생 있는듯, 오빠는 미확인·후계 가능성 X\"…사촌오빠 김한솔은 31세",
+          "url": "https://www.imaeil.com/page/view/2026120420212037312",
+          "source": "매일신문"
         }
       ]
     }
