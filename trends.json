@@ -1,279 +1,267 @@
 {
-  "updatedAt": "2026-12-05T13:03:51.860Z",
+  "updatedAt": "2026-12-05T21:15:25.056Z",
   "summary": [
     {
-      "category": "기타",
-      "count": 3
+      "category": "스포츠",
+      "count": 7
     },
     {
-      "category": "스포츠",
+      "category": "기타",
       "count": 2
     },
     {
       "category": "연예",
-      "count": 2
-    },
-    {
-      "category": "경제",
-      "count": 1
-    },
-    {
-      "category": "정치·사회",
-      "count": 1
-    },
-    {
-      "category": "생활·날씨",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "첼시 대 리버풀",
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "startedAt": "2026-12-05T11:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK5OliXk6DGTAy2BTO6BU4Sb4miW9u3pBzDcBMZ0dFkqQ1tVzie9FeqlJH-_k",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "프로토 승부식 144회차 발매…3연패 끊은 첼시, 4경기 무패 리버풀까지 막아낼까",
-          "url": "https://sports.donga.com/sports/article/all/20261203/135138961/1",
-          "source": "스포츠동아"
-        },
-        {
-          "title": "안방 불패 첼시냐, 원정 무패 리버풀이냐…주말 EPL 빅매치, 프로토 승부식 144회차로 즐긴다",
-          "url": "https://www.mk.co.kr/news/sports/12224994",
-          "source": "매일경제"
-        },
-        {
-          "title": "EPL 이번 주 주요 경기 일정…리버풀·첼시, 아스널·토트넘 격돌",
-          "url": "https://twaslnews1.twaslnews.com/8721413/",
-          "source": "شبكة تواصل الإخبارية"
-        }
-      ]
-    },
-    {
-      "keyword": "chelsea vs liverpool",
+      "keyword": "브렌트퍼드 대 맨 시티",
       "traffic": "1000+",
       "trafficValue": 1000,
-      "startedAt": "2026-12-05T12:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgGe9E23IM-pVuZ2vKtTHOtaCdSFRwB8sv334QN4DXNPVllcn1PfmSFEX-aOg",
+      "startedAt": "2026-12-05T19:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi9Rrhuyi4ZdoHvDngaXohg1P3Sjona0dYUq4PbpYbdVb_imMeyuU4oP-ICsc",
       "category": "스포츠",
       "news": [
         {
-          "title": "Chelsea vs Liverpool: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c51k90y9wp8et",
+          "title": "Brentford vs Manchester City: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c69q8128neeet",
           "source": "BBC"
         },
         {
-          "title": "Chelsea must turn home strength into points",
-          "url": "https://www.dawan.africa/news/chelsea-must-turn-home-strength-into-points",
-          "source": "Dawan Africa"
+          "title": "Brentford vs. Man City LIVE: Premier League score, updates and commentary",
+          "url": "https://www.espn.com/football/story/_/id/50693381/brentford-man-city-live-premier-league-updates",
+          "source": "ESPN"
         },
         {
-          "title": "'Injured again!' - Xabi Alonso confirms Chelsea defender out 'for a while'",
-          "url": "https://theprideoflondon.com/xabi-alonso-confirms-chelsea-defender-injured-again",
-          "source": "The Pride of London"
+          "title": "Keith Andrews exclusive interview: How fearless Brentford are disrupting the Premier League's elite",
+          "url": "https://www.skysports.com/football/news/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
+          "source": "Sky Sports"
         }
       ]
     },
     {
-      "keyword": "로또1253",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-05T11:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa8fZHtSugrqUM619vcjLScXBoWAx35godFryPsyu4zqdKX983gVoLkbcfWxw",
-      "category": "기타",
-      "news": [
-        {
-          "title": "[속보] 로또 1등 16명 16억8천만원씩...당첨자 수 전주와 같아",
-          "url": "https://www.kyeonggi.com/article/20261205580142",
-          "source": "경기일보"
-        },
-        {
-          "title": "제1253회 로또 1등 16명…당첨금 각 16억8143만원",
-          "url": "https://www.khan.co.kr/article/202612052111001",
-          "source": "경향신문"
-        },
-        {
-          "title": "[속보] 로또 1등 16명 16억씩 ‘잭팟’…당첨 번호 ‘6, 12, 16, 20, 32, 41’",
-          "url": "https://www.sedaily.com/article/20123163",
-          "source": "서울경제"
-        }
-      ]
-    },
-    {
-      "keyword": "xsmb",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-05T11:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEtmG_ECem7WugGMZ5WXhdWgjlhgVTeRYZRlk9rhMvQfW2jZdQn1nfp7NMA1o",
-      "category": "기타",
-      "news": [
-        {
-          "title": "kết quả dự đoán xổ số miền bắc - Ứng dụng trên Google Play",
-          "url": "https://www.haui.edu.vn/diemdanh-20261205/ket-qua-du-doan-xo-so-mien-bac/",
-          "source": "ĐẠI HỌC CÔNG NGHIỆP HÀ NỘI || HaUI"
-        },
-        {
-          "title": "Phân tích thống kê XSMB Chủ nhật Ngày 06/12/2026 - Chốt Số Vàng May Mắn",
-          "url": "https://homeup.vn/tin-tuc/phan-tich-thong-ke-xsmb-chu-nhat-ngay-06122026-chot-so-vang-may-man-p7495",
-          "source": "HomeUp"
-        },
-        {
-          "title": "Kết quả xổ số miền Bắc hôm nay ngày 5/12/2026: XSMB thứ Bảy 5/12",
-          "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-5-12-2026-2581722.html",
-          "source": "Báo VietNamNet"
-        }
-      ]
-    },
-    {
-      "keyword": "เชลซี พบ ลิเวอร์พูล",
+      "keyword": "노팅엄 포레스트 대 브라이턴",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-05T12:00:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRU7itPYVxUWredf2GQj-eDPnkrti1NCFNuavmk8hxVX_ZOOn7LWHrNtZN22Tg",
+      "startedAt": "2026-12-05T17:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQY-VgJW4rnYWU63QpvyhayIWAcnIoEpYvdf-ZZa2NFvNcSKaPpJna6RH5Hqpc",
       "category": "기타",
       "news": [
         {
-          "title": "Pedro Neto, Alexis Mac Allister และ Bradley Barcola เสี่ยงแบนเกม Chelsea พบ Liverpool",
-          "url": "https://m.dongqiudi.com/th/news/328536",
-          "source": "懂球帝"
+          "title": "Nottingham Forest 0-0 Brighton: Seagulls held at City Ground and now four Premier League games without a win or a goal",
+          "url": "https://www.skysports.com/football/news/13619629/nottingham-forest-0-0-brighton-seagulls-held-at-city-ground-and-now-four-premier-league-games-without-a-win-or-a-goal",
+          "source": "Sky Sports"
         },
         {
-          "title": "ตารางการแข่งขันฟุตบอลยุโรป: เชลซี พบกับ ลิเวอร์พูล, แมนฯ ยูไนเต็ด ต้องการชัยชนะ",
-          "url": "https://www.vietnam.vn/th/lich-truc-tiep-bong-da-chau-au-chelsea-dai-chien-liverpool-man-united-tim-tran-thang",
+          "title": "Nottingham Forest 0-0 Brighton: What Glasner said",
+          "url": "https://www.bbc.com/sport/football/articles/cjy5x79eg9g4o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+          "source": "BBC"
+        },
+        {
+          "title": "Brighton’s woes continue as blunt attack draws blank at Forest",
+          "url": "https://www.telegraph.co.uk/football/2026/12/05/brightons-woes-continue-blunt-attack-draws-blank-forest/",
+          "source": "The Telegraph"
+        }
+      ]
+    },
+    {
+      "keyword": "프로시노네 대 인테르",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-05T16:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhuI2QDWeXT4ULhneWFBctp3562kvu7TLN78gXaC6GfyZyGy5prJX2Ra4Kv_s",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Drake vs. Michigan State (Dec 5, 2026) Live Score",
+          "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925758",
+          "source": "ESPN"
+        },
+        {
+          "title": "Paris FC vs. Le Mans (Dec 5, 2026) Team Stats",
+          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401876381/league/fra.1",
+          "source": "ESPN"
+        },
+        {
+          "title": "Barcelona vs. Celta Vigo (Dec 5, 2026) Team Stats",
+          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401882783/league/esp.1",
+          "source": "ESPN"
+        }
+      ]
+    },
+    {
+      "keyword": "barcelona vs celta",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-05T20:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWbVXzT76jDaC2czpDAYY_02i_kZZXDjzmtQzkM44EFOK_dQjgVzI5yLYmnyY",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Barcelona - Celta, en directo, el partido de LaLiga en vivo",
+          "url": "https://elpais.com/deportes/futbol/2026-12-05/barcelona-celta-en-directo-el-partido-de-laliga-en-vivo.html",
+          "source": "EL PAÍS"
+        },
+        {
+          "title": "Flick explica las rotaciones de Pedri y Raphinha: \"Tenemos que tener cuidado\"",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259611/flick-explica-rotaciones-pedri-raphinha-cuidado.html",
+          "source": "Mundo Deportivo"
+        },
+        {
+          "title": "Lamine Yamal, baja ante el Celta; Fermín vuelve a la lista",
+          "url": "https://www.tufutbolero.com/novedades/lamine-yamal-baja-ante-el-celta-fermin-vuelve-a-la-lista-475218",
+          "source": "Tu Futbolero"
+        }
+      ]
+    },
+    {
+      "keyword": "세리에 a",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-05T18:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZVwF-xPjRkPzIkpoJpU-9GRTA3-tLKdVlrDIfXpOcvy1i-CUYuybxbfXFIIo",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "[스포츠 영상] AS로마 소울레 완벽한 감아차기‥'이걸 누가 막아?'",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869815_37004.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "말렌이 페널티킥을 실축하면서 로마는 세리에 A 첫 경기에서 패배했다.",
+          "url": "https://www.vietnam.vn/ko/malen-sut-hong-11m-roma-thua-tran-dau-tien-o-serie-a",
           "source": "Vietnam.vn"
         },
         {
-          "title": "LIVE ดูบอลสด เชลซี พบ ลิเวอร์พูล บอลวันนี้ (5 ธ.ค. 69) 19.30 น. พรีเมียร์ลีก 2026-27",
-          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2974825",
-          "source": "thairath.co.th"
+          "title": "볼로냐, AS 로마 1-0 제압… 세리에A 선두 경쟁 요동 : 해외축구",
+          "url": "https://news.jkn.co.kr/post/1146595",
+          "source": "재경일보"
         }
       ]
     },
     {
-      "keyword": "브래드 갈링하우스",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-05T11:00:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdopVkUB_cbFlz-p-KuLhmaAympSN-Ymgm-zRzoVH2NRjC6zQmzwUg8e2WDL0",
-      "category": "경제",
+      "keyword": "비야레알 대 레알 소시에다드",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-05T18:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+      "category": "스포츠",
       "news": [
         {
-          "title": "리플 CEO \"양자컴퓨터 위협 현실…내년까지 대응 서두를 것\"",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02460006645675240",
-          "source": "마켓인"
+          "title": "Villarreal vs Real Sociedad: Spanish La Liga stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cmwy45k4lxxjt",
+          "source": "BBC"
         },
         {
-          "title": "비트코인(BTC) 5만 1,000달러 붕괴…리플(XRP)은 양자컴퓨터 공격에 더 안전할까",
-          "url": "https://www.coinreaders.com/275582",
-          "source": "코인리더스"
+          "title": "Villarreal vs. Real Sociedad - Game Highlights",
+          "url": "https://www.espn.com/video/clip/_/id/50694124/villarreal-vs-real-sociedad-game-highlights",
+          "source": "ESPN"
         },
         {
-          "title": "XRP 원장 재단, 리플·프로젝트 일레븐과 NSA 촉구 직후 다단계 양자 전환 계획 개발",
-          "url": "https://www.wikitree.co.kr/articles/1180245",
-          "source": "위키트리"
+          "title": "Licensable picture: Soccer 2026: Spanish LaLiga: Villarreal CF - Real Sociedad",
+          "url": "https://www.reutersconnect.com/item/soccer-2026-spanish-laliga-villarreal-cf-real-sociedad/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBDTVdNWjc",
+          "source": "Reuters Connect"
         }
       ]
     },
     {
-      "keyword": "육군사관학교",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-05T11:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUanCCvrOU42gMYxd571zEUGwCFGrJ8HTcsdAhFIoIzgVBwND78dAYTUNHMKs",
-      "category": "정치·사회",
+      "keyword": "김훈",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-05T18:00:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXi-1BUWHuOGPwnnEnVSLpV7iT-gx2e4wpQH7zxJ4d_Sj_N3bL8yPiV1xL90w",
+      "category": "연예",
       "news": [
         {
-          "title": "폐교 없다더니… 분노하는 軍 원로들",
-          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60402",
+          "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
+          "url": "https://www.yna.co.kr/view/AKR20261205051000005",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "히트곡 ‘오라리오’ 부른 가수 김훈 별세",
+          "url": "https://www.mk.co.kr/news/society/12226938",
+          "source": "매일경제"
+        },
+        {
+          "title": "‘오라리오’ 부른 80년대 가수 김훈 별세…향년 별세",
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494606",
+          "source": "스페셜타임스"
+        }
+      ]
+    },
+    {
+      "keyword": "축구중계",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-05T17:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-I0H8QeOsBpfIC4086EkGOy2pJgkPff3bX9OjJsZjoMwGZjlAwwzWZRfs3yo",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "축구도 AI는 피할 수 없다",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60412",
           "source": "주간조선"
         },
         {
-          "title": "국군사관학교 창설 기본계획 수정안 쉽게 정리해드립니다 - 영상 | 멀티미디어",
-          "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148977074",
-          "source": "대한민국 정책브리핑"
+          "title": "[스포츠&라이프] 야구·축구, 이제는 `크리에이티브`하게 즐긴다",
+          "url": "https://www.imaeil.com/page/view/2026120114265858904",
+          "source": "매일신문"
         },
         {
-          "title": "[인물포커스]-김순택 경남도의원",
-          "url": "https://news.knn.co.kr/news/article/195284",
-          "source": "부산경남대표방송 KNN 뉴스"
+          "title": "[AWS 리인벤트 2026] 선수들 열정, 데이터 기술로 아로새기다",
+          "url": "https://www.econovill.com/news/articleView.html?idxno=759555",
+          "source": "ER 이코노믹리뷰"
         }
       ]
     },
     {
-      "keyword": "김간지",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-05T10:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIWx0Twi0GhGC0QOUdE8M9G22RY5n7PB5FeDhsN9uPbSaa6gbOAzr5ERyFy0E",
-      "category": "연예",
-      "news": [
-        {
-          "title": "어른들의 사정?···머니그라피, 민희진 출연 방송 통째 폐지",
-          "url": "https://www.khan.co.kr/article/202612051553001",
-          "source": "경향신문"
-        },
-        {
-          "title": "‘민희진 출연 예고’ 유튜브 ‘무아지경’ 전격 폐지…“사업적 관계 고려”",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261205/135148190/1",
-          "source": "동아일보"
-        },
-        {
-          "title": "\"민희진 나온다\" 예고편 공개한 토크쇼…돌연 불방 선언 무슨일?",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120514061843977",
-          "source": "머니투데이"
-        }
-      ]
-    },
-    {
-      "keyword": "류효영",
+      "keyword": "루크 라일리",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-05T12:00:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0pYL1VjZPiG7MBa-OttX5GslTGvn_2OMjURixLRXkZLq6wfzNhcHgrvuCOCg",
-      "category": "생활·날씨",
+      "startedAt": "2026-12-05T20:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXjCAFhpcDsQY-t3x5__JPzVfrPD4GBDDOKkPzmtp_0N2UpAx5e_nWX4wmORM",
+      "category": "기타",
       "news": [
         {
-          "title": "이태성·류효영, 사석에서도 단둘이 만났다…“흔들리다 못해 지진 나는 중”",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261205/135148031/1",
-          "source": "동아일보"
+          "title": "Gabriel Santos | Powered By Positivity",
+          "url": "https://www.ufc.com/news/gabriel-santos-powered-positivity-ufc-saudi-arabia",
+          "source": "UFC.com"
         },
         {
-          "title": "“마음을 더 들킨 것 같은 느낌” 솔직하게 나눠보는 서로의 눈빛♥",
-          "url": "https://ichannela.com/program/clip/000000563087.do",
-          "source": "채널A"
+          "title": "UFC Saudi Arabia results: Luke Riley lashes out at crowd after hard-fought decision win over Gabriel Santos",
+          "url": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-results-luke-202407302.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "'신랑수업2' 이태성, 류효영 초밀착 핑크빛...\"지진 나는 중\" [종합]",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120507597237543",
-          "source": "머니투데이"
+          "title": "Luke Riley: Paddy Pimblett teammate hurls two-word insult at UFC Saudi Arabia crowd",
+          "url": "https://www.independent.co.uk/sport/ufc/luke-riley-fight-ufc-saudi-arabia-gabriel-santos-b3097410.html",
+          "source": "The Independent"
         }
       ]
     },
     {
-      "keyword": "백수련",
+      "keyword": "ufc fight night",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-05T11:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMKcESLMcBOBdMfCu1Zr3gTMz5fUaKOv5pqCObj5ySpw5BsrcpEVuPRk9yWzM",
-      "category": "연예",
+      "startedAt": "2026-12-05T18:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdh_6fqJKMfvF5D1iJgI2QR_jcdtd-gmrtSNN12zs4yoCNMDugeZx4IivQdQM",
+      "category": "스포츠",
       "news": [
         {
-          "title": "90세 백수련, 100억 빚 고백…\"돈 꿔준 배우들 명단\" 눈물",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120513205670013",
-          "source": "머니투데이"
+          "title": "Live Now! UFC Saudi Arabia ‘Adesanya vs. Kopylov’ play-by-play, results & round scoring",
+          "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+          "source": "Sherdog"
         },
         {
-          "title": "'90세' 백수련, 100억대 빚 여전 \"평생 이러고 끝나니…\"",
-          "url": "https://www.chosun.com/entertainments/celebrity/2026/12/05/VCORPTJGTFCZPBSPRW7SGYJU5A/",
-          "source": "조선일보"
+          "title": "Roman Kopylov Is Stepping In To Steal The Show",
+          "url": "https://jp.ufc.com/news/roman-kopylov-stepping-in-to-steal-the-show-ufc-saudi-arabia",
+          "source": "UFC.com"
         },
         {
-          "title": "백수련, 100억 빚 고백 나문희·김영옥이 빌려준 돈도 못 갚았다",
-          "url": "https://www.ajunews.com/view/20261205194541923",
-          "source": "아주경제"
+          "title": "Polymarket Promo Code SBWIRE | $25 Bonus for UFC Fight Night: Adesanya vs Kopylov",
+          "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/05/polymarket-promo-code-sbwire-ufc-fight-night-dec-5/93050147007/",
+          "source": "MMA Junkie"
         }
       ]
     }
