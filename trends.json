@@ -1,275 +1,271 @@
 {
-  "updatedAt": "2026-12-04T21:52:46.105Z",
+  "updatedAt": "2026-12-05T03:27:37.972Z",
   "summary": [
     {
-      "category": "스포츠",
-      "count": 3
-    },
-    {
       "category": "기타",
-      "count": 3
+      "count": 5
     },
     {
-      "category": "경제",
+      "category": "정치·사회",
+      "count": 2
+    },
+    {
+      "category": "생활·날씨",
       "count": 2
     },
     {
       "category": "IT·과학",
       "count": 1
-    },
-    {
-      "category": "정치·사회",
-      "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "치어리더",
+      "keyword": "오경미",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-04T19:50:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyfEwHwA67k8mhtQ_gf_TFTJ4DoYXI978GHU2CJ0sC01NktJldCqwa46Ru1Co",
-      "category": "스포츠",
+      "startedAt": "2026-12-05T02:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJYv2XYvbIfpi3C8QmbyvJ2LPO9dToW46G8CLghddS_49EVbN-oi8AWf-SDqg",
+      "category": "정치·사회",
       "news": [
         {
-          "title": "25점 차를 뒤집었다! '종료 2초 전 신동혁 위닝샷' 삼성, KCC에 94-93 대역전승...단독 선두 질주",
-          "url": "https://www.mt.co.kr/sports/2026/12/05/202612050037778908O",
-          "source": "머니투데이"
+          "title": "오경미 대법관 기조강연문에 나온 시 \"아, 입이 없는 것들...\"",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291565",
+          "source": "OhmyNews"
         },
         {
-          "title": "프로농구 삼성, KCC에 25점 뒤지다 역전승…2연승+선두 질주",
-          "url": "https://www.donga.com/news/Sports/article/all/20261205/135147257/1",
-          "source": "동아일보"
+          "title": "원민경 장관, 현대사회와 성범죄 연구의 공개토론회 참석",
+          "url": "https://www.news1.kr/photos/8248974",
+          "source": "뉴스1"
         },
         {
-          "title": "'25점차 뒤집기' 삼성, 대역전극으로 KCC 제압…단독 선두 유지",
-          "url": "https://www.newsis.com/view/NISX20261204_0003896803",
-          "source": "뉴시스"
+          "title": "‘현성연’ 공개토론회…오경미 대법관 “법 해석으로 기본권 보장해야”",
+          "url": "https://www.joongang.co.kr/article/25484769",
+          "source": "중앙일보"
         }
       ]
     },
     {
-      "keyword": "툴루즈 대 psg",
+      "keyword": "로봇",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-04T19:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOZSdd2ECdor5kd0VrFY8lG4GMXqLjT3yIMfHYdR2ulf-xF3dN4X_bHm3pOvA",
-      "category": "스포츠",
+      "startedAt": "2026-12-05T02:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtn_K_cByPb9BdpBfNnrCSkmwzzwzOiWT54ERkimuSYHbEFh4fugFNjbpBwGY",
+      "category": "IT·과학",
       "news": [
         {
-          "title": "축구: PSG, 2026년 리그 1 첫 30경기에서 모두 득점",
-          "url": "https://www.sortiraparis.com/ko/palieseo-hal-il/psg/articles/360343-chuggu-psg-2026nyeon-ligeu-1-cheos-30gyeong-gieseo-deugjeom",
-          "source": "Sortir à Paris"
+          "title": "“포복하고 로봇늑대 지휘”…中, 휴머노이드 병사 첫 공개",
+          "url": "https://www.donga.com/news/Inter/article/all/20261204/135145099/2",
+          "source": "동아일보"
         },
         {
-          "title": "툴루즈 vs 파리 생제르맹 경기 예측: 우승 경쟁의 뜨거운 승부",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-toulouse-vs-paris-saint-germain-diem-nong-cuoc-dua-top-dau",
-          "source": "Vietnam.vn"
+          "title": "중국, 휴머노이드 병사 군사훈련 장면 첫 공개",
+          "url": "https://www.ytn.co.kr/_ln/0104_202612041507134834",
+          "source": "YTN"
         },
         {
-          "title": "랑스, 앙제 5-2 완파…파리 생제르맹, 로리앙 2-0 제압 : 리그1",
-          "url": "https://news.jkn.co.kr/post/1130484",
+          "title": "[이 시각 세계] 사람 없는 전쟁터?‥중국의 '로봇 군단'",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870887_37012.html",
+          "source": "MBC 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "이란",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-05T01:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHpp4s3mEP4qpSfwKlQsm2tcUUK3gzELBMKnrob2PgCr-bSaLApCb8GTPv0Lc",
+      "category": "기타",
+      "news": [
+        {
+          "title": "미 F-16 전투기, 이란 인근 호르무즈 해협서 추락…조종사는 무인정으로 구조",
+          "url": "https://www.khan.co.kr/article/202612050828001",
+          "source": "경향신문"
+        },
+        {
+          "title": "호르무즈 근처서 美 F-16 추락.. \"이란 미사일에 격추됐을 수도\"",
+          "url": "https://www.chosun.com/international/international_general/2026/12/05/KLAXAHGL5FH6PHA4HKRSQOP6RQ/",
+          "source": "조선일보"
+        },
+        {
+          "title": "미 언론 \"F-16, 이란에 격추 가능성\"‥트럼프 \"격추여부 몰라\"",
+          "url": "https://imnews.imbc.com/news/2026/world/article/6871148_36925.html",
+          "source": "MBC 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "이찬원",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-05T02:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSlgTXKtRemrnKTn-RijvkwoZhRKXpaIS5-I72-VkeSviOvbCGnrw6VF1DLxI",
+      "category": "생활·날씨",
+      "news": [
+        {
+          "title": "‘전지적 참견 시점’ 이찬원, 부모님께 선물한 새 보금자리…대구 본가서 빛난 효심",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=849865",
+          "source": "제민일보"
+        },
+        {
+          "title": "'전참시' 이찬원, 해병대 축제 출격...특급 팬서비스",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120509007296683",
+          "source": "머니투데이"
+        },
+        {
+          "title": "이찬원, 통 큰 효도 플렉스에 깜짝…30년된 부모님 집 전체 리모델링 (전참시)",
+          "url": "https://biz.chosun.com/entertainment/tv/2026/12/03/MI3WKYZYMVRGGODEMY4DKZRUGQ/",
+          "source": "Chosunbiz"
+        }
+      ]
+    },
+    {
+      "keyword": "보이스 피싱",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-05T02:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKAAGsB0b_Q9veRM06pwg7gV2WqdNJIA6xTrRB1FhsbcmoKkbG7-0EhmvdeuU",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "서울 명문대 다니는 중국인 유학생 “생활비 벌려고···” 보이스피싱 수거책 가담",
+          "url": "https://www.khan.co.kr/article/202612050816001",
+          "source": "경향신문"
+        },
+        {
+          "title": "일당 16만원에 혹했다가 ‘날벼락’…서울 명문대생의 위험한 알바 뭐길래",
+          "url": "https://www.mk.co.kr/news/society/12226778",
+          "source": "매일경제"
+        },
+        {
+          "title": "서울 명문대 중국인 유학생, 보이스피싱 수거책 하다 구속 송치",
+          "url": "https://imnews.imbc.com/news/2026/society/article/6871143_36918.html",
+          "source": "MBC 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "김병만",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-05T02:00:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVpuPifR9Ct4zJZHHJdJVCH8CjO9_2nt475vtpJHX0HqzIz6N4XvwpagelDn0",
+      "category": "기타",
+      "news": [
+        {
+          "title": "김병만 \"뉴질랜드 땅 45만평 2억원에 100년 장기임대\"",
+          "url": "https://www.fnnews.com/news/202612010759333876",
+          "source": "파이낸셜뉴스"
+        },
+        {
+          "title": "김병만 “집에서는 내가 막내”…두 아이와 친구처럼 지내는 이유",
+          "url": "https://www.donga.com/news/Culture/article/all/20261201/135120355/2",
+          "source": "동아일보"
+        },
+        {
+          "title": "김병만, 뉴질랜드 대신 제주 택한 이유…“기러기 아빠 싫었다”",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12222083",
+          "source": "매일경제"
+        }
+      ]
+    },
+    {
+      "keyword": "삼성바이오로직스",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-05T02:00:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSexaPkYBdOJ3tGEY-XtNOPAik6HQcjwzUouru0ked6ggRGKlNeQ5agXk90vpQ",
+      "category": "기타",
+      "news": [
+        {
+          "title": "삼성바이오로직스, 알테오젠 '아이럭스비' 원료 위탁생산",
+          "url": "https://www.yna.co.kr/view/AKR20261204145600017",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "삼성바이오, 알테오젠 ‘아이럭스비’ 생산 수주…글로벌 공급망 확대",
+          "url": "https://www.sankyungtoday.com/news/articleView.html?idxno=64615",
+          "source": "산경투데이"
+        },
+        {
+          "title": "삼성바이오로직스, 알테오젠 아일리아 시밀러 생산 맡는다 : 기업·산업",
+          "url": "https://news.jkn.co.kr/post/1145803",
           "source": "재경일보"
         }
       ]
     },
     {
-      "keyword": "아시안 게임",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-04T19:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_8_Osb8R0GwJgGrNTlYJxN-lT-yYDzvvLhW77pAtOs4e5bWbraUuAuUa0WyY",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "[단독] 아시안게임 병역특례 '제외' 권고‥올림픽 3위 기준은 유지",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6870796_37004.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "‘전역모 세레모니’ 영향 미쳤나…AG 金 병특 폐지, 올림픽은 유지",
-          "url": "https://www.koreadaily.com/article/20261203011810854",
-          "source": "미주중앙일보"
-        },
-        {
-          "title": "[에디터픽] 금메달 따도 \"군대는 가야지?\"..'병특' 후폭풍 결국",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878248",
-          "source": "SBS 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "폐암",
+      "keyword": "단체교섭",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-04T20:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQScT_mnnePpnkVxKkJJMIQoTRtjMKk2jm7frKFoNL-0jKzf3K3EwRnFGVH8s0",
+      "startedAt": "2026-12-05T01:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzxsYle3GJQ4oA4yYNtSDUZClSSA9vXQy2uU4Xe7PiFA_dycqGZ2uCO5HtVWQ",
       "category": "기타",
       "news": [
         {
-          "title": "장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계 입증 어렵다고?",
-          "url": "https://www.khan.co.kr/article/202612041321001",
-          "source": "경향신문"
+          "title": "포스코 노사, 5개월 만에 단체교섭 마무리…\"상생·화합으로 철강위기 돌파\"",
+          "url": "https://www.hankyung.com/article/202612025356i",
+          "source": "한국경제"
         },
         {
-          "title": "WHO FCTC 수장 \"한국, '로고 없는' 표준담뱃갑 도입할 때…판촉도 막아야\"",
-          "url": "https://www.mt.co.kr/thebio/2026/12/04/2026120411071824909",
-          "source": "머니투데이"
+          "title": "포스코 ‘기본급 2.6% 인상’ 협상 타결",
+          "url": "https://www.donga.com/news/Economy/article/all/20261202/135132958/2",
+          "source": "동아일보"
         },
         {
-          "title": "\"흡연자 책임 따질 때 담배회사가 공개 안 한 정보도 고려해야\"",
-          "url": "https://stock.mk.co.kr/news/view/1211460",
-          "source": "매일경제 마켓"
+          "title": "[기자수첩] 포스코 노사, 갈등 넘어 상생의 길로… 위기 극복 위한 '아름다운 동행'에 박수를!",
+          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749847",
+          "source": "폴리뉴스 Polinews"
         }
       ]
     },
     {
-      "keyword": "대공황",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-04T19:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0eDNnawCZ_LNLGj4or0eqTpMNMXy7xJkEh7fUQythlLgmgp6EsAlHjFKscDM",
-      "category": "경제",
+      "keyword": "부산 날씨",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-05T02:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgyWZq3DhIl6jxlwaAogjwR0y-hN6ngRPhwz3PpkGwBgrinD7Ac1k4Xt4Zx7s",
+      "category": "생활·날씨",
       "news": [
         {
-          "title": "AI發 암호 위협에 빅테크 경고…정부 \"PQC전환 가이드라인 준비\"(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261204120551017",
+          "title": "부산·울산·경남 대체로 맑아…낮 기온 16∼19도",
+          "url": "https://www.yna.co.kr/view/AKR20261204009700051",
           "source": "연합뉴스"
         },
         {
-          "title": "[비트코인 폭락] \"비트코인 720만개, 양자컴 위협 노출\"",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002629",
-          "source": "IT조선"
-        },
-        {
-          "title": "양자컴·보안주, AI발 보안 위협 우려에 라닉스 상한가·엑스게이트 24% 급등",
-          "url": "https://stock.mk.co.kr/news/view/1211520",
-          "source": "매일경제 마켓"
-        }
-      ]
-    },
-    {
-      "keyword": "쇼트트랙",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-04T19:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLgn2xcpE6HFwQqzNF7mr-J7IWtGq1cruqpnMnn53VfCP2kwWfUeE0TDZ05ho",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "쇼트트랙 최민정, 월드투어 5차대회 첫날 전종목 1위 예선 통과",
-          "url": "https://www.yna.co.kr/view/AKR20261204171200007",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "쇼트트랙 최민정, 월드투어 1000m 5연속 우승 도전…전 종목 예선 통과",
-          "url": "https://www.newsis.com/view/NISX20261204_0003896752",
-          "source": "뉴시스"
-        },
-        {
-          "title": "'은퇴 예고' 쇼트트랙 에이스 최민정, 월드투어 5차 대회 첫날 '전종목 1위' 예선 통과",
-          "url": "https://www.chosun.com/sports/sports_general/2026/12/05/GAZDOOBVGZSGKNJYGZRWMOJTMU/",
+          "title": "[오늘의 날씨] 2026년 12월 4일",
+          "url": "https://www.chosun.com/national/national_general/2026/12/04/L7RNL5TT7REGJCJFAFZUNPSWNI/",
           "source": "조선일보"
+        },
+        {
+          "title": "[날씨] 12월 초 부산, 역대급 포근함…늦은 밤부터 5~10mm 비",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8728583",
+          "source": "KBS 뉴스"
         }
       ]
     },
     {
-      "keyword": "테니스",
+      "keyword": "학교 폭력",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-04T20:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGe1iP4sRw3nnf_IPsiuapg0bkUzBQr2R-13IPAhoMfIuDDsE6BghtGaN56HQ",
+      "startedAt": "2026-12-05T01:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6pg68RWb-v2yxKqD6wTJNMQYHDQx0w9DrPbCl2km8Jg8vXf86AU6qiiKv-Fc",
       "category": "기타",
       "news": [
         {
-          "title": "평창군 테니스 동호인들, 평창 인재 육성 장학금 200만원 기탁…대회 수익금 모아",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772916",
+          "title": "인천광역시교육청, 학교폭력 피해학생 심리치유 지원체계 강화",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724576",
+          "source": "뉴스타운"
+        },
+        {
+          "title": "인천광역시교육청, 학교폭력 피해학생 심리치유 지원 성과 공유",
+          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=808585",
+          "source": "일간투데이"
+        },
+        {
+          "title": "인천시교육청, 학교폭력 피해학생 31명 심리치유 지원",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772285",
           "source": "국제뉴스"
-        },
-        {
-          "title": "한국부인회 평창군지회, 지역인재 육성 장학금 100만 원 기탁",
-          "url": "https://www.ysshinmun.com/news/articleView.html?idxno=13854",
-          "source": "영서신문"
-        },
-        {
-          "title": "[포토뉴스]진부면 삼형제, 평창군에 장학금 2천만원 기탁",
-          "url": "https://www.kwnews.co.kr/article/20261201500531",
-          "source": "강원일보"
-        }
-      ]
-    },
-    {
-      "keyword": "코인판",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-04T20:20:00.000Z",
-      "picture": "",
-      "category": "경제",
-      "news": [
-        {
-          "title": "\"비트코인 (지금은) 안전해\" 모호했던 일런 머스크 \"장기미래 밝다\"",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01820406645675240",
-          "source": "마켓인"
-        },
-        {
-          "title": "AI가 언젠가 비트코인 암호 장벽까지 뚫을까 [트럼프 스톡커]",
-          "url": "https://www.sedaily.com/article/20122718",
-          "source": "서울경제"
-        },
-        {
-          "title": "비트코인 보안 논란에 머스크·세일러·허이…엇갈린 시각",
-          "url": "https://news.tf.co.kr/read/world/2396885.htm",
-          "source": "더팩트"
-        }
-      ]
-    },
-    {
-      "keyword": "psg",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-04T20:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTq5jrAdQN_nbLnaMWbx-UQnn3bHtwRfFA5VuP9VmFt49a9sJoqUGbQV4GPN3g",
-      "category": "기타",
-      "news": [
-        {
-          "title": "Nuno Mendes de retour dans le groupe du PSG à Toulouse",
-          "url": "https://www.tufutbolero.com/fr/actualites/nuno-mendes-de-retour-dans-le-groupe-du-psg-a-toulouse-8b4b76",
-          "source": "Tu Futbolero"
-        },
-        {
-          "title": "Onze de départ au Stadium",
-          "url": "https://www.psg.fr/content/onze-de-depart-au-stadium-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/",
-          "source": "Paris Saint-Germain"
-        },
-        {
-          "title": "Ligue 1 - Les notes du PSG face au TFC : Paris enchaîne un 10e succès de rang en championnat et se rassure avant Aston Villa",
-          "url": "https://madeinparisiens.ouest-france.fr/infos/article-ligue-1-les-notes-du-psg-face-au-tfc-paris-enchaine-un-10e-succes-de-rang-en-championnat-et-se-rassure-avant-aston-villa-547978.html",
-          "source": "MadeInParisiens"
-        }
-      ]
-    },
-    {
-      "keyword": "김주애",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-04T20:00:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQc4qaieojk5YxfSeeO7dO7grc2TksZcyrtHhcGuOu57qd4aA8BqtCC2-SRAnk",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "국정원 \"북한 김주애 오빠 있어도 후계자 될 상황 아냐\"",
-          "url": "https://www.ytn.co.kr/_cs/_ln_0101_202612042303434809_005.html",
-          "source": "YTN"
-        },
-        {
-          "title": "국정원 \"김주애 오빠 있더라도 김정은 후계자 될 수 없는 상황\"",
-          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60455",
-          "source": "주간조선"
-        },
-        {
-          "title": "국정원 \"김주애 동생 있는듯, 오빠는 미확인·후계 가능성 X\"…사촌오빠 김한솔은 31세",
-          "url": "https://www.imaeil.com/page/view/2026120420212037312",
-          "source": "매일신문"
         }
       ]
     }
