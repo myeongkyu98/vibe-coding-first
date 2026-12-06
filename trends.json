@@ -1,268 +1,223 @@
 {
-  "updatedAt": "2026-12-06T11:42:42.284Z",
+  "updatedAt": "2026-12-06T20:03:21.758Z",
   "summary": [
     {
-      "category": "기타",
-      "count": 4
-    },
-    {
-      "category": "IT·과학",
-      "count": 3
-    },
-    {
       "category": "스포츠",
-      "count": 2
+      "count": 8
     },
     {
-      "category": "정치·사회",
-      "count": 1
+      "category": "기타",
+      "count": 2
     }
   ],
   "items": [
     {
-      "keyword": "원희",
+      "keyword": "토트넘 대 아스널",
+      "traffic": "20000+",
+      "trafficValue": 20000,
+      "startedAt": "2026-12-06T15:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiQV2pAHxuTRIJghHcYlR8P4wT9SyVnvWip5racvu3XSyMb2o0tynGu8OwfaU",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "'환상적인 선제골→골대 두 차례 강타' 토트넘 아스날 잡을 기회 놓쳤다! 북런던 더비 1-1 무승부...리그 4경기 무패+10위 유지",
+          "url": "https://mhnse.com/news/articleView.html?idxno=1726419",
+          "source": "MHN스포츠"
+        },
+        {
+          "title": "손흥민 빈자리가 이렇게 크다…북런던 더비 4년 넘게 무승인 토트넘, 데 제르비도 마지막 승리 회상 “그날을 재현하고 싶다”",
+          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=699985",
+          "source": "인터풋볼"
+        },
+        {
+          "title": "토트넘 홋스퍼-아스널, 7일 런던서 맞대결…매디슨과 하베르츠의 득점 대결 : EPL",
+          "url": "https://news.jkn.co.kr/post/1147651",
+          "source": "재경일보"
+        }
+      ]
+    },
+    {
+      "keyword": "레알마드리드",
       "traffic": "1000+",
       "trafficValue": 1000,
-      "startedAt": "2026-12-06T09:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjlHpFPxp5vDU-KOD_p8fGnnM_7qJXY6omQHHUaDDiAAKrB9JXQ7oJo0hV2EQ",
-      "category": "기타",
-      "news": [
-        {
-          "title": "런닝맨 : 원희, 한입만 찬스 사용해서 고기 탑 쌓고 여유롭게 성공↗ (ft. 하하)",
-          "url": "https://programs.sbs.co.kr/enter/runningman/clip/52880/OC484573231",
-          "source": "programs.sbs.co.kr"
-        },
-        {
-          "title": "있지 채령, 재킷 벗고 칼각 댄스…파워풀한 춤사위에 '런닝맨' 폭소",
-          "url": "https://www.news1.kr/entertain/broadcast-tv/6377660",
-          "source": "뉴스1"
-        },
-        {
-          "title": "트와이스 나연·있지 채령·아일릿 원희 '런닝맨' 총출동",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773671",
-          "source": "국제뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "버치 스미스",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-06T10:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRS-0yty033hZbpWnhMBuYmhWyghm-RsXQKRRwBW7axVVBLQNQueINGLjX8a4",
-      "category": "기타",
-      "news": [
-        {
-          "title": "\"쓰레기 나라\" 막말하고 떠난 前 한화 투수, 타이거즈와 재회할까…美 매체 \"기꺼이 재영입할 만해\"",
-          "url": "https://www.chosun.com/sports/world-baseball/2026/12/06/GE4TAYJYHA3DSMBYGMYGGNDBMQ/",
-          "source": "조선일보"
-        },
-        {
-          "title": "\"쓰레기 나라\" 막말하고 떠난 前 한화 투수, 타이거즈와 재회할까…美 매체 \"기꺼이 재영입할 만해\"",
-          "url": "https://www.mt.co.kr/sports/2026/12/06/202612061320775450O",
-          "source": "머니투데이"
-        }
-      ]
-    },
-    {
-      "keyword": "푸앵카레 추측",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-06T08:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeO4Fo9mG_E1res6AJtjYTt0rpHUh_ReLNNdpVOwMRGelvhnSkeX2Dk2-9C-g",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "이제 난제는 AI의 몫…인간은 증명 파헤치는 '수학 고고학자' 된다",
-          "url": "https://www.hankyung.com/article/2026120623081",
-          "source": "한국경제"
-        },
-        {
-          "title": "리만가설 푼 AI…옥스퍼드 석학 \"수학자 더 필요해진다\"",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01689206645675896",
-          "source": "마켓인"
-        },
-        {
-          "title": "아름다움의 바탕이 된 수학적 질서의 세계",
-          "url": "https://www.imaeil.com/page/view/2026112511400638042",
-          "source": "매일신문"
-        }
-      ]
-    },
-    {
-      "keyword": "persebaya vs persib bandung",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-06T08:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGn2Fx19UVXFrcpSc9nW8XWD9_NDcNXGRwIfs82HdLRx8KXUlmsF_qjtXoIqg",
+      "startedAt": "2026-12-06T16:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7DuoqXFgI1s9nHw89V1teBGVYh6TzjlmOnITCAXlxoEG19k_F0BnWxUbSFF8",
       "category": "스포츠",
       "news": [
         {
-          "title": "Persib Rotasi Pemain Saat Hadapi Persebaya di Surabaya",
-          "url": "https://twaslnews1.twaslnews.com/8956747/",
-          "source": "شبكة تواصل الإخبارية"
+          "title": "레알 마드리드 우승 경쟁에 적신호 켜지자 또 이강인 걸고넘어졌다…“추아메니는 퇴장, 이강인에게는 VAR 개입조차 없었다”",
+          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700061",
+          "source": "인터풋볼"
         },
         {
-          "title": "Persib Bandung Naik ke Peringkat 5 Klasemen Super League, Tinggal 4 Poin dari Persija",
-          "url": "https://www.infobdg.com/klasemen-super-league-persib-bandung-peringkat-5-pekan-12/",
-          "source": "infobdg.com"
+          "title": "경기 프리뷰: 아틀레틱 빌바오 vs 레알 마드리드, 12월 6일 22시 15분: 바스크 지방의 난관을 극복하다",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-athletic-bilbao-vs-real-madrid-22h15-ngay-6-12-vuot-ai-xu-basque",
+          "source": "Vietnam.vn"
         },
         {
-          "title": "20 Lokasi Nobar Persib Vs Persebaya di Bandung",
-          "url": "https://www.detik.com/jabar/sepakbola/d-8785396/20-lokasi-nobar-persib-vs-persebaya-di-bandung",
-          "source": "detikcom"
+          "title": "축구 경기 생중계: 빌바오 vs 레알 마드리드, 라리가 15라운드",
+          "url": "https://www.vietnam.vn/ko/truc-tiep-bong-da-bilbao-vs-real-madrid-vong-15-la-liga",
+          "source": "Vietnam.vn"
         }
       ]
     },
     {
-      "keyword": "아시아 아티스트 어워즈",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-06T09:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqp4RKuXqwePq_OdjoF3_PoMhmKSqKi5iR_kUcdW5tjZ86E_-j6NpkM88i8nM",
-      "category": "기타",
-      "news": [
-        {
-          "title": "대만서 10만석 매진된 'AAA'...디즈니+로 글로벌 생중계",
-          "url": "https://zdnet.co.kr/view/?no=20261206105116",
-          "source": "지디넷코리아"
-        },
-        {
-          "title": "'AAA 2026' 첫날, 눈부신 피날레",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120619302165980",
-          "source": "머니투데이"
-        },
-        {
-          "title": "최예나, 중국어로 '캐치 캐치' 불렀다..가오슝 들썩",
-          "url": "https://www.chosun.com/entertainments/music/2026/12/06/GZRWGY3EMEYDIYTFHA2GMMJVHE/",
-          "source": "조선일보"
-        }
-      ]
-    },
-    {
-      "keyword": "복면가왕",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-06T09:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF1BbGfrMalr9oh_ysb5SR8KOfZ-UT-o-jJS_W2VqhBIgajireTsgk7-_teX0",
+      "keyword": "spurs vs arsenal",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-06T16:00:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcSCjHyUGJyzos6RR2wJmZ4AO4RbfJoqfLMs-hoMsuuzNauZgOmGNAnwmZgL0",
       "category": "스포츠",
       "news": [
         {
-          "title": "'복면가왕 시즌2' 첫 회부터 김범수 극찬 우승 후보·반전 정체 공개",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773715",
-          "source": "국제뉴스"
+          "title": "Tottenham Hotspur vs Arsenal: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c820qgwwkp40t",
+          "source": "BBC"
         },
         {
-          "title": "첫 무대는 6연승 강승윤..美에 팔린 '복면가왕', 11개월만 돌아온다",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/05/G42TEOLEMZRWIMTBGFQTINBRMI/",
-          "source": "조선일보"
+          "title": "Team news: Rice, Havertz and Eze start the derby",
+          "url": "https://www.arsenal.com/news/team-news-rice-havertz-and-eze-start-the-derby-a26SR1O39zJQ",
+          "source": "Arsenal.com"
         },
         {
-          "title": "[SC초점]'음악 예능 명가' MBC의 자존심…12월 편성표에 담긴 승부수",
-          "url": "https://www.sportschosun.com/entertainment/2026-12-04/202612040100030050002113",
-          "source": "스포츠조선"
+          "title": "Tottenham 1-1 Arsenal: Premier League – as it happened",
+          "url": "https://www.theguardian.com/football/live/2026/dec/06/tottenham-v-arsenal-premier-league-live",
+          "source": "The Guardian"
         }
       ]
     },
     {
-      "keyword": "관저",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-06T09:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEKMMx_WzFc6fQZAph8NTQYKSYXTFFnhz8owtjKZ1RkX_h17YTSLA6iJ_6rVE",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "이 대통령 부부, ‘한남동→청와대’ 관저 이사…“1672일 만에 ‘완전체’ 청와대”",
-          "url": "https://www.khan.co.kr/article/202612061634001",
-          "source": "경향신문"
-        },
-        {
-          "title": "이 대통령, 청와대 관저 입주…1,672일만에 완전 복귀",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261206201702aGR",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "\"이 대통령 부부, 청와대 관저 입주\"…한남동 시대 마침표",
-          "url": "https://news.jtbc.co.kr/article/NB12331599",
-          "source": "JTBC"
-        }
-      ]
-    },
-    {
-      "keyword": "sbs",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-06T09:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFyqR4Y9Nl6rNHugNDm70j4J07wOUsnQvzdgS1FqbQmXSDOYTdtU1DmzYaXlM",
+      "keyword": "하투하",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-06T15:00:00.000Z",
+      "picture": "",
       "category": "기타",
-      "news": [
-        {
-          "title": "Magnitude 2.3 earthquake strikes west of Jeju, with no damage expected",
-          "url": "https://biz.chosun.com/en/en-society/2026/12/06/IV5LVMHLDNFC7HP7TEPU47HBM4/",
-          "source": "Chosunbiz"
-        },
-        {
-          "title": "Korea Meteorological Administration Reports Magnitude 2.3 Earthquake West of Jeju",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879942",
-          "source": "news.sbs.co.kr"
-        },
-        {
-          "title": "Man in 60s Injured in Battery Explosion at Incheon Villa",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879848",
-          "source": "news.sbs.co.kr"
-        }
-      ]
+      "news": []
     },
     {
-      "keyword": "무기",
+      "keyword": "유벤투스 대 우디네세",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-06T08:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR25x8z5ucTSahU5CqnB7wh76lkWpv5HIenKGlOLmQZl5pEgaGFUFqZmcqhZaE",
-      "category": "IT·과학",
+      "startedAt": "2026-12-06T18:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOha0_jvDh2ytmrDFHx91qHTmeyBhlXVvoQWfmk6A1QaEMiVtc2q8xRvf5Ib8",
+      "category": "스포츠",
       "news": [
         {
-          "title": "미군 \"中, 위성으로 지상발사 미사일 요격 시험\" 공식 확인",
-          "url": "https://www.yna.co.kr/view/AKR20261206030700009",
-          "source": "연합뉴스"
+          "title": "유벤투스 vs 우디네세 중계 – 세리에A 실시간 무료 생중계 | All Football",
+          "url": "https://m.dongqiudi.com/ko/live/4549240",
+          "source": "懂球帝"
         },
         {
-          "title": "중국, 세계 유일 신개념 우주 무기 첫 시험",
-          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724587",
-          "source": "뉴스타운"
+          "title": "딱 5분 뛰고 사고는 제대로 쳤다… 상대 뺨 때리고 퇴장당한 유벤투스 콜로 무아니, 스팔레티 감독 대노",
+          "url": "https://www.besteleven.com/news/articleView.html?idxno=314526",
+          "source": "베스트일레븐"
         },
         {
-          "title": "中, 인공위성서 무기 쏴 미사일 요격 시도…‘스타워즈’ 현실로?",
-          "url": "https://www.chosun.com/economy/science/2026/12/06/A4R2LSGXEFBNNIMNRHHJAEYBJI/",
-          "source": "조선일보"
-        }
-      ]
-    },
-    {
-      "keyword": "상담사",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-06T09:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbtf0mI17Iz_cEKvu2XZrQd7KEOiXpp7LhRFkO8rHOAvTnWVzhd4M4WaQyG9M",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "인간상담사에게 한숨쉬며 전화 안끊는 'AI비서'…악성민원인 됐다",
-          "url": "https://www.yna.co.kr/view/AKR20261204160300004",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "한 달 만에 57만명 몰린 '앱' 뭐길래…네이버·쿠팡 '날벼락'",
-          "url": "https://www.hankyung.com/article/2026120406361",
-          "source": "한국경제"
-        },
-        {
-          "title": "[크랩] 구글 제미나이도 제쳤다…한국을 뒤집은 AI 비서 ‘피클’의 정체",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8731156",
+          "title": "[오늘의 영상] 축구인가? 복싱인가?",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8726565",
           "source": "KBS 뉴스"
         }
       ]
+    },
+    {
+      "keyword": "축구중계",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-06T16:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "오늘 해외축구 중계 일정 (2026년 12월 6일) – 어디서 보나요 · 실시간 중계 채널 | All Football",
+          "url": "https://m.dongqiudi.com/ko/where-to-watch",
+          "source": "懂球帝"
+        }
+      ]
+    },
+    {
+      "keyword": "athletic bilbao vs real madrid standings",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-06T18:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJUSgrS701Y7V0FkGievpxAe7sCvkTImSzJPFcKc0jl5FKC2J5coCz7XnlfHM",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Athletic Club 1-1 Real Madrid: Dean Huijsen grabs leveller for 10-man visitors",
+          "url": "https://www.bbc.com/sport/football/live/c60rk9vvqnert",
+          "source": "BBC"
+        },
+        {
+          "title": "The \"hidden cats\" are not dead: Lamine Yamal clip brings the ghost of Negreira back to Real Madrid!",
+          "url": "https://www.goal.com/en-za/news/the-hidden-cats-are-not-dead-lamine-yamal-clip-brings-the-ghost-of-negreira-back-to-real-madrid/blta7213ec7d4108650",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Mourinho in the dock: did his ideas let Real Madrid down, or did Tchouaméni set the trap?",
+          "url": "https://twaslnews1.twaslnews.com/8988318/",
+          "source": "شبكة تواصل الإخبارية"
+        }
+      ]
+    },
+    {
+      "keyword": "해외축구",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-06T17:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "축구 예측 적중률: 최근 30일 결과",
+          "url": "https://m.dongqiudi.com/ko/predictions/results",
+          "source": "懂球帝"
+        },
+        {
+          "title": "주말 해외축구 일정 – FA컵·유럽 5대 리그 빅매치 및 실시간 중계 가이드 | All Football",
+          "url": "https://m.dongqiudi.com/ko/weekend-football",
+          "source": "懂球帝"
+        },
+        {
+          "title": "오늘의 축구 일정·주중 매치데이 – EPL·컵대회·휴식일 분석 | All Football",
+          "url": "https://m.dongqiudi.com/ko/matchday-watch",
+          "source": "懂球帝"
+        }
+      ]
+    },
+    {
+      "keyword": "무료중계",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-06T16:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4tHDM4rijsGW6iAoEYRjlM1Gk9DAG6i0MKRucHTkr2MJ4Z4_S2XaI9JZXLMU",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Esteghlal vs 네프치 페르가나 중계 – AFC 챔피언스리그 엘리트 실시간 무료 생중계 | All Football",
+          "url": "https://m.dongqiudi.com/ko/live/4621419",
+          "source": "懂球帝"
+        },
+        {
+          "title": "CAF 챔피언스리그 2026/27 경기 결과·일정: 라운드별 전체 경기 | All Football",
+          "url": "https://m.dongqiudi.com/ko/season/27949",
+          "source": "懂球帝"
+        },
+        {
+          "title": "Nouadhibou vs Espérance de Tunis 중계 – CAF 챔피언스리그 실시간 무료 생중계 | All Football",
+          "url": "https://m.dongqiudi.com/ko/live/4669525",
+          "source": "懂球帝"
+        }
+      ]
+    },
+    {
+      "keyword": "정성호",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-06T15:00:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
     }
   ]
 }
