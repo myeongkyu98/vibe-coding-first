@@ -1,267 +1,271 @@
 {
-  "updatedAt": "2026-12-05T21:15:25.056Z",
+  "updatedAt": "2026-12-06T03:03:43.386Z",
   "summary": [
     {
-      "category": "스포츠",
-      "count": 7
-    },
-    {
       "category": "기타",
-      "count": 2
+      "count": 5
     },
     {
-      "category": "연예",
+      "category": "IT·과학",
+      "count": 3
+    },
+    {
+      "category": "스포츠",
+      "count": 1
+    },
+    {
+      "category": "경제",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "브렌트퍼드 대 맨 시티",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-05T19:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi9Rrhuyi4ZdoHvDngaXohg1P3Sjona0dYUq4PbpYbdVb_imMeyuU4oP-ICsc",
-      "category": "스포츠",
+      "keyword": "성과급",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-06T00:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTNpCMVDZihuI-1C7iq-XIDNiMzPC8DW9ikNFAPmGLOjnBufZreJxtJH4cwOc",
+      "category": "IT·과학",
       "news": [
         {
-          "title": "Brentford vs Manchester City: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c69q8128neeet",
-          "source": "BBC"
-        },
-        {
-          "title": "Brentford vs. Man City LIVE: Premier League score, updates and commentary",
-          "url": "https://www.espn.com/football/story/_/id/50693381/brentford-man-city-live-premier-league-updates",
-          "source": "ESPN"
-        },
-        {
-          "title": "Keith Andrews exclusive interview: How fearless Brentford are disrupting the Premier League's elite",
-          "url": "https://www.skysports.com/football/news/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
-          "source": "Sky Sports"
-        }
-      ]
-    },
-    {
-      "keyword": "노팅엄 포레스트 대 브라이턴",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-05T17:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQY-VgJW4rnYWU63QpvyhayIWAcnIoEpYvdf-ZZa2NFvNcSKaPpJna6RH5Hqpc",
-      "category": "기타",
-      "news": [
-        {
-          "title": "Nottingham Forest 0-0 Brighton: Seagulls held at City Ground and now four Premier League games without a win or a goal",
-          "url": "https://www.skysports.com/football/news/13619629/nottingham-forest-0-0-brighton-seagulls-held-at-city-ground-and-now-four-premier-league-games-without-a-win-or-a-goal",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Nottingham Forest 0-0 Brighton: What Glasner said",
-          "url": "https://www.bbc.com/sport/football/articles/cjy5x79eg9g4o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-          "source": "BBC"
-        },
-        {
-          "title": "Brighton’s woes continue as blunt attack draws blank at Forest",
-          "url": "https://www.telegraph.co.uk/football/2026/12/05/brightons-woes-continue-blunt-attack-draws-blank-forest/",
-          "source": "The Telegraph"
-        }
-      ]
-    },
-    {
-      "keyword": "프로시노네 대 인테르",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-05T16:50:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhuI2QDWeXT4ULhneWFBctp3562kvu7TLN78gXaC6GfyZyGy5prJX2Ra4Kv_s",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Drake vs. Michigan State (Dec 5, 2026) Live Score",
-          "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925758",
-          "source": "ESPN"
-        },
-        {
-          "title": "Paris FC vs. Le Mans (Dec 5, 2026) Team Stats",
-          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401876381/league/fra.1",
-          "source": "ESPN"
-        },
-        {
-          "title": "Barcelona vs. Celta Vigo (Dec 5, 2026) Team Stats",
-          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401882783/league/esp.1",
-          "source": "ESPN"
-        }
-      ]
-    },
-    {
-      "keyword": "barcelona vs celta",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-05T20:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWbVXzT76jDaC2czpDAYY_02i_kZZXDjzmtQzkM44EFOK_dQjgVzI5yLYmnyY",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Barcelona - Celta, en directo, el partido de LaLiga en vivo",
-          "url": "https://elpais.com/deportes/futbol/2026-12-05/barcelona-celta-en-directo-el-partido-de-laliga-en-vivo.html",
-          "source": "EL PAÍS"
-        },
-        {
-          "title": "Flick explica las rotaciones de Pedri y Raphinha: \"Tenemos que tener cuidado\"",
-          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259611/flick-explica-rotaciones-pedri-raphinha-cuidado.html",
-          "source": "Mundo Deportivo"
-        },
-        {
-          "title": "Lamine Yamal, baja ante el Celta; Fermín vuelve a la lista",
-          "url": "https://www.tufutbolero.com/novedades/lamine-yamal-baja-ante-el-celta-fermin-vuelve-a-la-lista-475218",
-          "source": "Tu Futbolero"
-        }
-      ]
-    },
-    {
-      "keyword": "세리에 a",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-05T18:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZVwF-xPjRkPzIkpoJpU-9GRTA3-tLKdVlrDIfXpOcvy1i-CUYuybxbfXFIIo",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "[스포츠 영상] AS로마 소울레 완벽한 감아차기‥'이걸 누가 막아?'",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869815_37004.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "말렌이 페널티킥을 실축하면서 로마는 세리에 A 첫 경기에서 패배했다.",
-          "url": "https://www.vietnam.vn/ko/malen-sut-hong-11m-roma-thua-tran-dau-tien-o-serie-a",
-          "source": "Vietnam.vn"
-        },
-        {
-          "title": "볼로냐, AS 로마 1-0 제압… 세리에A 선두 경쟁 요동 : 해외축구",
-          "url": "https://news.jkn.co.kr/post/1146595",
-          "source": "재경일보"
-        }
-      ]
-    },
-    {
-      "keyword": "비야레알 대 레알 소시에다드",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-05T18:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Villarreal vs Real Sociedad: Spanish La Liga stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cmwy45k4lxxjt",
-          "source": "BBC"
-        },
-        {
-          "title": "Villarreal vs. Real Sociedad - Game Highlights",
-          "url": "https://www.espn.com/video/clip/_/id/50694124/villarreal-vs-real-sociedad-game-highlights",
-          "source": "ESPN"
-        },
-        {
-          "title": "Licensable picture: Soccer 2026: Spanish LaLiga: Villarreal CF - Real Sociedad",
-          "url": "https://www.reutersconnect.com/item/soccer-2026-spanish-laliga-villarreal-cf-real-sociedad/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBDTVdNWjc",
-          "source": "Reuters Connect"
-        }
-      ]
-    },
-    {
-      "keyword": "김훈",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-05T18:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXi-1BUWHuOGPwnnEnVSLpV7iT-gx2e4wpQH7zxJ4d_Sj_N3bL8yPiV1xL90w",
-      "category": "연예",
-      "news": [
-        {
-          "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
-          "url": "https://www.yna.co.kr/view/AKR20261205051000005",
+          "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
+          "url": "https://www.yna.co.kr/view/AKR20261205039100003",
           "source": "연합뉴스"
         },
         {
-          "title": "히트곡 ‘오라리오’ 부른 가수 김훈 별세",
-          "url": "https://www.mk.co.kr/news/society/12226938",
-          "source": "매일경제"
+          "title": "여전한 노노갈등 속 새 임단협…삼성전자, 더 커진 보상 딜레마",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04204966645675240",
+          "source": "마켓인"
         },
         {
-          "title": "‘오라리오’ 부른 80년대 가수 김훈 별세…향년 별세",
-          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494606",
-          "source": "스페셜타임스"
+          "title": "수억 성과급 삼성전자는 ‘귀족노조’?…“정당한 세수로 진짜 연대 설계했어야”",
+          "url": "https://www.hani.co.kr/arti/society/labor/1290676.html",
+          "source": "한겨레"
         }
       ]
     },
     {
-      "keyword": "축구중계",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-05T17:00:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-I0H8QeOsBpfIC4086EkGOy2pJgkPff3bX9OjJsZjoMwGZjlAwwzWZRfs3yo",
-      "category": "스포츠",
+      "keyword": "kf-21 보라매",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-06T00:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXl_R4ynx4nZghaicj1YUp1MxtjYBOHDqKlN8yfNR_1UMNWCxy4jxhmraoYFI",
+      "category": "IT·과학",
       "news": [
         {
-          "title": "축구도 AI는 피할 수 없다",
-          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60412",
-          "source": "주간조선"
+          "title": "스텔스기·로봇 병사 앞세운 중국, 여객기 엔진 국산화는 2028년 이후로 밀렸다",
+          "url": "https://www.g-enews.com/article/Economy/2026/12/202612060606434801fda4f5ab74_1",
+          "source": "글로벌이코노믹"
         },
         {
-          "title": "[스포츠&라이프] 야구·축구, 이제는 `크리에이티브`하게 즐긴다",
-          "url": "https://www.imaeil.com/page/view/2026120114265858904",
-          "source": "매일신문"
+          "title": "중국, 이번엔 ’유·무인 겸용’ 스텔스 전투기…내주 축소 모형 공개",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612041138522P5",
+          "source": "연합뉴스TV"
         },
         {
-          "title": "[AWS 리인벤트 2026] 선수들 열정, 데이터 기술로 아로새기다",
-          "url": "https://www.econovill.com/news/articleView.html?idxno=759555",
-          "source": "ER 이코노믹리뷰"
+          "title": "中, 에어쇼 앞두고 미공개 스텔스 무인기 2종 공개",
+          "url": "https://www.newsis.com/view/NISX20261203_0003894153",
+          "source": "뉴시스"
         }
       ]
     },
     {
-      "keyword": "루크 라일리",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-05T20:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXjCAFhpcDsQY-t3x5__JPzVfrPD4GBDDOKkPzmtp_0N2UpAx5e_nWX4wmORM",
+      "keyword": "육아휴직",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-06T01:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbaUDNuHYc7_qX0syiJFv-8n8w2Nm-NRgHFAg4ifvFZD6S9ug3tYMinnBzO3Y",
       "category": "기타",
       "news": [
         {
-          "title": "Gabriel Santos | Powered By Positivity",
-          "url": "https://www.ufc.com/news/gabriel-santos-powered-positivity-ufc-saudi-arabia",
-          "source": "UFC.com"
+          "title": "\"4개월 일찍 왔어요\" 육아휴직자 복귀에…발칵 뒤집힌 사연 [곽용희의 인사노무노트]",
+          "url": "https://www.hankyung.com/article/202612025217i",
+          "source": "한국경제"
         },
         {
-          "title": "UFC Saudi Arabia results: Luke Riley lashes out at crowd after hard-fought decision win over Gabriel Santos",
-          "url": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-results-luke-202407302.html",
-          "source": "Yahoo Sports"
+          "title": "‘유령 취업’…출산휴가·육아휴직 급여 챙겨",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8731049",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "Luke Riley: Paddy Pimblett teammate hurls two-word insult at UFC Saudi Arabia crowd",
-          "url": "https://www.independent.co.uk/sport/ufc/luke-riley-fight-ufc-saudi-arabia-gabriel-santos-b3097410.html",
-          "source": "The Independent"
+          "title": "출근 한 번 안 하고 2천만원 꿀꺽…육아급여 타낸 수법은?",
+          "url": "https://news.jtbc.co.kr/article/NB12331388",
+          "source": "JTBC"
         }
       ]
     },
     {
-      "keyword": "ufc fight night",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-05T18:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdh_6fqJKMfvF5D1iJgI2QR_jcdtd-gmrtSNN12zs4yoCNMDugeZx4IivQdQM",
+      "keyword": "연말정산",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-06T00:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPlX98ZA7SsnK0SqvBkc4zQAFJO-q4LgGF2zCFTSCK_qfu7djKbfRann7RsKw",
+      "category": "기타",
+      "news": [
+        {
+          "title": "“이게 웬 돈이야? 1억 넘게 꽂혔다” 직장인들 깜짝…편하게 받으려면",
+          "url": "https://www.sedaily.com/article/20123133",
+          "source": "서울경제"
+        },
+        {
+          "title": "[짠富테크] 홈택스만 믿었다간…연말정산 환급금 놓친다",
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905599",
+          "source": "뉴스웍스"
+        },
+        {
+          "title": "[채우는 경제K] ‘13월의 월급’ 준비…달라진 연말정산 공제 챙기세요",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8727407",
+          "source": "KBS 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "뉴잉글랜드 대 콜럼버스 크루",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-06T00:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTdSeCjHkPoq0wG9GG-ThieQrMHgheHLhP02SZ0WIpw9DWlQOKyvANUs9siTw",
       "category": "스포츠",
       "news": [
         {
-          "title": "Live Now! UFC Saudi Arabia ‘Adesanya vs. Kopylov’ play-by-play, results & round scoring",
-          "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
-          "source": "Sherdog"
+          "title": "뉴잉글랜드 레볼루션 vs 콜럼버스 크루 경기 예측: 승리 시 다음 라운드 진출",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-new-england-revolution-vs-columbus-crew-thang-de-di-tiep",
+          "source": "Vietnam.vn"
         },
         {
-          "title": "Roman Kopylov Is Stepping In To Steal The Show",
-          "url": "https://jp.ufc.com/news/roman-kopylov-stepping-in-to-steal-the-show-ufc-saudi-arabia",
-          "source": "UFC.com"
+          "title": "뉴잉글랜드 레벌루션 vs 콜럼버스 크루 중계 – MLS 실시간 무료 생중계 | All Football",
+          "url": "https://m.dongqiudi.com/ko/live/4675439",
+          "source": "懂球帝"
         },
         {
-          "title": "Polymarket Promo Code SBWIRE | $25 Bonus for UFC Fight Night: Adesanya vs Kopylov",
-          "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/05/polymarket-promo-code-sbwire-ufc-fight-night-dec-5/93050147007/",
-          "source": "MMA Junkie"
+          "title": "뉴잉글랜드 레벌루션 대 콜럼버스 크루 실시간 중계 – 경기 시간, 라인업 & 라이브 스코어 (MLS) | All Football",
+          "url": "https://m.dongqiudi.com/ko/live/new-england-vs-columbus-sc/50002006-50002007",
+          "source": "懂球帝"
+        }
+      ]
+    },
+    {
+      "keyword": "남대문시장",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-06T01:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjjXLLRoFT-pblGnrh2HBJo0Kqp6xNLr1L11iw9TxPQGd-RTWz3Cdj8jDg0PY",
+      "category": "기타",
+      "news": [
+        {
+          "title": "스카프리오 인파·외국인 발길 남대문시장…젠트리피케이션 오나",
+          "url": "https://www.yna.co.kr/view/AKR20261205044700004",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "[백세시대 금요칼럼] 남대문 시장 스카프 아저씨 / 신은경",
+          "url": "https://www.100ssd.co.kr/news/articleView.html?idxno=215083",
+          "source": "백세시대"
+        },
+        {
+          "title": "남대문 스카프리오, 이번엔 ’라방’ 출격…“카메라 울렁증, 잘 할라나“",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261205133049JLr",
+          "source": "연합뉴스TV"
+        }
+      ]
+    },
+    {
+      "keyword": "은마아파트",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-06T01:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0bFHan9KhwF8a2YjE-REvyOJZB8HRqSCpLJ5K5clCdM-88dJYgw5irokAOq4",
+      "category": "경제",
+      "news": [
+        {
+          "title": "대치 은마, 상가에 또 재건축 발목…\"1.5조 더 낼 수도\" 무슨 일?",
+          "url": "https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120202352.html",
+          "source": "땅집고"
+        },
+        {
+          "title": "은마아파트 재건축, 상가 현금청산 갈등에 사업성 악화 우려",
+          "url": "https://www.newspim.com/news/view/20261202001152",
+          "source": "뉴스핌"
+        },
+        {
+          "title": "재초환 부담금 현실화에 삼성물산 GS건설 등 건설사들 셈법 복잡해진다 : 수주·착공 지연 우려에 사업전략도 고심",
+          "url": "https://www.huffingtonpost.kr/article/262689",
+          "source": "허프포스트코리아"
+        }
+      ]
+    },
+    {
+      "keyword": "조원태",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-06T01:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0_f-k9PSraSmDY8gxQBge9tqpWbA0qAs8pF-1eSQVnU8vLFkzp4Fixw5yExU",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "조원태 회장 지분 추격에 한진칼 주가 급락…하루만에 16% 빠졌다",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448189",
+          "source": "연합인포맥스"
+        },
+        {
+          "title": "[CEO A to Z] '한진칼 주주는 좋겠지만' 중대 기로에 선 조원태",
+          "url": "https://economist.co.kr/article/view/ecn202612020065",
+          "source": "이코노미스트"
+        },
+        {
+          "title": "기능 설명을 곁들인 아이폰 8 무료 슬롯 게임 게임 둘러보기",
+          "url": "https://dto.ooo/?ID=1397.html",
+          "source": "https://dto.ooo/"
+        }
+      ]
+    },
+    {
+      "keyword": "대한민국의 전시작전권 전환",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-06T00:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFw3Vit2RpSPXHRrlkKxvXC4jswc3_mJCpt5Jl3Y4TrZVXqwQTnfvwEXp3_eE",
+      "category": "기타",
+      "news": [
+        {
+          "title": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
+          "url": "https://www.yna.co.kr/view/AKR20261205039600004",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "전시작전권 환수 국민대회",
+          "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261205_0021557291&pID=1&cID=&sID=1&type=photoMain&idx=4",
+          "source": "뉴시스"
+        },
+        {
+          "title": "미래연합사 구조 미정에 FOC 검증 불투명…임기 내 전작권 전환은?",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879004",
+          "source": "SBS 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "방탄소년단",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-06T02:00:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTA6O3OtlzLyfj5I8JCwwKGKGMERyBqIpTgrbp2hjQceOAg6TYXVstg_1slVcI",
+      "category": "기타",
+      "news": [
+        {
+          "title": "BTS 진, 고대안암병원 등 3억 기부",
+          "url": "https://www.donga.com/news/article/all/20261204/135147013/2",
+          "source": "동아일보"
+        },
+        {
+          "title": "BTS 진, 생일 맞아 서울아산병원에 1억원 후원",
+          "url": "https://www.yna.co.kr/view/AKR20261204048000530",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "잔 속에 담긴 BTS 진…멤버들과 훈훈한 생일 파티 [N샷]",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6377266",
+          "source": "뉴스1"
         }
       ]
     }
