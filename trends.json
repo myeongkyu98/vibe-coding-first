@@ -1,16 +1,12 @@
 {
-  "updatedAt": "2026-12-08T12:56:53.387Z",
+  "updatedAt": "2026-12-08T23:57:37.182Z",
   "summary": [
     {
       "category": "기타",
-      "count": 5
+      "count": 7
     },
     {
-      "category": "생활·날씨",
-      "count": 1
-    },
-    {
-      "category": "IT·과학",
+      "category": "정치·사회",
       "count": 1
     },
     {
@@ -19,261 +15,225 @@
     },
     {
       "category": "연예",
-      "count": 1
-    },
-    {
-      "category": "경제",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "내일 날씨",
-      "traffic": "200000+",
-      "trafficValue": 200000,
-      "startedAt": "2026-12-08T11:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKlVSzq8gBl_tKVOC4Rwn0Xrw38sRCO2jqe0VRMrzNKyCiot2Lee1xOXuuuhA",
-      "category": "생활·날씨",
-      "news": [
-        {
-          "title": "‘강원 산지 대설특보’…모레까지 최대 30cm 많은 눈",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8732908",
-          "source": "KBS 뉴스"
-        },
-        {
-          "title": "[날씨] 내일 전국 비나 눈…강원 산간 70㎝ 이상 폭설",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261208212534dOT",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "12월에 깨진 역대급 기록...'이례적 겨울 장마' 언제까지? [이슈톺]",
-          "url": "https://www.ytn.co.kr/_ln/0134_202612081404110423",
-          "source": "YTN"
-        }
-      ]
-    },
-    {
-      "keyword": "weather tomorrow",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-08T11:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9o8bkRwz5ghMTdYejn3ARIrKcv8GpBeUSCsOjFb1mrtZp4_V95cKFJlsKiqQ",
-      "category": "기타",
-      "news": [
-        {
-          "title": "Morning Forecast: Tuesday, December 8, 2026",
-          "url": "https://www.wftv.com/weather/morning-forecast-tuesday-december-8-2026/15f56b86-e77a-4496-b9a7-3d424cd42ce3/",
-          "source": "WFTV"
-        },
-        {
-          "title": "Overnight Update December 8, 2026",
-          "url": "https://www.coasttv.com/weather/overnight-update-december-8-2026/video_449b8756-f382-55d5-9260-217240979146.html",
-          "source": "CoastTV"
-        },
-        {
-          "title": "December 8, 2026: Sunshine Now, Changes Later",
-          "url": "https://www.newschannel5.com/weather/december-8-2026-sunshine-now-changes-later",
-          "source": "News Channel 5 Nashville"
-        }
-      ]
-    },
-    {
-      "keyword": "현대위아",
+      "keyword": "김재환",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-08T10:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW8suWCQfmnu1CexaVokFRb1J7-F5WfelxcASzOZbujJ4HzDEo4m_PUcW6IN0",
-      "category": "IT·과학",
+      "startedAt": "2026-12-08T22:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSauEJQCfWXYWXK7Ht8M3Fowt_XkbxfbR8g2LcRrB_-7HBHA_rijU50O313a8",
+      "category": "정치·사회",
       "news": [
         {
-          "title": "\"10년내 매출 10배 뛴다\"…증권가가 추천한 '이 종목' [분석+]",
-          "url": "https://www.hankyung.com/article/202612086885i",
-          "source": "한국경제"
+          "title": "'제발 남아달라' 30억 마다하고 두산 떠났는데...구자욱 유탄, 김재환 자리가 없다",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/09/G43WMMBVGEYDKNRWMEZTKY3BGE/",
+          "source": "조선일보"
         },
         {
-          "title": "현대위아, 열관리·로봇 사업 성장 기대…목표가 8.5만원으로 상향-다올",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01790886645676552",
-          "source": "마켓인"
+          "title": "‘동물농장’ 감옥에 갇힌 이재명 정부와 민주당",
+          "url": "https://www.chosun.com/politics/politics_general/2026/12/07/UFK2UPKPRJE7HNUJZDTMRPRO5I/",
+          "source": "조선일보"
         },
         {
-          "title": "현대위아, 수익 안정적·로보틱스 외형가속…목표가↑-다올",
-          "url": "https://www.mt.co.kr/stock/2026/12/08/2026120808071890482",
-          "source": "머니투데이"
+          "title": "‘친명’ 김영진, 유시민에 “수명 끝난 이월상품”",
+          "url": "https://www.hani.co.kr/arti/politics/politics_general/1290699.html",
+          "source": "한겨레"
         }
       ]
     },
     {
-      "keyword": "cuaca besok",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-08T11:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM2Z-4ERoBAG0b5QQGcei5ZjtbHt9WKs54V6Puic06bOVCU6RqVLEmpxg610g",
+      "keyword": "김치찌개",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-08T22:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlK6P1057Z2hdi9xCcRHrikpzYr5PsjKahPnl2_kykpwopm6YRTvh1LhgQa30",
       "category": "기타",
       "news": [
         {
-          "title": "BMKG Prediksi Hujan Lebat dan Angin Kencang di Sejumlah Wilayah Pekan Ini",
-          "url": "https://health.detik.com/berita-detikhealth/d-8788013/bmkg-prediksi-hujan-lebat-dan-angin-kencang-di-sejumlah-wilayah-pekan-ini",
-          "source": "detikHealth"
+          "title": "“혈당 올려 췌장에 부담” 내과 의사가 ‘김치찌개’에 안 넣는 재료",
+          "url": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802120.html",
+          "source": "헬스조선"
         },
         {
-          "title": "Masyarakat Diminta Pantau Peringatan Dini BMKG untuk Antisipasi Cuaca Ekstrem",
-          "url": "https://rri.co.id/cirebon/regional/2963423/masyarakat-diminta-pantau-peringatan-dini-bmkg-untuk-antisipasi-cuaca-ekstrem",
-          "source": "RRI.co.id"
+          "title": "아플 때 즐겨 먹는 ‘흰죽’…알고 보니 혈당 폭탄?",
+          "url": "https://biz.heraldcorp.com/article/10962502",
+          "source": "헤럴드경제"
         },
         {
-          "title": "Prediksi Musim Hujan Tahun 2026/2027 di Indonesia (Pemutakhiran Desember 2026)",
-          "url": "https://www.bmkg.go.id/iklim/prediksi-musim/prediksi-musim-hujan-tahun-2026-2027-di-indonesia-pemutakhiran-desember-2026",
-          "source": "BMKG"
+          "title": "“라면보다 혈당 더 빨리 올린다고?”…건강식인 줄 알았던 ‘이 음식’의 반전 [헬시타임]",
+          "url": "https://www.sedaily.com/article/20123174",
+          "source": "서울경제"
         }
       ]
     },
     {
-      "keyword": "회사",
+      "keyword": "한화 이글스",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-08T22:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcWUF9TILoOtEBRQxM97eQ0HCUTFGIAQG31Q5o-rHEzd9IOrPtt3724851ZmU",
+      "category": "기타",
+      "news": [
+        {
+          "title": "올해 골든포토상은 삼성 강민호",
+          "url": "https://mobile.newsis.com/photo/NISI20261208_0021560753",
+          "source": "뉴시스"
+        },
+        {
+          "title": "'무려 20년 만이다' 한화, GG 2명 동시 배출…5년 만에 상 받은 강백호 \"내년에는 3명, 4명 나오는 시즌 됐으면\" [GG]",
+          "url": "https://www.mt.co.kr/sports/2026/12/09/202612081956770234O",
+          "source": "머니투데이"
+        },
+        {
+          "title": "[사진]KIA 김도영, '골든글러브 시상식서 건배 제의'",
+          "url": "https://biz.chosun.com/sports/sports_photo/2026/12/08/GU3TONZTME3TIYZSGU2TCNJSHA/",
+          "source": "Chosunbiz"
+        }
+      ]
+    },
+    {
+      "keyword": "fc barcelona vs man city standings",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-08T10:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW727aA_FLiFrnEyc4g4NRsUjmNX8gc6VoiWd2Ikj_WYJI7aHQJlM2sn4cm-M",
+      "startedAt": "2026-12-08T22:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRF8yT5OFwAsNI4odjfNEHW--zOmrSODLUPVyZfsgNqPfP7jTd-cptO5hX1GCA",
       "category": "스포츠",
       "news": [
         {
-          "title": "회사 징계절차때 변호사 동석 허용?…조력 필요 vs 조사 해쳐",
-          "url": "https://www.yna.co.kr/view/AKR20261208177000004",
-          "source": "연합뉴스"
+          "title": "Man City player ratings vs Barcelona: Erling Haaland strikes in vain as Maresca's side slip out of top eight",
+          "url": "https://twaslnews1.twaslnews.com/9151390/",
+          "source": "شبكة تواصل الإخبارية"
         },
         {
-          "title": "조희대 대법원장, 부당해고 사건 전원합의체 공개변론",
-          "url": "https://mobile.newsis.com/photo/NISI20261208_0021560420",
-          "source": "뉴시스"
+          "title": "Raphinha Strikes Five Minutes After Erling Haaland Equaliser as Barcelona Dent Man City's Top-Eight Hopes",
+          "url": "https://dave.sport/news/barcelona-2-1-man-city-champions-league-report/",
+          "source": "Dave.Sport"
         },
         {
-          "title": "회사 징계위에 변호사 불러도 되나…\"조력권\" vs \"근거 없어\"",
-          "url": "https://www.mt.co.kr/society/2026/12/08/2026120816395867816",
-          "source": "머니투데이"
+          "title": "Barcelona vs Manchester City Predictions: Fermin fires Barca to win",
+          "url": "https://www.goal.com/en-us/betting/tips/barcelona-vs-manchester-city-predictions-12-8-2026/A%3Ablt5e8826e71bd2ed84",
+          "source": "Goal.com"
         }
       ]
     },
     {
-      "keyword": "볼로디미르 젤렌스키",
+      "keyword": "이현경",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-08T11:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr7mhgaH3a8irtWra3jO6eBiWtEoXp0m92mnLzH0eJpp_LzJhx6QHVDc-_tGU",
+      "startedAt": "2026-12-08T22:50:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
+    },
+    {
+      "keyword": "남대문시장",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-08T22:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoFL2HXwB56xLaqxlKOjzSth0hVsCnTzT9X9TMaZO0T82gMS5y41r5uy34Pag",
       "category": "기타",
       "news": [
         {
-          "title": "젤렌스키 “트럼프, 내 친구 아니다”…‘푸틴 내 친구’ 발언 겨냥",
-          "url": "https://www.khan.co.kr/article/202612081440021",
-          "source": "경향신문"
-        },
-        {
-          "title": "[모닝와이드] 오늘의 주요뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881913",
-          "source": "SBS 뉴스"
-        },
-        {
-          "title": "젤렌스키 \"트럼프는 내 친구 아냐…우크라이나에 더 많은 압박\"",
-          "url": "https://www.yna.co.kr/view/AKR20261208168700009",
-          "source": "연합뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "장현승",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-08T11:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsYSSSXv19XIbIcCYUI1xnMA_pqmM6OzEuDa_Z0oWrKfxqytDIXBsymaBOCik",
-      "category": "연예",
-      "news": [
-        {
-          "title": "“가수? 알바 뛰고 올게”…장현승, 전재산 주식투자 실패 고백",
-          "url": "https://www.munhwa.com/article/11637197",
+          "title": "남대문 스카프 아저씨, 구청장에 “스트레스 받았다” 발언…왜?",
+          "url": "https://www.munhwa.com/article/11636739",
           "source": "문화일보"
         },
         {
-          "title": "장현승, 주식 손실 토로…가수로 돈 벌자는 팬에게 \"앨범 제작비는 조상님이 내주니?\"",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MQYTCYZUGZSGCMRTGU4TSYTCGA/",
-          "source": "조선일보"
+          "title": "김길성 구청장 \"남대문서 신당까지 '전통시장 관광벨트' 조성\"",
+          "url": "https://stock.mk.co.kr/news/view/1212646",
+          "source": "매일경제 마켓"
         },
         {
-          "title": "\"알바 뛰고 오겠다\"…전재산 주식에 쏟아부은 아이돌 근황",
-          "url": "https://www.hankyung.com/article/202612086122H",
-          "source": "한국경제"
+          "title": "방문객 증가 남대문시장, '부익부 빈익빈'",
+          "url": "https://www.yna.co.kr/view/PYH20261206044900013",
+          "source": "연합뉴스"
         }
       ]
     },
     {
-      "keyword": "임대차",
+      "keyword": "노화",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-08T11:00:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4E6YkIImknXzpcQd0o_eFzOuDeDpq_BdQvnTEMjUqmHg0K734_QmXX6YieVo",
-      "category": "경제",
-      "news": [
-        {
-          "title": "갱신권 쓴 서울·경기 7.4만가구…새해 ‘억소리’ 나는 전세만료",
-          "url": "https://www.hani.co.kr/arti/economy/property/1291094.html",
-          "source": "한겨레"
-        },
-        {
-          "title": "전셋값 치솟는 서울 아파트",
-          "url": "https://www.newsis.com/view/NISI20261208_0021560227",
-          "source": "뉴시스"
-        },
-        {
-          "title": "5억 이하 30평대 전셋집, 서울에 도봉구만 남았다",
-          "url": "https://www.chosun.com/economy/real_estate/2026/12/07/X7ECNQPIMNA4HET2DDBQCGOIWQ/",
-          "source": "조선일보"
-        }
-      ]
-    },
-    {
-      "keyword": "뼈",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-08T10:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLTtHx2stnutJL0826gceQBPtIUoPIt1ZAHlgGp1_S-QZ8oIdiT2UGHDXb2Tg",
+      "startedAt": "2026-12-08T22:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyK-44g4OHc9ZFgJaVhjrO0-qhqggeD6SORrLnGhwvXojq-229yYONb6JVD9Q",
       "category": "기타",
       "news": [
         {
-          "title": "태안 바다서 엎드린 채 발견된 옛사람은…\"키 166∼168㎝ 남성\"",
-          "url": "https://www.yna.co.kr/view/AKR20261208112700005",
-          "source": "연합뉴스"
+          "title": "‘저속노화’위한 단백질 섭취법…“아침 식사가 중요해” [닥터한방]",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8731181",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "태안 해저 천년 전 인골, 키 168㎝·30대 남성…\"선원 또는 어부 가능성\"",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261208212017LC0",
-          "source": "연합뉴스TV"
+          "title": "식사량 충분해도 탄수화물·단백질·지방 비율 안 맞으면 노쇠 가능성↑",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02525606645676552&mediaCodeNo=257",
+          "source": "이데일리"
         },
         {
-          "title": "태안 해저에 1000년 엎드린 등뼈…30대 남성 ‘고인골’ 정체는",
-          "url": "https://www.hani.co.kr/arti/culture/culture_general/1291046.html",
-          "source": "한겨레"
+          "title": "\"노인 여성 3명 중 2명 단백질 부족\"…가정의학과 교수가 경고한 근감소증",
+          "url": "https://www.newsis.com/view/NISX20261206_0003897512",
+          "source": "뉴시스"
         }
       ]
     },
     {
-      "keyword": "김용대",
+      "keyword": "ลำดับของ แมนยู พบ แอร์เบ ไลพ์ซิช",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-08T22:30:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
+    },
+    {
+      "keyword": "성리",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-08T22:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6lU6DdS6nqoSTDLeO6Hii6wcIHuaYxfHmW-94D7QaO6V7EV_Pu6MbWNk-iYg",
+      "category": "연예",
+      "news": [
+        {
+          "title": "가수 성리, ‘전국노래자랑’ 유튜브 영상 10만 뷰 돌파…뜨거운 인기 입증",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000090397",
+          "source": "전남일보|진일보"
+        },
+        {
+          "title": "성리→장한별, 옥천 행복드림 송년음악회 출격",
+          "url": "https://enter.etoday.co.kr/news/view/306142",
+          "source": "비즈엔터"
+        },
+        {
+          "title": "성리, 인천 앵콜 콘서트 두 번의 120분…크리스마스 수원·연말 부산, 2월 서울 앙코르",
+          "url": "https://www.youthassembly.kr/news/1062766",
+          "source": "유스연합"
+        }
+      ]
+    },
+    {
+      "keyword": "히밥",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-08T11:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSC0nKeev7lsLPRnrpNyCCEdEKCWnq9ShEqpq3ydRo5hNzny9i7aie3hln901I",
+      "startedAt": "2026-12-08T22:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA00G-mN5-H974eH7XJaPvCKPDl_rlhZOCxIfjMNHkkwhxFlX9DAOL28lVyco",
       "category": "기타",
       "news": [
         {
-          "title": "윤석열·김용현 '징역 23년' 무인기 사건 상고‥대법 판단 받는다",
-          "url": "https://imnews.imbc.com/news/2026/society/article/6871766_36918.html",
-          "source": "MBC 뉴스"
+          "title": "'먹방 유튜버' 히밥, 식당에 광고비 5000만원 요구?...\"터무니없다\"",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120817260765990",
+          "source": "머니투데이"
         },
         {
-          "title": "'北무인기 투입' 여인형·김용대도 상고…尹 등 전원 대법 판단",
-          "url": "https://www.newsis.com/view/NISX20261208_0003900132",
-          "source": "뉴시스"
+          "title": "히밥, 식당 촬영 광고비 5000만원 요구?…결국 소속사 대표 나섰다 “사실 아냐”",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261209/135166335/1",
+          "source": "동아일보"
         },
         {
-          "title": "'평양 무인기' 윤석열·김용현 징역 23년 불복…대법으로",
-          "url": "https://www.yna.co.kr/view/AKR20261208089400004",
-          "source": "연합뉴스"
+          "title": "‘174만 유튜버’ 히밥이 5000만원 광고 영업했다?…소속사 측 “사칭이다. 절대 먼저 연락드리지 않아”",
+          "url": "https://biz.heraldcorp.com/article/10962514",
+          "source": "헤럴드경제"
         }
       ]
     }
