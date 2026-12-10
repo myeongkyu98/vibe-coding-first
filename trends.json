@@ -1,12 +1,16 @@
 {
-  "updatedAt": "2026-12-10T01:21:13.057Z",
+  "updatedAt": "2026-12-10T16:34:19.567Z",
   "summary": [
     {
       "category": "기타",
-      "count": 5
+      "count": 6
     },
     {
-      "category": "스포츠",
+      "category": "경제",
+      "count": 1
+    },
+    {
+      "category": "IT·과학",
       "count": 1
     },
     {
@@ -15,265 +19,247 @@
     },
     {
       "category": "정치·사회",
-      "count": 1
-    },
-    {
-      "category": "경제",
-      "count": 1
-    },
-    {
-      "category": "IT·과학",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "서울지하철",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-10T00:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGtW1qo8YT6DisJfS2sRazKCZds7Xk1QwnCaA-FHk1U5KXKSX2H0Pw-75R9dc",
+      "keyword": "보그",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-10T13:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiNh_pqWV0xIHK9jUOAQnNuN5I0lArjUuUV3Aa61pcBr8yOicczfoRfaKjupg",
       "category": "기타",
       "news": [
         {
-          "title": "[속보] 서울 지하철 광나루역 선로 연기 발생...일부 구간 운행 중지",
-          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612100851271827_005.html",
-          "source": "YTN"
+          "title": "유행을 타지 않는 겨울 클래식, 케이트 미들턴처럼 입기",
+          "url": "https://www.vogue.co.kr/2026/12/10/%EC%9C%A0%ED%96%89%EC%9D%84-%ED%83%80%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%A8%EC%9A%B8-%ED%81%B4%EB%9E%98%EC%8B%9D-%EC%BC%80%EC%9D%B4%ED%8A%B8-%EB%AF%B8%EB%93%A4%ED%84%B4%EC%B2%98%EB%9F%BC-%EC%9E%85/",
+          "source": "Vogue korea"
         },
         {
-          "title": "출근길 5호선 선로서 연기…군자~강동 양방향 운행 중단",
-          "url": "https://news.jtbc.co.kr/article/NB12332253",
-          "source": "JTBC"
+          "title": "제니퍼 로렌스가 다시 꺼내 든 2010년대 잇 백",
+          "url": "https://www.vogue.co.kr/2026/12/09/%EC%A0%9C%EB%8B%88%ED%8D%BC-%EB%A1%9C%EB%A0%8C%EC%8A%A4%EA%B0%80-%EB%8B%A4%EC%8B%9C-%EA%BA%BC%EB%82%B4-%EB%93%A0-2010%EB%85%84%EB%8C%80-%EC%9E%87-%EB%B0%B1/",
+          "source": "Vogue korea"
         },
         {
-          "title": "[속보]5호선 지하철 군자∼강동역 양방향 운행 중단···선로 연기",
-          "url": "https://www.khan.co.kr/article/202612100850001",
-          "source": "경향신문"
+          "title": "올겨울엔 멋 부리려면 코트보다 이런 패딩이에요!",
+          "url": "https://www.vogue.co.kr/2026/12/08/%EC%98%AC%EA%B2%A8%EC%9A%B8%EC%97%94-%EB%A9%8B-%EB%B6%80%EB%A6%AC%EB%A0%A4%EB%A9%B4-%EC%BD%94%ED%8A%B8%EB%B3%B4%EB%8B%A4-%EC%9D%B4%EB%9F%B0-%ED%8C%A8%EB%94%A9%EC%9D%B4%EC%97%90%EC%9A%94/",
+          "source": "Vogue korea"
         }
       ]
     },
     {
-      "keyword": "에릭 센",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-09T23:00:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfc-GW4fbg4yYkA18bl_9zKDgmqfJzysa15X3PK6Ubh9-y75mYszZXM0CD0Gs",
-      "category": "스포츠",
+      "keyword": "슈화",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-10T11:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMXCtJxqjok5k79fTxcGQnT33mIQ4GjjHJNxbgRPSu8BOBVgCoIn7KOH3LGlc",
+      "category": "기타",
       "news": [
         {
-          "title": "심장마비 딛고 그라운드 누빈 ‘기적의 상징’ 에릭센, 결국 은퇴",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735072",
-          "source": "KBS 뉴스"
+          "title": "아이들 슈화, 겨드랑이 체모 합성에 \"거지 같은 인생 재밌어졌냐\"",
+          "url": "https://www.newsis.com/view/NISX20261210_0003904526",
+          "source": "뉴시스"
         },
         {
-          "title": "[오피셜]두차례나 심정지로 쓰러졌던 '손흥민 동갑내기 절친' 에릭센, 결국 은퇴 선언...\"이제는 멈춰야 할 때, 인간 에릭센의 새로운 시작\"",
-          "url": "https://www.chosun.com/sports/world-football/2026/12/10/GQYTAYZSGZQWCOJRGAYTGZBYHE/",
-          "source": "조선일보"
+          "title": "아이들 슈화, 악의적 체모 합성 사진에 사이다 일침..\"인생 재밌어졌냐\"",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/10/GZQTEMBZMFRDCYZQMYYDINRQMM/",
+          "source": "Chosunbiz"
         },
         {
-          "title": "‘인간승리의 아이콘’ 에릭센, 축구화 벗는다 “모든 순간을 사랑했다”",
-          "url": "https://sports.donga.com/sports/article/all/20261210/135174596/1",
+          "title": "겨드랑이 체모 합성 사진에…걸그룹 멤버 \"네 인생 재밌어졌냐\"",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/10/2026121022163249893",
+          "source": "머니투데이"
+        }
+      ]
+    },
+    {
+      "keyword": "대한광통신",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-10T14:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIejaHJ56C7iKt1260cn4JPW4rAkwEzYrXAQhFmHuYdCVQJ16RnX46-IPQeOQ",
+      "category": "경제",
+      "news": [
+        {
+          "title": "[ANDA 포커스] 대한광통신, 레이저용 특수광섬유 상용화…\"4분기 납품 진행\"",
+          "url": "https://www.newspim.com/news/view/20261210000206",
+          "source": "뉴스핌"
+        },
+        {
+          "title": "대한광통신, 레이저용 특수광섬유 4분기 첫 매출…AI 광케이블에 수익원 추가",
+          "url": "https://www.market-ink.co.kr/news/articleView.html?idxno=16731",
+          "source": "마켓잉크"
+        },
+        {
+          "title": "[특징주]대한광통신, 코스닥150 편입 앞두고 기관 순매수 1위에 9.82% 상승",
+          "url": "https://www.namdonews.com/news/articleView.html?idxno=931974",
+          "source": "남도일보"
+        }
+      ]
+    },
+    {
+      "keyword": "우마무스메",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-10T13:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmyManotd54-RRdC5nkGdN3SbzIk1-aKzA3U39sQfnn5lsynz_WycMWO0_60I",
+      "category": "기타",
+      "news": [
+        {
+          "title": "NHN페이코 해킹 피해...회원 570만 명 정보 '줄줄'",
+          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612091106361422",
+          "source": "YTN 사이언스"
+        },
+        {
+          "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147913",
+          "source": "보안뉴스"
+        },
+        {
+          "title": "606만명 정보 털린 페이코, 신분증 사본까지 새나갔다고?",
+          "url": "https://story.pay.naver.com/content/4166",
+          "source": "네이버페이 머니스토리"
+        }
+      ]
+    },
+    {
+      "keyword": "손태진",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-10T11:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReWPCl7d3eWsRG0iAH7Q_0rWlSGq-zyl0f1kz71nPv9SvAnsRRju8onpMNB08",
+      "category": "기타",
+      "news": [
+        {
+          "title": "김용빈·장민호·손태진 출격…'트롯뮤직어워즈' 라인업 공개",
+          "url": "https://www.ytn.co.kr/_sn/0117_202612101134243930",
+          "source": "YTN"
+        },
+        {
+          "title": "'트롯뮤직어워즈 2026', 손태진 단독 MC 확정…미스터트롯3·무명전설 주역 총출동",
+          "url": "https://www.newspim.com/news/view/20261210001165",
+          "source": "뉴스핌"
+        },
+        {
+          "title": "손태진, ‘트롯뮤직어워즈 2026’ 단독 MC…김용빈·장민호 총출동",
+          "url": "https://sports.donga.com/ent/article/all/20261210/135173937/1",
           "source": "스포츠동아"
         }
       ]
     },
     {
-      "keyword": "성희롱",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-10T00:00:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxbJfsblkRNngAnnFFmR9LJm9URZT4z_hr-m23rtqC-LJoEH2_6aBhYtH9esc",
-      "category": "연예",
-      "news": [
-        {
-          "title": "\"야동 배우 같다\"...일본 여성 성희롱한 한국 택시기사 [앵커리포트]",
-          "url": "https://www.ytn.co.kr/_ln/0103_202612090717199638",
-          "source": "YTN"
-        },
-        {
-          "title": "일본 여성 성희롱한 택시 기사 \"그녀가 먼저 호감 표시…'애인하자' 했다\"",
-          "url": "https://www.news1.kr/society/general-society/6381867",
-          "source": "뉴스1"
-        },
-        {
-          "title": "“성인 에로배우 같다”…韓 택시기사, 일본인 女 승객 성희롱 영상 논란",
-          "url": "https://www.etnews.com/20261208000253",
-          "source": "전자신문"
-        }
-      ]
-    },
-    {
-      "keyword": "김세의",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-09T23:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_4lT4r3bHthk5_ZuTHVzSEm17Hyxh4a3kYyQNK6m7dpfYiUNnC2v6fWSlzL4",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "보석 석방되자 후원금부터 챙긴 김세의…은현장이 준비해둔 ‘한 수’",
-          "url": "https://weekly.khan.co.kr/article/202612082122001",
-          "source": "주간경향"
-        },
-        {
-          "title": "\"1천만 원까지?\" 슈퍼챗 켠 김세의‥다시 구속?",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871702_37012.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "공소청, '쯔양 명예훼손' 김세의 구속영장 발부 요청",
-          "url": "https://www.ytn.co.kr/_ln/0103_202612072316074226",
-          "source": "YTN"
-        }
-      ]
-    },
-    {
-      "keyword": "도지코인",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-10T00:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVXQS_3mjcCmmzBeio7NWeKAp1KcSqCYe3AdlAzTZPusOQ-8vM9uFx5nPjsvY",
-      "category": "경제",
-      "news": [
-        {
-          "title": "[시세] 도지코인(DOGE) 반등장 탔다…0.0493달러 지킬까",
-          "url": "https://www.coinreaders.com/277568",
-          "source": "코인리더스"
-        },
-        {
-          "title": "CMC 데이터에서 DOGE, 어림수 가격대를 넘어서며 +1.77% 상승 | 주요 뉴스 | 코인마켓캡",
-          "url": "https://coinmarketcap.com/ko/top-stories/6b153d9c3c07e08d7a420f5d/",
-          "source": "CoinMarketCap"
-        },
-        {
-          "title": "도지코인 6년 가까운 최저치서 반등…고래들은 왜 1억 3,000만DOGE 팔았나",
-          "url": "https://www.coinreaders.com/276938",
-          "source": "코인리더스"
-        }
-      ]
-    },
-    {
-      "keyword": "전시 작전통제권",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-09T23:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8O5vzdyJ1I5iEQIqHNsO0iFkVHWHQ3Y7ZwpNou5Pn4KJ_GVWFFhYPifi9kLQ",
-      "category": "기타",
-      "news": [
-        {
-          "title": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261209152151009",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "미, 군함 해외 건조 가능성 유지…한국 군함 건조 허용카드",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886072&plink=RSSLINK&cooper=GSTAND",
-          "source": "news.sbs.co.kr"
-        },
-        {
-          "title": "美의회 전작권전환 견제…’불륜’ 젠슨 황 연봉 1달러",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261210090451rwb",
-          "source": "연합뉴스TV"
-        }
-      ]
-    },
-    {
-      "keyword": "훈련기",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-09T23:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRd-uYp8LJVRALtL2ytaETFjW_79ifJWa182bhrrHmQGoqC3I1RE05fhLtQB1s",
+      "keyword": "avgo",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-10T14:50:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7TJG-YbMrYOAkmo6EKGZq0M_RIAXD7C2TaD3EYunugRtlL9y8fPB-t5aClDs",
       "category": "IT·과학",
       "news": [
         {
-          "title": "영국 공군 노후 훈련기 최대 50대 교체 추진에 KAI T-50·TF-50 수주전 합류",
-          "url": "https://www.g-enews.com/article/World/2026/12/202612070555374183fbbec65dfb_1",
-          "source": "글로벌이코노믹"
+          "title": "Broadcom Raises AI Chip Sales Forecast to $125 Billion",
+          "url": "https://www.chosun.com/english/industry-en/2026/12/11/QR36ZPJRDVGFRI4ZU3GYHDX7ZA/",
+          "source": "조선일보"
         },
         {
-          "title": "베트남에서 제작된 최신 훈련기를 자세히 살펴보겠습니다.",
-          "url": "https://www.vietnam.vn/ko/can-canh-nhung-chiec-may-bay-huan-luyen-hien-dai-san-xuat-tai-viet-nam",
-          "source": "Vietnam.vn"
+          "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+          "source": "CNBC"
         },
         {
-          "title": "2026년 베트남 국제 방산전시회: 베트남에서 제작된 TP-150 항공기 3대가 전시될 예정입니다.",
-          "url": "https://www.vietnam.vn/ko/trien-lam-quoc-phong-quoc-te-viet-nam-2026-se-trung-bay-3-may-bay-made-in-vietnam-tp-150",
-          "source": "Vietnam.vn"
+          "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
+          "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16",
+          "source": "WSJ"
         }
       ]
     },
     {
-      "keyword": "세계 경제",
+      "keyword": "남영호",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-09T23:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdtcn-kzgKclbJnJjQ_oSOD6Jn7tU5LMRZr9xnhxmbOliBeuE5oB8iJuHw_Ac",
+      "startedAt": "2026-12-10T14:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHGNp3XxR_zG1a--yUNUXwCbHQC4AJTeG0OVvuCbf0iHJoayaDNB1orRxrV0w",
       "category": "기타",
       "news": [
         {
-          "title": "日 명목 GDP 700조 엔 첫 돌파 예상",
-          "url": "https://imnews.imbc.com/news/2026/world/article/6872039_36925.html",
-          "source": "MBC 뉴스"
+          "title": "'꼬꼬무' 남영호 침몰 56년의 비밀 추적…해저에서 발견된 세 척의 침선",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=851073",
+          "source": "제민일보"
         },
         {
-          "title": "한때 2위가 어쩌다…엔저·저성장에 발목잡힌 日, 내년 GDP 세계 6위로 하락 전망[나우, 어스]",
-          "url": "https://biz.heraldcorp.com/article/10964311",
-          "source": "헤럴드경제"
+          "title": "꼬리에 꼬리를 무는 그날 이야기 : 승선 명단 없이 출발한 남영호 때문에 가족 생사를 알 수 없었던 유족들",
+          "url": "http://programs.sbs.co.kr/culture/thetail/clip/70242/OC484637528?div=live_end",
+          "source": "programs.sbs.co.kr"
         },
         {
-          "title": "日 명목 GDP 700조엔 첫 돌파 예상…달러 기준 순위 6위 그칠 듯",
-          "url": "https://www.yna.co.kr/view/AKR20261209044300073",
-          "source": "연합뉴스"
+          "title": "1970년 남영호 침몰 사건의 비밀 드디어 풀리나?",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3778663",
+          "source": "국제뉴스"
         }
       ]
     },
     {
-      "keyword": "노동자",
+      "keyword": "한지현",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-09T23:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY_04t2eb3MfuIynmKNGIU5ekLLdcLkxVQsFYNatm55xZ2BNvcyEDiLdOGAXk",
+      "startedAt": "2026-12-10T13:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm_ZJLX0s9C41rGC1RxYkbv4zlMwknoaiV2ChSWvytI-yXKAF_58eT3max6-s",
+      "category": "연예",
+      "news": [
+        {
+          "title": "한지현, 운동장서 뜨거운 러닝 열정",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298427",
+          "source": "톱스타뉴스"
+        },
+        {
+          "title": "'무쇠소녀단' 또 부상…대회 3일 전 연우 다쳐",
+          "url": "https://m.imbc.com/enews/view/527677",
+          "source": "MBC"
+        },
+        {
+          "title": "'무쇠소녀단3', 이토록 지독하고 이토록 다정한 도전 [예능 뜯어보기]",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/09/2026120914007254196",
+          "source": "머니투데이"
+        }
+      ]
+    },
+    {
+      "keyword": "이윤석",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-10T13:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3dEwIb0xgj5Qeo2WdqA3rE3ECXPSpMa7tJ11_L5VVhhAaJ90ZRGNrm-SK4XE",
       "category": "기타",
       "news": [
         {
-          "title": "일 늘었는데 사람은 안 늘리고 과도 연장근무…노동부 50곳 적발",
-          "url": "https://www.yna.co.kr/view/AKR20261209158700530",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "주 52시간 넘기고 수당 체불까지…위반 사업장 50곳 적발",
-          "url": "https://www.mt.co.kr/economy/2026/12/10/2026121008564290010",
+          "title": "'국민 약골' 이윤석 건강 악화...가발 바꾸고 석달 만에 외출",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/10/2026121005090627681",
           "source": "머니투데이"
         },
         {
-          "title": "'장시간 노동' 의심 사업장 절반은 법 위반…월 40시간 초과도",
-          "url": "https://www.newsis.com/view/NISX20261210_0003902933",
-          "source": "뉴시스"
+          "title": "이윤석, 가발 벗고 탈모 공개…“어머니 우시더라” (갓경규)",
+          "url": "https://sports.donga.com/ent/article/all/20261210/135180488/1",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "‘54세’ 이윤석, 가발 벗은 ‘쌩머리’ 최초 공개…이경규도 충격받은 탈모 상태",
+          "url": "https://sports.khan.co.kr/article/202612102243003",
+          "source": "스포츠경향"
         }
       ]
     },
     {
-      "keyword": "마라톤",
+      "keyword": "임호선",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-09T23:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiRvgey3HMNjZN3KQdVLVne9GSw1huXRtb_TPENMkagD2tcUGl21NBIls0d1Q",
-      "category": "기타",
+      "startedAt": "2026-12-10T12:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWKAVsU6rzjg0aHURMNf4y72blBr6Op6u-YXFaMJ79gqa-P7OuETpsBPWYwII",
+      "category": "정치·사회",
       "news": [
         {
-          "title": "’하프마라톤 1시간대’라더니…완주 전 시계 멈춘 인플루언서",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261209162501JjK",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "\"2시간 안에 완주했다\"…하프마라톤 기록 부풀린 싱가포르 인플루언서 결국 사과",
-          "url": "https://www.newsis.com/view/NISX20261209_0003901865",
-          "source": "뉴시스"
-        },
-        {
-          "title": "\"2시간 벽 깼다\" 자랑한 45만 인플루언서…결승선 통과 전 시계 멈춰 '논란'",
-          "url": "https://www.mt.co.kr/world/2026/12/09/2026120906213646239",
-          "source": "머니투데이"
+          "title": "[결혼] 임호선(더불어민주당·증평진천음성) 국회의원 자혼",
+          "url": "https://www.jbnews.com/news/articleView.html?idxno=1518084",
+          "source": "중부매일"
         }
       ]
     }
