@@ -1,265 +1,250 @@
 {
-  "updatedAt": "2026-12-10T16:34:19.567Z",
+  "updatedAt": "2026-12-11T08:23:01.302Z",
   "summary": [
     {
+      "category": "스포츠",
+      "count": 4
+    },
+    {
       "category": "기타",
-      "count": 6
+      "count": 4
     },
     {
-      "category": "경제",
-      "count": 1
-    },
-    {
-      "category": "IT·과학",
+      "category": "생활·날씨",
       "count": 1
     },
     {
       "category": "연예",
-      "count": 1
-    },
-    {
-      "category": "정치·사회",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "보그",
+      "keyword": "카를로스 테베스",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-10T13:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiNh_pqWV0xIHK9jUOAQnNuN5I0lArjUuUV3Aa61pcBr8yOicczfoRfaKjupg",
-      "category": "기타",
+      "startedAt": "2026-12-11T05:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5Bh3mgEowa_UAtbAsCXnjBykCt-19WmzY97zJxHiUxwvdW4ZBCPjpDCsDP48",
+      "category": "스포츠",
       "news": [
         {
-          "title": "유행을 타지 않는 겨울 클래식, 케이트 미들턴처럼 입기",
-          "url": "https://www.vogue.co.kr/2026/12/10/%EC%9C%A0%ED%96%89%EC%9D%84-%ED%83%80%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%A8%EC%9A%B8-%ED%81%B4%EB%9E%98%EC%8B%9D-%EC%BC%80%EC%9D%B4%ED%8A%B8-%EB%AF%B8%EB%93%A4%ED%84%B4%EC%B2%98%EB%9F%BC-%EC%9E%85/",
-          "source": "Vogue korea"
+          "title": "박지성, 메시와 뛴다…맨유 옛 동료 테베스 은퇴경기 초청",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736158",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "제니퍼 로렌스가 다시 꺼내 든 2010년대 잇 백",
-          "url": "https://www.vogue.co.kr/2026/12/09/%EC%A0%9C%EB%8B%88%ED%8D%BC-%EB%A1%9C%EB%A0%8C%EC%8A%A4%EA%B0%80-%EB%8B%A4%EC%8B%9C-%EA%BA%BC%EB%82%B4-%EB%93%A0-2010%EB%85%84%EB%8C%80-%EC%9E%87-%EB%B0%B1/",
-          "source": "Vogue korea"
+          "title": "메시·부폰과 한 팀! “PARK, 韓 축구 레전드+퍼거슨 맨유 핵심 선수” 주관사 극찬 속 테베스 고별전 ‘예상...",
+          "url": "https://sports.khan.co.kr/article/202612111513003",
+          "source": "스포츠경향"
         },
         {
-          "title": "올겨울엔 멋 부리려면 코트보다 이런 패딩이에요!",
-          "url": "https://www.vogue.co.kr/2026/12/08/%EC%98%AC%EA%B2%A8%EC%9A%B8%EC%97%94-%EB%A9%8B-%EB%B6%80%EB%A6%AC%EB%A0%A4%EB%A9%B4-%EC%BD%94%ED%8A%B8%EB%B3%B4%EB%8B%A4-%EC%9D%B4%EB%9F%B0-%ED%8C%A8%EB%94%A9%EC%9D%B4%EC%97%90%EC%9A%94/",
-          "source": "Vogue korea"
+          "title": "박지성, 메시와 한 그라운드에…’맨유 옛 동료’ 테베즈 은퇴경기 초청",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261211094840JUJ",
+          "source": "연합뉴스TV"
         }
       ]
     },
     {
-      "keyword": "슈화",
+      "keyword": "수사",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-10T11:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMXCtJxqjok5k79fTxcGQnT33mIQ4GjjHJNxbgRPSu8BOBVgCoIn7KOH3LGlc",
+      "startedAt": "2026-12-11T05:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn-DkJGLrUlSkGBQfZgCnag5peyvg2i2BzxPzGWPRqBJX-T1S_3m6xldQmECA",
       "category": "기타",
       "news": [
         {
-          "title": "아이들 슈화, 겨드랑이 체모 합성에 \"거지 같은 인생 재밌어졌냐\"",
-          "url": "https://www.newsis.com/view/NISX20261210_0003904526",
+          "title": "중수청, FBI·DEA 등 美 수사기관과 국제수사 공조 논의",
+          "url": "https://www.newsis.com/view/NISX20261211_0003905893",
           "source": "뉴시스"
         },
         {
-          "title": "아이들 슈화, 악의적 체모 합성 사진에 사이다 일침..\"인생 재밌어졌냐\"",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/10/GZQTEMBZMFRDCYZQMYYDINRQMM/",
-          "source": "Chosunbiz"
-        },
-        {
-          "title": "겨드랑이 체모 합성 사진에…걸그룹 멤버 \"네 인생 재밌어졌냐\"",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/10/2026121022163249893",
-          "source": "머니투데이"
-        }
-      ]
-    },
-    {
-      "keyword": "대한광통신",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-10T14:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIejaHJ56C7iKt1260cn4JPW4rAkwEzYrXAQhFmHuYdCVQJ16RnX46-IPQeOQ",
-      "category": "경제",
-      "news": [
-        {
-          "title": "[ANDA 포커스] 대한광통신, 레이저용 특수광섬유 상용화…\"4분기 납품 진행\"",
-          "url": "https://www.newspim.com/news/view/20261210000206",
+          "title": "김지용 중수청장, 주한 미대사관 차석 면담…국제수사공조 강화 논의",
+          "url": "https://www.newspim.com/news/view/20261211000990",
           "source": "뉴스핌"
         },
         {
-          "title": "대한광통신, 레이저용 특수광섬유 4분기 첫 매출…AI 광케이블에 수익원 추가",
-          "url": "https://www.market-ink.co.kr/news/articleView.html?idxno=16731",
-          "source": "마켓잉크"
-        },
-        {
-          "title": "[특징주]대한광통신, 코스닥150 편입 앞두고 기관 순매수 1위에 9.82% 상승",
-          "url": "https://www.namdonews.com/news/articleView.html?idxno=931974",
-          "source": "남도일보"
+          "title": "美수사기관 대표단 만난 중수청장 \"실질적 수사공조 체계 구축\"",
+          "url": "https://www.news1.kr/society/court-prosecution/6384335",
+          "source": "뉴스1"
         }
       ]
     },
     {
-      "keyword": "우마무스메",
+      "keyword": "호랑이",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-10T13:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmyManotd54-RRdC5nkGdN3SbzIk1-aKzA3U39sQfnn5lsynz_WycMWO0_60I",
+      "startedAt": "2026-12-11T06:50:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAn8DIqck3JPvA2860FjOPb9_rx2nLx5m78vwwBzPQ-4zOlnZjhGrysks0ulQ",
       "category": "기타",
       "news": [
         {
-          "title": "NHN페이코 해킹 피해...회원 570만 명 정보 '줄줄'",
-          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612091106361422",
-          "source": "YTN 사이언스"
+          "title": "인도 동물원서 ‘살인 전력’ 호랑이 탈출…주민들 닷새째 공포 [잇슈 SNS]",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736071",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
-          "url": "https://www.boannews.com/news/articleView.html?idxno=147913",
-          "source": "보안뉴스"
+          "title": "‘살인 호랑이’ 동물원 탈출…코끼리-드론 동원에도 엿새째 못잡아 ‘공포’",
+          "url": "https://www.donga.com/news/Inter/article/all/20261211/135181737/2",
+          "source": "동아일보"
         },
         {
-          "title": "606만명 정보 털린 페이코, 신분증 사본까지 새나갔다고?",
-          "url": "https://story.pay.naver.com/content/4166",
-          "source": "네이버페이 머니스토리"
+          "title": "[쇼츠] 인도, 벵골 호랑이 생포 작전…특공대·코끼리 투입",
+          "url": "https://www.yna.co.kr/view/AKR20261211124600704",
+          "source": "연합뉴스"
         }
       ]
     },
     {
-      "keyword": "손태진",
+      "keyword": "nba",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-10T11:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReWPCl7d3eWsRG0iAH7Q_0rWlSGq-zyl0f1kz71nPv9SvAnsRRju8onpMNB08",
-      "category": "기타",
+      "startedAt": "2026-12-11T06:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRk5ElLOOQNP3f6_anJ06toGw53-fgWCsLC4iN3d0na94zveMSqpt6YxEqWe_M",
+      "category": "스포츠",
       "news": [
         {
-          "title": "김용빈·장민호·손태진 출격…'트롯뮤직어워즈' 라인업 공개",
-          "url": "https://www.ytn.co.kr/_sn/0117_202612101134243930",
-          "source": "YTN"
+          "title": "Cleveland Cavaliers vs Miami Heat Dec 10, 2026 Box Scores",
+          "url": "https://www.nba.com/game/cle-vs-mia-0022601220/box-score",
+          "source": "NBA.com"
         },
         {
-          "title": "'트롯뮤직어워즈 2026', 손태진 단독 MC 확정…미스터트롯3·무명전설 주역 총출동",
-          "url": "https://www.newspim.com/news/view/20261210001165",
-          "source": "뉴스핌"
+          "title": "Toronto Raptors vs Milwaukee Bucks Dec 10, 2026 Box Scores",
+          "url": "https://www.nba.com/game/tor-vs-mil-0022601221/box-score",
+          "source": "NBA.com"
         },
         {
-          "title": "손태진, ‘트롯뮤직어워즈 2026’ 단독 MC…김용빈·장민호 총출동",
-          "url": "https://sports.donga.com/ent/article/all/20261210/135173937/1",
-          "source": "스포츠동아"
+          "title": "NBA: Utah Jazz at Los Angeles Lakers",
+          "url": "https://www.reutersconnect.com/item/nba-utah-jazz-at-los-angeles-lakers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NjM1NDk",
+          "source": "Reuters Connect"
         }
       ]
     },
     {
-      "keyword": "avgo",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-10T14:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7TJG-YbMrYOAkmo6EKGZq0M_RIAXD7C2TaD3EYunugRtlL9y8fPB-t5aClDs",
-      "category": "IT·과학",
+      "keyword": "네일",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-11T05:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsjHKGfQO-WIeUw7QdtBxg4D6w29aplP2VriReS0hmsl54RUtvfZArCJzne84",
+      "category": "스포츠",
       "news": [
         {
-          "title": "Broadcom Raises AI Chip Sales Forecast to $125 Billion",
-          "url": "https://www.chosun.com/english/industry-en/2026/12/11/QR36ZPJRDVGFRI4ZU3GYHDX7ZA/",
-          "source": "조선일보"
+          "title": "‘낭만의 동행’ KIA, 네일의 연봉 양보로 외국인 3인 전원 잔류",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736549",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-          "source": "CNBC"
-        },
-        {
-          "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
-          "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16",
-          "source": "WSJ"
-        }
-      ]
-    },
-    {
-      "keyword": "남영호",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-10T14:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHGNp3XxR_zG1a--yUNUXwCbHQC4AJTeG0OVvuCbf0iHJoayaDNB1orRxrV0w",
-      "category": "기타",
-      "news": [
-        {
-          "title": "'꼬꼬무' 남영호 침몰 56년의 비밀 추적…해저에서 발견된 세 척의 침선",
-          "url": "http://www.jemin.com/news/articleView.html?idxno=851073",
+          "title": "KIA 타이거즈, 해럴드 카스트로 130만 달러에 잔류 확정…21홈런 강타자와 우승 도전",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=851292",
           "source": "제민일보"
         },
         {
-          "title": "꼬리에 꼬리를 무는 그날 이야기 : 승선 명단 없이 출발한 남영호 때문에 가족 생사를 알 수 없었던 유족들",
-          "url": "http://programs.sbs.co.kr/culture/thetail/clip/70242/OC484637528?div=live_end",
-          "source": "programs.sbs.co.kr"
-        },
-        {
-          "title": "1970년 남영호 침몰 사건의 비밀 드디어 풀리나?",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3778663",
-          "source": "국제뉴스"
+          "title": "프로야구 KIA, 네일 통 큰 양보로 외국인 3명 전원 재계약",
+          "url": "https://www.yna.co.kr/view/AKR20261211105400007",
+          "source": "연합뉴스"
         }
       ]
     },
     {
-      "keyword": "한지현",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-10T13:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm_ZJLX0s9C41rGC1RxYkbv4zlMwknoaiV2ChSWvytI-yXKAF_58eT3max6-s",
-      "category": "연예",
-      "news": [
-        {
-          "title": "한지현, 운동장서 뜨거운 러닝 열정",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298427",
-          "source": "톱스타뉴스"
-        },
-        {
-          "title": "'무쇠소녀단' 또 부상…대회 3일 전 연우 다쳐",
-          "url": "https://m.imbc.com/enews/view/527677",
-          "source": "MBC"
-        },
-        {
-          "title": "'무쇠소녀단3', 이토록 지독하고 이토록 다정한 도전 [예능 뜯어보기]",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/09/2026120914007254196",
-          "source": "머니투데이"
-        }
-      ]
-    },
-    {
-      "keyword": "이윤석",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-10T13:00:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3dEwIb0xgj5Qeo2WdqA3rE3ECXPSpMa7tJ11_L5VVhhAaJ90ZRGNrm-SK4XE",
+      "keyword": "마이클 조던",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-11T05:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgT8Pt8OzjInR-N3quD-j8G9t_jplsA83OV__CpW_lyfhj-PTw_NRJpwISaak",
       "category": "기타",
       "news": [
         {
-          "title": "'국민 약골' 이윤석 건강 악화...가발 바꾸고 석달 만에 외출",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/10/2026121005090627681",
-          "source": "머니투데이"
+          "title": "2500원 주고 샀는데…42년 뒤 7억4000만원 된 '조던 잡지' [타이밍이 예술]",
+          "url": "https://www.hankyung.com/article/2026121140987",
+          "source": "한국경제"
         },
         {
-          "title": "이윤석, 가발 벗고 탈모 공개…“어머니 우시더라” (갓경규)",
-          "url": "https://sports.donga.com/ent/article/all/20261210/135180488/1",
-          "source": "스포츠동아"
-        },
-        {
-          "title": "‘54세’ 이윤석, 가발 벗은 ‘쌩머리’ 최초 공개…이경규도 충격받은 탈모 상태",
-          "url": "https://sports.khan.co.kr/article/202612102243003",
-          "source": "스포츠경향"
+          "title": "'마이클 조던' 데뷔 담은 美 잡지, 7억원에 낙찰돼",
+          "url": "https://view.asiae.co.kr/article/2026121114121333090",
+          "source": "아시아경제"
         }
       ]
     },
     {
-      "keyword": "임호선",
+      "keyword": "충주시",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-10T12:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWKAVsU6rzjg0aHURMNf4y72blBr6Op6u-YXFaMJ79gqa-P7OuETpsBPWYwII",
-      "category": "정치·사회",
+      "startedAt": "2026-12-11T07:20:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
+    },
+    {
+      "keyword": "치이 카와",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-11T07:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8Ogk1gcKaHgogzPUWzDFK6LbICwJJuZ_pFix9Yal3O2yUFKPQpGg1VuWOol8",
+      "category": "생활·날씨",
       "news": [
         {
-          "title": "[결혼] 임호선(더불어민주당·증평진천음성) 국회의원 자혼",
-          "url": "https://www.jbnews.com/news/articleView.html?idxno=1518084",
-          "source": "중부매일"
+          "title": "韓 맥도날드, '치이카와' 해피밀 토이 사재기 속수무책...소비자 불만↑",
+          "url": "https://zdnet.co.kr/view/?no=20261210095336",
+          "source": "지디넷코리아"
+        },
+        {
+          "title": "새벽 4시에 햄버거집 '오픈런'... 웃돈 얹어 팔려고? [앵커리포트]",
+          "url": "https://www.ytn.co.kr/_ln/0103_202612111426529398",
+          "source": "YTN"
+        },
+        {
+          "title": "[엠빅뉴스] 치이카와 갖고 싶은 사람? 라우럴 난리 난 현 상황 ㄷㄷ",
+          "url": "https://imnews.imbc.com/original/mbig/6872736_29041.html",
+          "source": "MBC 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "홍지윤",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-11T07:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR0Dq54HJpS3LUL_lM8Daazd7w0Geh3fYhLWEq1RvH7wHTl1nZmjGH6K9E4rE",
+      "category": "연예",
+      "news": [
+        {
+          "title": "홍지윤, 이찬원 6년 여사친이었네…응원하는 사이 (톡파원)",
+          "url": "https://sports.donga.com/ent/article/all/20261210/135181084/1",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "홍지윤·이찬원, 트롯 절친 케미 뽐냈다…“알고 지낸 지 6년” (톡파원)",
+          "url": "https://sports.khan.co.kr/article/202612101006003",
+          "source": "스포츠경향"
+        },
+        {
+          "title": "‘톡파원 25시’ 홍지윤, 첫 단독 콘서트 깜짝 스포…\"내년 1월 하게 됐다\"",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024548",
+          "source": "SPOTV NEWS"
+        }
+      ]
+    },
+    {
+      "keyword": "안세영 경기",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-11T05:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4xW1RUencvpTRcMgi9Pflt86GtQ6hDY8ZrbH0uR9RnTP3nvYaeMWRB-0bHCg",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "안세영, 中 왕즈이에 0대2 충격패…58연승 무산·시즌 12승 신기록도 불발",
+          "url": "https://www.chosun.com/international/international_general/2026/12/11/5HQH4HCJZRGERKWHI6TZO7CLSM/",
+          "source": "조선일보"
+        },
+        {
+          "title": "배드민턴 안세영, 왕중왕전 조별리그 탈락 '충격'…최다승 신기록 무산",
+          "url": "https://www.newsis.com/view/NISX20261211_0003905603",
+          "source": "뉴시스"
+        },
+        {
+          "title": "'셔틀콕 여제' 안세영의 완패…중국 왕즈이에 발목→57연승 마감",
+          "url": "https://www.mt.co.kr/sports/2026/12/11/2026121115422390861",
+          "source": "머니투데이"
         }
       ]
     }
