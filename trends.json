@@ -1,250 +1,275 @@
 {
-  "updatedAt": "2026-12-11T08:23:01.302Z",
+  "updatedAt": "2026-12-12T02:16:48.987Z",
   "summary": [
-    {
-      "category": "스포츠",
-      "count": 4
-    },
     {
       "category": "기타",
       "count": 4
     },
     {
-      "category": "생활·날씨",
+      "category": "IT·과학",
+      "count": 3
+    },
+    {
+      "category": "정치·사회",
       "count": 1
     },
     {
       "category": "연예",
+      "count": 1
+    },
+    {
+      "category": "경제",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "카를로스 테베스",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-11T05:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5Bh3mgEowa_UAtbAsCXnjBykCt-19WmzY97zJxHiUxwvdW4ZBCPjpDCsDP48",
-      "category": "스포츠",
+      "keyword": "한준호",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "startedAt": "2026-12-12T01:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi8P_0us4yZY7MAF_p3gXrgTFTUOeVlEUNztUTR7jtG_wW4aw2T_XSR4sMmhU",
+      "category": "기타",
       "news": [
         {
-          "title": "박지성, 메시와 뛴다…맨유 옛 동료 테베스 은퇴경기 초청",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736158",
-          "source": "KBS 뉴스"
+          "title": "\"한준호 더 엄호하지 마시길\"…박지원이 받은 문자 내용이",
+          "url": "https://news.jtbc.co.kr/article/NB12332600",
+          "source": "JTBC"
         },
         {
-          "title": "메시·부폰과 한 팀! “PARK, 韓 축구 레전드+퍼거슨 맨유 핵심 선수” 주관사 극찬 속 테베스 고별전 ‘예상...",
-          "url": "https://sports.khan.co.kr/article/202612111513003",
-          "source": "스포츠경향"
+          "title": "“형님, 한준호입니다” 사과문자도 논란…국힘 “자리구걸, 지명철회하라”",
+          "url": "https://www.munhwa.com/article/11638194",
+          "source": "문화일보"
         },
         {
-          "title": "박지성, 메시와 한 그라운드에…’맨유 옛 동료’ 테베즈 은퇴경기 초청",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261211094840JUJ",
-          "source": "연합뉴스TV"
+          "title": "진보 시민단체도 “한준호 안돼”… 청문회 뒤 사퇴 요구 더 커졌다",
+          "url": "https://www.donga.com/news/Politics/article/all/20261211/135187596/2",
+          "source": "동아일보"
         }
       ]
     },
     {
-      "keyword": "수사",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-11T05:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn-DkJGLrUlSkGBQfZgCnag5peyvg2i2BzxPzGWPRqBJX-T1S_3m6xldQmECA",
+      "keyword": "이원주",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-12T01:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0Xk90ZudbYiQ1epBA_bCKAWroDbWt2S2UMi9psk5XHJ9-FWx2EcVwMyZoFN4",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "[단독] 이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사",
+          "url": "https://www.mk.co.kr/news/business/12232521",
+          "source": "매일경제"
+        },
+        {
+          "title": "이재용 딸 이원주, 삼성 아닌 구글서 첫 직장생활…맡은 업무는?",
+          "url": "https://www.kyeonggi.com/article/20261212580057",
+          "source": "경기일보"
+        },
+        {
+          "title": "이재용 딸의 첫 직장은 ‘구글’…이원주 씨, 데이터 사이언티스트로 입사",
+          "url": "https://www.munhwa.com/article/11638196",
+          "source": "문화일보"
+        }
+      ]
+    },
+    {
+      "keyword": "김선근",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-12T00:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeeVhf_aUMNQpriLp7NDenoTqt0wqKeTaFzMaxPwuNibXUUn8J049wjsTSxdA",
       "category": "기타",
       "news": [
         {
-          "title": "중수청, FBI·DEA 등 美 수사기관과 국제수사 공조 논의",
-          "url": "https://www.newsis.com/view/NISX20261211_0003905893",
+          "title": "KBS 아나 출신 김선근, 퇴사 후 빚 7억 떠안은 근황",
+          "url": "https://www.newsis.com/view/NISX20261212_0003906219",
           "source": "뉴시스"
         },
         {
-          "title": "김지용 중수청장, 주한 미대사관 차석 면담…국제수사공조 강화 논의",
-          "url": "https://www.newspim.com/news/view/20261211000990",
-          "source": "뉴스핌"
+          "title": "\"전현무처럼 될 줄 알았는데\"..KBS 출신 아나운서, 퇴사 후 7억 빚더미 앉았다",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/11/MI4DQNJYGIYGIYLCHEZGKYZXGI/",
+          "source": "Chosunbiz"
         },
         {
-          "title": "美수사기관 대표단 만난 중수청장 \"실질적 수사공조 체계 구축\"",
-          "url": "https://www.news1.kr/society/court-prosecution/6384335",
+          "title": "잘나가던 KBS 아나운서 어쩌다…빚 7억에 아내는 배달 알바",
+          "url": "https://www.mk.co.kr/news/culture/12232532",
+          "source": "매일경제"
+        }
+      ]
+    },
+    {
+      "keyword": "김경수",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-12T01:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3l8UxfzmHUvFyzQ2CRJi4quPi6lAEQGpAbgYmumMsmQ8diom3l4usZ_Q3D5c",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "김경수 청와대 정무특보, 창원서 진주로 이사…“서부경남 발전에 힘 보탤 것”",
+          "url": "https://www.idomin.com/news/articleView.html?idxno=2022024",
+          "source": "경남도민일보"
+        },
+        {
+          "title": "김경수 전 지사, 진주갑 출마 시사…4선 박대출 의원과 빅매치 주목",
+          "url": "https://www.news1.kr/local/busan-gyeongnam/6383708",
           "source": "뉴스1"
+        },
+        {
+          "title": "김경수, 41년만 진주로 \"盧대통령이 진주 출마 권유\"…고향서 정치 도전 시사",
+          "url": "https://www.imaeil.com/page/view/2026121110114068595",
+          "source": "매일신문"
         }
       ]
     },
     {
-      "keyword": "호랑이",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-11T06:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAn8DIqck3JPvA2860FjOPb9_rx2nLx5m78vwwBzPQ-4zOlnZjhGrysks0ulQ",
+      "keyword": "폐기물",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-12T00:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSDfifLCT1evmEJDIo3otdXzWXdDVH_jKa-0n1wLUEPBoDH6QdRGjYoeeMyyM",
       "category": "기타",
       "news": [
         {
-          "title": "인도 동물원서 ‘살인 전력’ 호랑이 탈출…주민들 닷새째 공포 [잇슈 SNS]",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736071",
-          "source": "KBS 뉴스"
-        },
-        {
-          "title": "‘살인 호랑이’ 동물원 탈출…코끼리-드론 동원에도 엿새째 못잡아 ‘공포’",
-          "url": "https://www.donga.com/news/Inter/article/all/20261211/135181737/2",
-          "source": "동아일보"
-        },
-        {
-          "title": "[쇼츠] 인도, 벵골 호랑이 생포 작전…특공대·코끼리 투입",
-          "url": "https://www.yna.co.kr/view/AKR20261211124600704",
+          "title": "시흥시, 종량제봉투 전처리시설 구축으로 자원순환 체계 전환",
+          "url": "https://www.yna.co.kr/view/RPR20261211006700353",
           "source": "연합뉴스"
+        },
+        {
+          "title": "종량제봉투 속 폐기물 절반 재활용…시흥시, 연간 5억5천만원 절감 기대",
+          "url": "https://www.kyeonggi.com/article/20261211580266",
+          "source": "경기일보"
+        },
+        {
+          "title": "쓰레기 줄이고 덜 태우는 ‘전처리시설’ 확대 지지부진…도입 추진 수도권 지자체는 한 곳뿐",
+          "url": "https://www.khan.co.kr/article/202612101441001",
+          "source": "경향신문"
         }
       ]
     },
     {
-      "keyword": "nba",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-11T06:10:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRk5ElLOOQNP3f6_anJ06toGw53-fgWCsLC4iN3d0na94zveMSqpt6YxEqWe_M",
-      "category": "스포츠",
+      "keyword": "astra 6.3",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-12T00:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSseePJErAuwc18odzvYcAPRp-90yj-YIo0aKKtnOXdAp4TXlF5WtdF21V9WU",
+      "category": "IT·과학",
       "news": [
         {
-          "title": "Cleveland Cavaliers vs Miami Heat Dec 10, 2026 Box Scores",
-          "url": "https://www.nba.com/game/cle-vs-mia-0022601220/box-score",
-          "source": "NBA.com"
+          "title": "GPT-6.3 Astra System Card",
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "source": "OpenAI"
         },
         {
-          "title": "Toronto Raptors vs Milwaukee Bucks Dec 10, 2026 Box Scores",
-          "url": "https://www.nba.com/game/tor-vs-mil-0022601221/box-score",
-          "source": "NBA.com"
+          "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+          "source": "CNBC"
         },
         {
-          "title": "NBA: Utah Jazz at Los Angeles Lakers",
-          "url": "https://www.reutersconnect.com/item/nba-utah-jazz-at-los-angeles-lakers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NjM1NDk",
-          "source": "Reuters Connect"
-        }
-      ]
-    },
-    {
-      "keyword": "네일",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-11T05:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsjHKGfQO-WIeUw7QdtBxg4D6w29aplP2VriReS0hmsl54RUtvfZArCJzne84",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "‘낭만의 동행’ KIA, 네일의 연봉 양보로 외국인 3인 전원 잔류",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736549",
-          "source": "KBS 뉴스"
-        },
-        {
-          "title": "KIA 타이거즈, 해럴드 카스트로 130만 달러에 잔류 확정…21홈런 강타자와 우승 도전",
-          "url": "http://www.jemin.com/news/articleView.html?idxno=851292",
-          "source": "제민일보"
-        },
-        {
-          "title": "프로야구 KIA, 네일 통 큰 양보로 외국인 3명 전원 재계약",
-          "url": "https://www.yna.co.kr/view/AKR20261211105400007",
-          "source": "연합뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "마이클 조던",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-11T05:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgT8Pt8OzjInR-N3quD-j8G9t_jplsA83OV__CpW_lyfhj-PTw_NRJpwISaak",
-      "category": "기타",
-      "news": [
-        {
-          "title": "2500원 주고 샀는데…42년 뒤 7억4000만원 된 '조던 잡지' [타이밍이 예술]",
-          "url": "https://www.hankyung.com/article/2026121140987",
-          "source": "한국경제"
-        },
-        {
-          "title": "'마이클 조던' 데뷔 담은 美 잡지, 7억원에 낙찰돼",
-          "url": "https://view.asiae.co.kr/article/2026121114121333090",
+          "title": "OpenAI Launches 'GPT-6.3 Astra': \"Autonomous Work for More Than 24 Hours\"",
+          "url": "https://www.asiae.co.kr/en/article/2026121209274816628",
           "source": "아시아경제"
         }
       ]
     },
     {
-      "keyword": "충주시",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-11T07:20:00.000Z",
-      "picture": "",
-      "category": "기타",
-      "news": []
-    },
-    {
-      "keyword": "치이 카와",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-11T07:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8Ogk1gcKaHgogzPUWzDFK6LbICwJJuZ_pFix9Yal3O2yUFKPQpGg1VuWOol8",
-      "category": "생활·날씨",
+      "keyword": "아스트라 6.3",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-12T00:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKMrVh_uqCJ42FinJne25P_zY621Fsoaa2D1hqJl62DF5L9xI1FeEKjCabFRo",
+      "category": "IT·과학",
       "news": [
         {
-          "title": "韓 맥도날드, '치이카와' 해피밀 토이 사재기 속수무책...소비자 불만↑",
-          "url": "https://zdnet.co.kr/view/?no=20261210095336",
+          "title": "오픈AI, 새 AI 'GPT-6.3 아스트라' 공개…\"하루 이상 자율 작업\"",
+          "url": "https://www.yna.co.kr/view/AKR20261212007400091",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "오픈AI, 전문가도 수주 걸리는 분자 구조...수 시간 만에 분석",
+          "url": "https://zdnet.co.kr/view/?no=20261211095938",
           "source": "지디넷코리아"
         },
         {
-          "title": "새벽 4시에 햄버거집 '오픈런'... 웃돈 얹어 팔려고? [앵커리포트]",
-          "url": "https://www.ytn.co.kr/_ln/0103_202612111426529398",
-          "source": "YTN"
-        },
-        {
-          "title": "[엠빅뉴스] 치이카와 갖고 싶은 사람? 라우럴 난리 난 현 상황 ㄷㄷ",
-          "url": "https://imnews.imbc.com/original/mbig/6872736_29041.html",
-          "source": "MBC 뉴스"
+          "title": "오픈AI, 24시간 작업·영상 이해하는 'GPT-6.3 아스트라' 공개",
+          "url": "https://www.etnews.com/20261212000014",
+          "source": "전자신문"
         }
       ]
     },
     {
-      "keyword": "홍지윤",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-11T07:00:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR0Dq54HJpS3LUL_lM8Daazd7w0Geh3fYhLWEq1RvH7wHTl1nZmjGH6K9E4rE",
+      "keyword": "과태료",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-12T00:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaPk0dJewRQqd0rymN7bVKmTPqgndZ4GYt3JMqVwX59QGl-XrrYi2r6ETeisg",
       "category": "연예",
       "news": [
         {
-          "title": "홍지윤, 이찬원 6년 여사친이었네…응원하는 사이 (톡파원)",
-          "url": "https://sports.donga.com/ent/article/all/20261210/135181084/1",
-          "source": "스포츠동아"
+          "title": "주택관리업자, 타 단지서 받은 과태료도 가중기준 포함",
+          "url": "https://www.aptn.co.kr/news/articleView.html?idxno=113471",
+          "source": "아파트관리신문"
         },
         {
-          "title": "홍지윤·이찬원, 트롯 절친 케미 뽐냈다…“알고 지낸 지 6년” (톡파원)",
-          "url": "https://sports.khan.co.kr/article/202612101006003",
-          "source": "스포츠경향"
+          "title": "교통위반 38건 강유정 “남편이 거의 운전”…배현진 “의사남편 진료시간대”",
+          "url": "https://www.donga.com/news/Politics/article/all/20261211/135186352/1",
+          "source": "동아일보"
         },
         {
-          "title": "‘톡파원 25시’ 홍지윤, 첫 단독 콘서트 깜짝 스포…\"내년 1월 하게 됐다\"",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024548",
-          "source": "SPOTV NEWS"
+          "title": "강유정, ‘김어준 방송 1억 후원금’ 비판에 “떳떳한 십시일반”",
+          "url": "https://www.khan.co.kr/article/202612111659001",
+          "source": "경향신문"
         }
       ]
     },
     {
-      "keyword": "안세영 경기",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-11T05:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4xW1RUencvpTRcMgi9Pflt86GtQ6hDY8ZrbH0uR9RnTP3nvYaeMWRB-0bHCg",
-      "category": "스포츠",
+      "keyword": "래미안원베일리",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-12T00:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTz7ENHJwmgHtsuhwmaif2WPYG1q7fLklFzMZsiZ1gww3-SF3SIg4kMc1mFuas",
+      "category": "경제",
       "news": [
         {
-          "title": "안세영, 中 왕즈이에 0대2 충격패…58연승 무산·시즌 12승 신기록도 불발",
-          "url": "https://www.chosun.com/international/international_general/2026/12/11/5HQH4HCJZRGERKWHI6TZO7CLSM/",
-          "source": "조선일보"
+          "title": "원베일리 재건축 신의 조언 “이런 빌라, 주식·코인보다 낫다”",
+          "url": "https://www.joongang.co.kr/article/25486024",
+          "source": "중앙일보"
         },
         {
-          "title": "배드민턴 안세영, 왕중왕전 조별리그 탈락 '충격'…최다승 신기록 무산",
-          "url": "https://www.newsis.com/view/NISX20261211_0003905603",
+          "title": "58억 찍었던 '반래퍼' 48억…강남3구 대장 단지들 10억씩 후퇴",
+          "url": "https://www.newsis.com/view/NISX20261211_0003905500",
           "source": "뉴시스"
         },
         {
-          "title": "'셔틀콕 여제' 안세영의 완패…중국 왕즈이에 발목→57연승 마감",
-          "url": "https://www.mt.co.kr/sports/2026/12/11/2026121115422390861",
-          "source": "머니투데이"
+          "title": "[단독]\"전체 가구 33%가 매물\" '한때 평당 2억' 원베일리에 무슨 일?",
+          "url": "https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121101159.html",
+          "source": "땅집고"
+        }
+      ]
+    },
+    {
+      "keyword": "위메이드",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-12T00:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRRP_WGWzZNEwh7WvmZKQkC48VmoQBxNV9Qc4ad-B9_Cs5H70_8uv_ArC9_2Y",
+      "category": "기타",
+      "news": [
+        {
+          "title": "위메이드, 장수 IP·신작 앞세워 글로벌 사업 넓힌다",
+          "url": "https://zdnet.co.kr/view/?no=20261211160155",
+          "source": "지디넷코리아"
+        },
+        {
+          "title": "[위메이드 리스크] 확률 오류에 이용자 감소… 신작 지연·개발사 파산까지",
+          "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086472",
+          "source": "뉴스클레임"
+        },
+        {
+          "title": "연평균 매출 2500억원, 다음이 더 기대되는 위메이드 '나이트크로우'",
+          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322021",
+          "source": "월요신문"
         }
       ]
     }
