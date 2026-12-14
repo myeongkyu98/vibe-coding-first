@@ -1,266 +1,239 @@
 {
-  "updatedAt": "2026-12-13T23:35:45.946Z",
+  "updatedAt": "2026-12-14T13:08:47.043Z",
   "summary": [
     {
       "category": "기타",
-      "count": 5
+      "count": 7
     },
     {
       "category": "스포츠",
-      "count": 3
-    },
-    {
-      "category": "경제",
       "count": 1
     },
     {
-      "category": "IT·과학",
+      "category": "정치·사회",
+      "count": 1
+    },
+    {
+      "category": "경제",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "버거킹",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-13T22:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRykWCAcUhWPI2FDf_PN6fOgSlM1PEQmrRIEjehZKwsJbrRrUUp0UDu7t29hyk",
+      "keyword": "세율",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-14T11:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWTmgthcfzaBSmgdA4ohjPPAdpevZYyWNY10ZFGKEB3gddb4QxrC0Ucmy6aGE",
       "category": "기타",
       "news": [
         {
-          "title": "[해외 크리에이티브] 버거킹이 인공 색소 없는 메뉴를 알리는 법… 광고에서 색을 빼다",
-          "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30033",
-          "source": "매드타임스"
-        },
-        {
-          "title": "버거킹, 인기 폭발 ‘스누피 모자’ 10만개 무료로 푼다 > 시애틀 뉴스/핫이슈",
-          "url": "https://www.seattlen.com/hot/71766",
-          "source": "SeattleN"
-        }
-      ]
-    },
-    {
-      "keyword": "thứ hạng của crystal palace gặp man utd",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-13T22:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzhN5v4qrxMtWQAH8inRnhu42UVSzY8k2heEvkrkDtpo7bY7RPY7krUYoyKII",
-      "category": "기타",
-      "news": [
-        {
-          "title": "Kết quả bóng đá Crystal Palace - MU: Kết cục bẽ bàng (Ngoại hạng Anh)",
-          "url": "https://www.24h.com.vn/bong-da/ket-qua-bong-da-crystal-palace-mu-ket-cuc-be-bang-ngoai-hang-anh-c48a1818921.html",
-          "source": "Tin tức 24h"
-        },
-        {
-          "title": "Man Utd thua đội bét bảng Ngoại hạng Anh",
-          "url": "https://vnexpress.net/man-utd-thua-doi-bet-bang-ngoai-hang-anh-5155716.html",
-          "source": "VnExpress"
-        },
-        {
-          "title": "Pochettino trả giá vì đặt nhầm niềm tin vào Zirkzee và Mbeumo",
-          "url": "https://yeuthethao.net.vn/pochettino-tra-gia-vi-dat-nham-niem-tin-vao-zirkzee-va-mbeumo-d906220.html",
-          "source": "yeuthethao.net.vn"
-        }
-      ]
-    },
-    {
-      "keyword": "약",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-13T21:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXB4HRxPmXFOU7R_AxfKInbgO8mmwg_mG1VgadiQQzQoFNLeOIaRpLQbi8ylI",
-      "category": "기타",
-      "news": [
-        {
-          "title": "사 올까, 빌려 팔까…제약사 '남의 약' 전략 세 갈래",
-          "url": "https://www.medipana.com/news/articleView.html?idxno=423435",
-          "source": "메디파나뉴스"
-        },
-        {
-          "title": "[기자의 눈] 사업을 접는 것도 제약사의 경쟁력이다",
-          "url": "https://www.dailypharm.com/user/news/345495",
-          "source": "데일리팜"
-        },
-        {
-          "title": "먹는 임신중지약 비급여 땐 최대 100만원…영국·프랑스는 무료",
-          "url": "https://www.yna.co.kr/view/AKR20261212042900530",
-          "source": "연합뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "초음속",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-13T22:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6bx9BUg0zcLR7185ELXMP3VccyDxiNLdo8CnC69M2_dv68Jpo1r_1qr1Ccvo",
-      "category": "경제",
-      "news": [
-        {
-          "title": "콩코드 이후 민간 여객기 첫 ‘초음속’ 비행",
-          "url": "https://www.khan.co.kr/article/202612132026015",
-          "source": "경향신문"
-        },
-        {
-          "title": "투자자들이 봄바르디어(TSX:BBD.B)의 첫 비스타 제트기 인도에 어떻게 반응할 것인가",
-          "url": "https://simplywall.st/ko/stocks/ca/capital-goods/tsx-bbd.b/bombardier-shares/news/2e558a346a1cc154",
-          "source": "Simply Wall St"
-        },
-        {
-          "title": "日, 핵추진잠수함 논의 확산…\"가장 효과적인 선택인지 따져야\"",
-          "url": "https://www.mt.co.kr/world/2026/12/13/2026121115340223181",
-          "source": "머니투데이"
-        }
-      ]
-    },
-    {
-      "keyword": "교황",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-13T22:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwMQXRqxa2rT_eubeoI182WyutWIEZJC0Csl1pb7TUrdJharsJBLpUXjZJffE",
-      "category": "기타",
-      "news": [
-        {
-          "title": "레오 14세, 새 추기경 7명 발표···한국인 추기경 임명 불발",
-          "url": "https://www.khan.co.kr/article/202612132235001",
-          "source": "경향신문"
-        },
-        {
-          "title": "교황, 즉위 후 첫 추기경 임명…뉴욕 대주교 등 포함",
-          "url": "https://www.voakorea.com/a/8234505.html",
-          "source": "VOA 한국어 홈페이지"
-        },
-        {
-          "title": "교황, 즉위 후 첫 추기경 7명 임명…한국인은 제외",
-          "url": "https://www.seoultopnews.kr/news/articleView.html?idxno=100566",
-          "source": "톱뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "미국 대 자메이카",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-13T21:50:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh0OautZez82zlzPf1KlYTI8hxvkhupj8QE0KSCrZMx-uIULkTMW-lrndHMoA",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "미국 vs 자메이카 생중계: 선발 라인업",
-          "url": "https://www.vietnam.vn/ko/truc-tieptruc-tiep-my-vs-jamaica-doi-hinh-xuat-phat",
-          "source": "Vietnam.vn"
-        },
-        {
-          "title": "미국과 자메이카의 맞대결…3골 기록한 줄리안 홀 출격",
-          "url": "https://news.jkn.co.kr/post/1163026",
-          "source": "재경일보"
-        },
-        {
-          "title": "미국, 자메이카 4-0 완파…캐번 설리번 2골·줄리언 홀 1골 1도움",
-          "url": "https://news.jkn.co.kr/post/1163506",
-          "source": "재경일보"
-        }
-      ]
-    },
-    {
-      "keyword": "포르투 대 이스트렐라 아마도라",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-13T21:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO449lQ1p0gEULF3dj4S_JzBSDK1hEDTQuE2pz9NEgOcRMHN5Te8H0n5Mxkas",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Estrela without four players for the FC Porto clash",
-          "url": "https://www.tufutbolero.com/en/news/estrela-without-four-players-for-the-fc-porto-clash-ec6213",
-          "source": "Tu Futbolero"
-        },
-        {
-          "title": "Predicted lineups for Porto vs Estrela Amadora today in 2026-27 Primeira Liga on December 13",
-          "url": "https://bolavip.com/en/soccer/lineups-for-porto-vs-estrela-amadora-today-in-2026-27-primeira-liga-on-december-13",
-          "source": "Bolavip US"
-        },
-        {
-          "title": "Licensable picture: Primeira Liga - FC Porto v Estrela",
-          "url": "https://www.reutersconnect.com/item/primeira-liga-fc-porto-v-estrela/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QxUUwzNVE",
-          "source": "Reuters Connect"
-        }
-      ]
-    },
-    {
-      "keyword": "모두의 ai",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-13T22:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKzOTrpy3Drqv5QLWObj6C0-r0pcQO2ODotuzp7v79rtQPDd0uBw3huWWCMCI",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "\"내가 놓친 복지 있어?\"… 질문만 하면 지원금 신청 뚝딱",
-          "url": "https://www.mk.co.kr/news/it/12233048",
+          "title": "“식당 장사는 망하란 말인가”…日 37년 만에 식료품 소비세 8%→1%",
+          "url": "https://www.mk.co.kr/news/world/12233969",
           "source": "매일경제"
         },
         {
-          "title": "모두의 AI 15일 개시…전화 에이닷올·카카오톡 톡톡박사·TV 이음큐브",
-          "url": "http://www.jemin.com/news/articleView.html?idxno=851641",
-          "source": "제민일보"
+          "title": "日, 식품 소비세 8%→1% 인하 확정…물가 안정 효과는 '글쎄'",
+          "url": "https://www.mt.co.kr/world/2026/12/14/2026121418354950512",
+          "source": "머니투데이"
         },
         {
-          "title": "세계 AI 석학도 지지한 '모두의 AI'…성공 열쇠는",
-          "url": "https://zdnet.co.kr/view/?no=20261210092031",
-          "source": "지디넷코리아"
+          "title": "'다카이치 숙원' 日 식료품 소비세율 8→1%로 2년간 감면‥본회의 통과",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10000448_36925.html",
+          "source": "MBC 뉴스"
         }
       ]
     },
     {
-      "keyword": "베르더 대 레버쿠젠",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-13T22:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNe8V04TmNm9bgvYpMxhXd8yA-LIJ4LipWUrGakgALh78UFtnwxRwfU4xR1ms",
+      "keyword": "기예르모 에레디아",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-14T10:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq5hQAS7QdWXKAuXqVzllK_icE04jmMh9sazDohoyKj1HAd5i_bQw8XG-91qo",
       "category": "스포츠",
       "news": [
         {
-          "title": "베르더 브레멘 vs 바이어 레버쿠젠 예측: 선두 자리를 노릴 기회",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-werder-bremen-vs-bayer-leverkusen-co-hoi-bam-duoi-ngoi-dau",
-          "source": "Vietnam.vn"
+          "title": "\"여러분 모두 마음속에 간직하겠다\"… '타격왕·4년 연속 수비상' 에레디아, SSG·KBO 팬들에 눈물의 작별 인사",
+          "url": "https://www.fnnews.com/news/202612140954391863",
+          "source": "파이낸셜뉴스"
         },
         {
-          "title": "베르더 브레멘 대 레버쿠젠 경기 결과 (0-3): 선발 라인업·순위·통계 – 분데스리가 | All Football",
-          "url": "https://m.dongqiudi.com/ko/match/54494467",
-          "source": "懂球帝"
+          "title": "‘SSG와 4년 동행 마무리’ 에레디아 “모두를 마음속에 간직하겠다”",
+          "url": "https://sports.donga.com/sports/article/all/20261214/135194673/1",
+          "source": "스포츠동아"
         },
         {
-          "title": "다니엘 티우네: 19시 30분 킥오프는 팬 친화적이지 않지만, 경기는 흥미진진할 것",
-          "url": "https://m.dongqiudi.com/ko/article/100086213",
-          "source": "懂球帝"
+          "title": "KBO 타격왕에 4년 연속 수비상 수상하고도 韓 떠나야 한다…\"여러분 모두를 항상 마음 속에 간직하겠다\"",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025194",
+          "source": "SPOTV NEWS"
         }
       ]
     },
     {
-      "keyword": "real madrid đấu với osasuna",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-13T21:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpU4Eyk6cATCwyGTKdtCMq5U5k3a4vIAYeiurXx62KnJZosxmO0uBjyyV1C_8",
+      "keyword": "정계선",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-14T10:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHC7stjUgGAFk5NQwELZzv6rxgEeNjrb-XfIbEKcPm07e-GTbWYyhq21R60S4",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "\"대통령 사건 정도로 속도\"…헌재 ‘비공개’ 주심은 정계선",
+          "url": "https://news.jtbc.co.kr/article/NB12332935",
+          "source": "JTBC"
+        },
+        {
+          "title": "'조희대 탄핵' 주심에 정계선...29일 첫 변론준비기일",
+          "url": "https://www.ytn.co.kr/_ln/0103_202612142140535655",
+          "source": "YTN"
+        },
+        {
+          "title": "헌재, ‘조희대 탄핵’ 신속심리 위해 필요시 수시로 재판관 소집한다",
+          "url": "https://www.hani.co.kr/arti/society/society_general/1291996.html",
+          "source": "한겨레"
+        }
+      ]
+    },
+    {
+      "keyword": "도심",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-14T11:50:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRY1pCQKD5dTegZa_XqzFKndaLsbT5-HKYwXsQiLrQj12qLp3dpRcH1U4xYcE",
       "category": "기타",
       "news": [
         {
-          "title": "Video bóng đá Real Madrid - Osasuna: Mbappe & dàn sao phô diễn đẳng cấp (La Liga)",
-          "url": "https://www.24h.com.vn/bong-da/video-bong-da-real-madrid-osasuna-mbappe-dan-sao-pho-dien-dang-cap-la-liga-c48a1818931.html",
-          "source": "Tin tức 24h"
+          "title": "김학홍 문경시장, '점촌 도심 철도 교량화·역사 첨단화' 국토부에 건의",
+          "url": "https://www.newspim.com/news/view/20261214001287",
+          "source": "뉴스핌"
         },
         {
-          "title": "Mourinho đi vào lịch sử sau trận thắng 5-0",
-          "url": "https://znews.vn/mourinho-di-vao-lich-su-sau-tran-thang-5-0-post1702930.html",
-          "source": "Znews"
+          "title": "문경~김천 철도건설사업, 점촌 도심 4.0km 구간 교량화 건의",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781768",
+          "source": "국제뉴스"
         },
         {
-          "title": "La Liga: Vinicius và Mbappe ghi bàn, Real Madrid thắng 5-0",
-          "url": "https://thethaovanhoa.vn/la-liga-vinicius-va-mbappe-ghi-ban-real-madrid-thang-5-0-20261214055252304.htm",
-          "source": "thethaovanhoa.vn"
+          "title": "문경시 “점촌 도심 철도 4㎞ 교량화, 기본설계에 반영해야”",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03735926645678520&mediaCodeNo=257",
+          "source": "이데일리"
+        }
+      ]
+    },
+    {
+      "keyword": "웨스팅하우스",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-14T11:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5SV5XPrzhKcILvgP_qC6evZJiuDuVrD84zwHhme2VwY4TGSbUdDYNOfHpEcA",
+      "category": "경제",
+      "news": [
+        {
+          "title": "현대건설, 불가리아 대형원전 2기 ESC+ 계약 체결",
+          "url": "https://www.electimes.com/news/articleView.html?idxno=375994",
+          "source": "전기신문"
+        },
+        {
+          "title": "현대건설 불가리아 코즐로두이 원전, 터빈 공급사 선정까지 설계에 포함",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=851640",
+          "source": "제민일보"
+        },
+        {
+          "title": "현대건설 \"20조 불가리아 원전 건설 성공해 유럽 입지 확대\"",
+          "url": "https://www.fnnews.com/news/202612131846478394",
+          "source": "파이낸셜뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "대구광역시",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-14T09:50:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
+    },
+    {
+      "keyword": "크래프톤",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-14T11:20:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
+    },
+    {
+      "keyword": "토스트",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-14T12:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5sbA9HwmfRHT96qpn6GoEcM1xMku_fAKrZPvHhxuv1VCLy1ZN1-KKDqzns84",
+      "category": "기타",
+      "news": [
+        {
+          "title": "'산타 카리나'보다 더 봤다고?…토스트 알바생에 열광하더니 [권용훈의 트렌드워치]",
+          "url": "https://www.hankyung.com/article/202612136642i",
+          "source": "한국경제"
+        },
+        {
+          "title": "김어준 ‘이순채 열풍’에 \"아무것도 아니잖아?…노동 안 해봐서 그런가?\"",
+          "url": "https://news.jtbc.co.kr/article/NB12332907",
+          "source": "JTBC"
+        },
+        {
+          "title": "이삭토스트에 이순채 있다면 파리바게뜨엔 ‘사위’가 있다? [잇슈#태그]",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737993",
+          "source": "KBS 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "mbc",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-14T11:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxj8GLLGslYTlfV7te4EYHQC8838d3y8qEj-6SdwUzXnUeQXgd2AwsUWqNHVs",
+      "category": "기타",
+      "news": [
+        {
+          "title": "15 عملا وعودة رامز جلال.. خريطة MBC مصر في رمضان 2027",
+          "url": "https://twaslnews1.twaslnews.com/9437412/",
+          "source": "شبكة تواصل الإخبارية"
+        },
+        {
+          "title": "تحت شعار «في الضحك ما بنهزرش».. انطلاق «MBC مصر كوميدي» يناير 2027",
+          "url": "https://www.safha1.com/17429",
+          "source": "موقع الصفحة الأولى"
+        },
+        {
+          "title": "MBC مصر تحتفل بتأسيسها وتكشف أبرز ملامح برامج ومسلسلات رمضان 2027",
+          "url": "https://www.masrawy.com/arts/zoom/details/2026/12/12/3093004/mbc-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%D9%87%D8%A7-%D9%88%D8%AA%D9%83%D8%B4%D9%81-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%85%D9%84%D8%A7%D9%85%D8%AD-%D8%A8%D8%B1%D8%A7%D9%85%D8%AC-%D9%88%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-2027",
+          "source": "Masrawy"
+        }
+      ]
+    },
+    {
+      "keyword": "원자력 발전소",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-14T10:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGbdQgHKVsswYQhh0dQyeqsjk8qOc46E3ZpoFcHaBXsS5PNLEaKpic3CsHuTQ",
+      "category": "기타",
+      "news": [
+        {
+          "title": "러시아산 핵연료 끊어낸 우크라, 이번엔 자체 생산공장 설계",
+          "url": "https://www.newsis.com/view/NISX20261214_0003908498",
+          "source": "뉴시스"
+        },
+        {
+          "title": "우크라이나 우라늄 18만톤 개발…독일 기술로 채굴비 50% 절감",
+          "url": "https://www.esnews.kr/news/articleView.html?idxno=7825",
+          "source": "에너지안전신문"
+        },
+        {
+          "title": "우크라, 핵연료 자립 시동…러시아 의존 끊는다",
+          "url": "https://www.theonetv.kr/news/articleView.html?idxno=257491",
+          "source": "OBC 뉴스"
         }
       ]
     }
