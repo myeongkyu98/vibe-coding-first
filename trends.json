@@ -1,239 +1,275 @@
 {
-  "updatedAt": "2026-12-14T13:08:47.043Z",
+  "updatedAt": "2026-12-15T11:14:59.820Z",
   "summary": [
     {
-      "category": "기타",
-      "count": 7
-    },
-    {
-      "category": "스포츠",
-      "count": 1
-    },
-    {
       "category": "정치·사회",
-      "count": 1
+      "count": 3
+    },
+    {
+      "category": "IT·과학",
+      "count": 2
     },
     {
       "category": "경제",
+      "count": 2
+    },
+    {
+      "category": "기타",
+      "count": 2
+    },
+    {
+      "category": "스포츠",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "세율",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-14T11:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWTmgthcfzaBSmgdA4ohjPPAdpevZYyWNY10ZFGKEB3gddb4QxrC0Ucmy6aGE",
-      "category": "기타",
-      "news": [
-        {
-          "title": "“식당 장사는 망하란 말인가”…日 37년 만에 식료품 소비세 8%→1%",
-          "url": "https://www.mk.co.kr/news/world/12233969",
-          "source": "매일경제"
-        },
-        {
-          "title": "日, 식품 소비세 8%→1% 인하 확정…물가 안정 효과는 '글쎄'",
-          "url": "https://www.mt.co.kr/world/2026/12/14/2026121418354950512",
-          "source": "머니투데이"
-        },
-        {
-          "title": "'다카이치 숙원' 日 식료품 소비세율 8→1%로 2년간 감면‥본회의 통과",
-          "url": "https://imnews.imbc.com/news/2026/world/article/10000448_36925.html",
-          "source": "MBC 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "기예르모 에레디아",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-14T10:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq5hQAS7QdWXKAuXqVzllK_icE04jmMh9sazDohoyKj1HAd5i_bQw8XG-91qo",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "\"여러분 모두 마음속에 간직하겠다\"… '타격왕·4년 연속 수비상' 에레디아, SSG·KBO 팬들에 눈물의 작별 인사",
-          "url": "https://www.fnnews.com/news/202612140954391863",
-          "source": "파이낸셜뉴스"
-        },
-        {
-          "title": "‘SSG와 4년 동행 마무리’ 에레디아 “모두를 마음속에 간직하겠다”",
-          "url": "https://sports.donga.com/sports/article/all/20261214/135194673/1",
-          "source": "스포츠동아"
-        },
-        {
-          "title": "KBO 타격왕에 4년 연속 수비상 수상하고도 韓 떠나야 한다…\"여러분 모두를 항상 마음 속에 간직하겠다\"",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025194",
-          "source": "SPOTV NEWS"
-        }
-      ]
-    },
-    {
-      "keyword": "정계선",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-14T10:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHC7stjUgGAFk5NQwELZzv6rxgEeNjrb-XfIbEKcPm07e-GTbWYyhq21R60S4",
+      "keyword": "한동훈 봉변",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "startedAt": "2026-12-15T10:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQfUCR3P9V1_2q1PE0suJCgfHVf72CN8eHNsBKQ0v_SPOknS57nz8bdHty4Us",
       "category": "정치·사회",
       "news": [
         {
-          "title": "\"대통령 사건 정도로 속도\"…헌재 ‘비공개’ 주심은 정계선",
-          "url": "https://news.jtbc.co.kr/article/NB12332935",
-          "source": "JTBC"
+          "title": "[속보] 한동훈, 영남대서 폭행당해... 탄핵 반대 집회 중에 ‘봉변’",
+          "url": "https://www.chosun.com/national/incident/2026/12/15/UBKYMMCHGFHMXHZSUPQAM3QWBM/",
+          "source": "조선일보"
         },
         {
-          "title": "'조희대 탄핵' 주심에 정계선...29일 첫 변론준비기일",
-          "url": "https://www.ytn.co.kr/_ln/0103_202612142140535655",
-          "source": "YTN"
+          "title": "한동훈, 시민이 던진 물체에 봉변…70대 여성 조사중",
+          "url": "https://www.kyeongin.com/article/1776797",
+          "source": "경인일보"
         },
         {
-          "title": "헌재, ‘조희대 탄핵’ 신속심리 위해 필요시 수시로 재판관 소집한다",
-          "url": "https://www.hani.co.kr/arti/society/society_general/1291996.html",
-          "source": "한겨레"
+          "title": "[속보]조희대 대법원장 탄핵 규탄 영남대총학 집회 찾은 한동훈 봉변 당해",
+          "url": "https://www.khan.co.kr/article/202612151822001",
+          "source": "경향신문"
         }
       ]
     },
     {
-      "keyword": "도심",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-14T11:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRY1pCQKD5dTegZa_XqzFKndaLsbT5-HKYwXsQiLrQj12qLp3dpRcH1U4xYcE",
-      "category": "기타",
+      "keyword": "한덕수",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-15T08:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvJiHc3SHc1DqlKgZdI9luHPni14DEeG3HnwbWdr1f1FegLfJJBVqarUevmPM",
+      "category": "정치·사회",
       "news": [
         {
-          "title": "김학홍 문경시장, '점촌 도심 철도 교량화·역사 첨단화' 국토부에 건의",
-          "url": "https://www.newspim.com/news/view/20261214001287",
-          "source": "뉴스핌"
+          "title": "대법원장 탄핵 부른 한덕수 ‘내란’ 파기환송…재판부 “비상계엄 선포 이후도 재판 대상”",
+          "url": "https://www.khan.co.kr/article/202612151715001",
+          "source": "경향신문"
         },
         {
-          "title": "문경~김천 철도건설사업, 점촌 도심 4.0km 구간 교량화 건의",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781768",
-          "source": "국제뉴스"
+          "title": "특검, 한덕수 파기환송심에 尹 \"유신 당시 美 지지 필요\" 진술 증거 신청",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10000658_36918.html",
+          "source": "MBC 뉴스"
         },
         {
-          "title": "문경시 “점촌 도심 철도 4㎞ 교량화, 기본설계에 반영해야”",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=03735926645678520&mediaCodeNo=257",
+          "title": "한덕수 파기환송 범위 두고 공방…\"계엄 전후 모두 심리\"",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215180219xMj",
+          "source": "연합뉴스TV"
+        }
+      ]
+    },
+    {
+      "keyword": "서울 sk 대 수원 kt",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-15T09:50:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMu1dwobQnXbqADe01tG3o44tuj6H5nvpjgnsleMQ93mt-I5-_BSoClKGX3g",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "◇오늘의 경기(15일)",
+          "url": "https://www.yna.co.kr/view/AKR20261214171700007",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "[사진]김낙현, '넘어져도'",
+          "url": "https://biz.chosun.com/sports/sports_photo/2026/12/15/HEYTSNBVHA4TCNLEGUZGCM3GGE/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "'장기 부상 복귀' 김선형이 경계 1순위... 전희철 감독 \"오래 쉬었는데 컨디션 좋아 보여\" [잠실 현장]",
+          "url": "https://www.mt.co.kr/sports/2026/12/15/2026121517200493371",
+          "source": "머니투데이"
+        }
+      ]
+    },
+    {
+      "keyword": "용인반도체클러스터",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-15T09:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqQOzxbd46vvhXX2EkS6eeAbPt51g9FNbv8B7crf0qgp_yb2w_h23YRz3M8aQ",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "SK하이닉스 용인 반도체 현장서 1년 만에 또 정전",
+          "url": "https://www.mk.co.kr/news/business/12234670",
+          "source": "매일경제"
+        },
+        {
+          "title": "[단독] 용인 SK하이닉스 반도체 팹 건설 현장서 정전… “원인 파악 중”",
+          "url": "https://biz.chosun.com/topics/topics_social/2026/12/15/7G2T5MVVYZAYNO6ADCMH2AXBS4/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "용인 SK하이닉스 반도체클러스터 현장 정전…근로자 8명 구조",
+          "url": "https://www.yna.co.kr/view/AKR20261215156300061",
+          "source": "연합뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "삼성 갤럭시 z 시리즈",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-15T09:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDvt_it6QrLwDBmsttN7dFqRRyTeUG5ASoxjCxle5yL_Um6ukpMNZQis9d-YA",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "“정말 갖고 싶은데 너무 비싸요”…판 커진 ‘폴더블폰’ 시장, 가격이 걸림돌",
+          "url": "https://www.mk.co.kr/news/it/12233770",
+          "source": "매일경제"
+        },
+        {
+          "title": "눈꽃 여행부터 연말 모임까지…갤럭시 Z로 즐기는 AI 일상",
+          "url": "https://www.hankyung.com/article/2026121501881",
+          "source": "한국경제"
+        },
+        {
+          "title": "“비싸도 너무 비싸” 10명 중 7명은 200만원 미만 원하는데…몸값 더 뛸 수도 있는 ‘접는 스마트폰’",
+          "url": "https://www.sedaily.com/article/20126168",
+          "source": "서울경제"
+        }
+      ]
+    },
+    {
+      "keyword": "상여금",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-15T09:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM0QSQtHDhlAalJAWdzNTRKysvek30BhHg4LdscoGYl5KubJzs3OFiijwnYmA",
+      "category": "경제",
+      "news": [
+        {
+          "title": "낙찰률·명절상여금 미지급···“공무직 차별 이유 없어”",
+          "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=42009",
+          "source": "참여와혁신"
+        },
+        {
+          "title": "10월 통화량 4.4조원 늘어…은행채 발행·수출대금 유입 영향",
+          "url": "https://www.yna.co.kr/view/AKR20261215076000002",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "코스피 급락한 달에 개미들 우르르…가계 통화 증가폭 7분의 1로 '뚝'",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02955286645678848&mediaCodeNo=257",
           "source": "이데일리"
         }
       ]
     },
     {
-      "keyword": "웨스팅하우스",
+      "keyword": "천무 다연장로켓",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-14T11:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5SV5XPrzhKcILvgP_qC6evZJiuDuVrD84zwHhme2VwY4TGSbUdDYNOfHpEcA",
+      "startedAt": "2026-12-15T08:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQI29YzcJYyKmYIRBezHdth8ZmsF-AF18Wrn1Sk4Vanhp5n-jMy7URpUbQiuE",
       "category": "경제",
       "news": [
         {
-          "title": "현대건설, 불가리아 대형원전 2기 ESC+ 계약 체결",
-          "url": "https://www.electimes.com/news/articleView.html?idxno=375994",
-          "source": "전기신문"
+          "title": "韓 FA-50 18대 산 말레이…이번엔 천무·K2까지 눈여겨본 이유 [밀리터리+]",
+          "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261214601015",
+          "source": "나우뉴스"
         },
         {
-          "title": "현대건설 불가리아 코즐로두이 원전, 터빈 공급사 선정까지 설계에 포함",
-          "url": "http://www.jemin.com/news/articleView.html?idxno=851640",
-          "source": "제민일보"
+          "title": "방산진흥회, 경남중기청과 말레이 바이어 초청 방산 수출상담회",
+          "url": "https://www.news1.kr/press/press-release/6385535",
+          "source": "뉴스1"
         },
         {
-          "title": "현대건설 \"20조 불가리아 원전 건설 성공해 유럽 입지 확대\"",
-          "url": "https://www.fnnews.com/news/202612131846478394",
-          "source": "파이낸셜뉴스"
+          "title": "방진회, 말레이시아 방산협회와 공급망·현지화 협력 추진",
+          "url": "https://www.munhwa.com/article/11638614",
+          "source": "문화일보"
         }
       ]
     },
     {
-      "keyword": "대구광역시",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-14T09:50:00.000Z",
-      "picture": "",
-      "category": "기타",
-      "news": []
-    },
-    {
-      "keyword": "크래프톤",
+      "keyword": "여론",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-14T11:20:00.000Z",
-      "picture": "",
-      "category": "기타",
-      "news": []
-    },
-    {
-      "keyword": "토스트",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-14T12:00:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5sbA9HwmfRHT96qpn6GoEcM1xMku_fAKrZPvHhxuv1VCLy1ZN1-KKDqzns84",
-      "category": "기타",
+      "startedAt": "2026-12-15T08:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl6dSAfTNOdAjbAyl4tHQmRoNdJaGS5JywMV6iY7vnKzhf5dT21QHJOWi4dhU",
+      "category": "정치·사회",
       "news": [
         {
-          "title": "'산타 카리나'보다 더 봤다고?…토스트 알바생에 열광하더니 [권용훈의 트렌드워치]",
-          "url": "https://www.hankyung.com/article/202612136642i",
-          "source": "한국경제"
+          "title": "[속보] 윤석열 ‘명태균 여론조사 무상 수수’ 혐의, 24일 대법원 선고",
+          "url": "https://www.khan.co.kr/article/202612151605001",
+          "source": "경향신문"
         },
         {
-          "title": "김어준 ‘이순채 열풍’에 \"아무것도 아니잖아?…노동 안 해봐서 그런가?\"",
-          "url": "https://news.jtbc.co.kr/article/NB12332907",
+          "title": "김건희는 무죄 확정…윤석열 ‘여론조사 무상 수수’ 24일 대법 선고",
+          "url": "https://news.jtbc.co.kr/article/NB12333110",
           "source": "JTBC"
         },
         {
-          "title": "이삭토스트에 이순채 있다면 파리바게뜨엔 ‘사위’가 있다? [잇슈#태그]",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737993",
-          "source": "KBS 뉴스"
+          "title": "尹 '명태균 무상 여론조사' 24일 대법 선고…김건희는 무죄 확정",
+          "url": "https://www.yna.co.kr/view/AKR20261215150500004",
+          "source": "연합뉴스"
         }
       ]
     },
     {
-      "keyword": "mbc",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-14T11:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxj8GLLGslYTlfV7te4EYHQC8838d3y8qEj-6SdwUzXnUeQXgd2AwsUWqNHVs",
+      "keyword": "고양시",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-15T08:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPBaxnZURuw37tLWBjvNtXN5_hK4YOmi2pE3E_kpXpgBQybfKqxK393qNoAWA",
       "category": "기타",
       "news": [
         {
-          "title": "15 عملا وعودة رامز جلال.. خريطة MBC مصر في رمضان 2027",
-          "url": "https://twaslnews1.twaslnews.com/9437412/",
-          "source": "شبكة تواصل الإخبارية"
+          "title": "고양 K-컬처밸리 아레나 공사 내년 3월 재개…2032년 준공",
+          "url": "https://www.yna.co.kr/view/AKR20261215096800061",
+          "source": "연합뉴스"
         },
         {
-          "title": "تحت شعار «في الضحك ما بنهزرش».. انطلاق «MBC مصر كوميدي» يناير 2027",
-          "url": "https://www.safha1.com/17429",
-          "source": "موقع الصفحة الأولى"
+          "title": "최대 99년 임대… 라이브네이션, 고양에 2만석 아레나 짓는다",
+          "url": "https://www.kyeongin.com/article/1776756",
+          "source": "경인일보"
         },
         {
-          "title": "MBC مصر تحتفل بتأسيسها وتكشف أبرز ملامح برامج ومسلسلات رمضان 2027",
-          "url": "https://www.masrawy.com/arts/zoom/details/2026/12/12/3093004/mbc-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%D9%87%D8%A7-%D9%88%D8%AA%D9%83%D8%B4%D9%81-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%85%D9%84%D8%A7%D9%85%D8%AD-%D8%A8%D8%B1%D8%A7%D9%85%D8%AC-%D9%88%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-2027",
-          "source": "Masrawy"
-        }
-      ]
-    },
-    {
-      "keyword": "원자력 발전소",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-14T10:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGbdQgHKVsswYQhh0dQyeqsjk8qOc46E3ZpoFcHaBXsS5PNLEaKpic3CsHuTQ",
-      "category": "기타",
-      "news": [
-        {
-          "title": "러시아산 핵연료 끊어낸 우크라, 이번엔 자체 생산공장 설계",
-          "url": "https://www.newsis.com/view/NISX20261214_0003908498",
+          "title": "라이브네이션, 고양 K-컬처밸리에 2만석 아레나 건립…2032년 준공 목표",
+          "url": "https://www.newsis.com/view/NISX20261215_0003909842",
           "source": "뉴시스"
+        }
+      ]
+    },
+    {
+      "keyword": "김동아",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-15T09:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSp5-QPCi0B9nsdvfWQAVyL8Wpn2ogSgi_EQm3RuuyCFHG0dC6jeHWM_7WgTBg",
+      "category": "기타",
+      "news": [
+        {
+          "title": "민주당, 조희대 탄핵 국민소통위 구성하기로‥위원장 양부남",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10000740_36911.html",
+          "source": "MBC 뉴스"
         },
         {
-          "title": "우크라이나 우라늄 18만톤 개발…독일 기술로 채굴비 50% 절감",
-          "url": "https://www.esnews.kr/news/articleView.html?idxno=7825",
-          "source": "에너지안전신문"
+          "title": "송곳 질문 쏟아낸 외신 기자들…“들을수록 정치보복 느낌”",
+          "url": "https://ichannela.com/news/detail/000000564651.do",
+          "source": "채널A"
         },
         {
-          "title": "우크라, 핵연료 자립 시동…러시아 의존 끊는다",
-          "url": "https://www.theonetv.kr/news/articleView.html?idxno=257491",
-          "source": "OBC 뉴스"
+          "title": "野, 시국선언 '복붙' 의혹 제기한 與에 \"청년 혐오 세력\"",
+          "url": "https://www.yna.co.kr/view/AKR20261215140600001",
+          "source": "연합뉴스"
         }
       ]
     }
