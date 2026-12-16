@@ -1,261 +1,277 @@
 {
-  "updatedAt": "2026-12-16T05:42:27.834Z",
+  "updatedAt": "2026-12-16T16:52:13.460Z",
   "summary": [
     {
-      "category": "기타",
-      "count": 5
-    },
-    {
-      "category": "경제",
-      "count": 2
-    },
-    {
       "category": "스포츠",
-      "count": 1
+      "count": 3
+    },
+    {
+      "category": "기타",
+      "count": 3
     },
     {
       "category": "정치·사회",
-      "count": 1
+      "count": 2
     },
     {
       "category": "IT·과학",
+      "count": 1
+    },
+    {
+      "category": "연예",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "아시아나항공",
+      "keyword": "psg 대 마멜로디 선다운즈",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-16T04:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsyi_m0H-m3GQav4QG-dEa0GW0DBxyco_kV3zf59TKDpRuVfpF7ciSDGlICWo",
-      "category": "기타",
+      "startedAt": "2026-12-16T15:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSP2rCnKGYd26GLvq8yOyDrJdYv31UpRV6vTGAdgGZpTNwxx7OL2Bklbir9vU",
+      "category": "스포츠",
       "news": [
         {
-          "title": "아시아나 기내에 울려 퍼진 작별 인사…“승무원님 우시네요” [현장영상]",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740305",
-          "source": "KBS 뉴스"
+          "title": "PSG, 인터콘티넨털컵 2연패 도전…마멜로디와 결승 격돌",
+          "url": "https://www.etoday.co.kr/news/view/2661503",
+          "source": "이투데이"
         },
         {
-          "title": "[포토] 38년 색동 날개 역사 속으로…통합 대한항공 출범",
-          "url": "https://www.etnews.com/20261216000242",
-          "source": "전자신문"
+          "title": "마멜로디 선다운스 미겔 카르도소, FIFA 챌린저컵 경기 관전",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780263",
+          "source": "국제뉴스"
         },
         {
-          "title": "아시아나 제휴카드, 17일부터 대한항공 마일리지 적립… 기존 카드 계속 쓰는 게 유리할 수도",
-          "url": "https://www.chosun.com/economy/economy_general/2026/12/16/C6ZLTPJXRZEFRN6JSORDHE4PMA/",
-          "source": "조선일보"
+          "title": "홍명보호와 울산 펑펑 울렸던 ‘남아공 챔피언’ 마멜로디, 세계 정상 향해 나아간다...‘남미 챔피언’ 제압하고 PSG와 결승 맞대결",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102215",
+          "source": "포포투"
         }
       ]
     },
     {
-      "keyword": "은마아파트",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-16T03:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFOq3MdkYNGbZjNOW5w_yLPne1QBU9SBPt2slNsKienKhG_qptevb89Z51FIU",
-      "category": "경제",
+      "keyword": "대학",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-16T14:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2AbyZPHJXsNaLb8obBIxTLFAxmAlKMoH4baX6wDFiOxgWMvBhWK3JRUfCWng",
+      "category": "IT·과학",
       "news": [
         {
-          "title": "강남구 \"은마아파트 이주기간 10개월…내년 5월부터 시작\"",
-          "url": "https://www.yna.co.kr/view/AKR20261216024100004",
+          "title": "교육부, 내년 'AI 기본교육과정 개발' 참여대학 20곳 추가 선정",
+          "url": "https://stock.mk.co.kr/news/view/1218315",
+          "source": "매일경제 마켓"
+        },
+        {
+          "title": "대학생 구독료 부담 없이 생성형 AI 이용··· ‘대학생 AI 공동구독 지원사업’ 추진 : 네이버 블로그",
+          "url": "https://blog.naver.com/PostView.naver?blogId=mcst_pr&logNo=224517255192&redirect=Dlog",
+          "source": "Naver Blog"
+        },
+        {
+          "title": "교육부, 문과·예체능 AI 교육에 132억원 투입…지원 대학 40곳으로 확대",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=852231",
+          "source": "제민일보"
+        }
+      ]
+    },
+    {
+      "keyword": "알파이하 대 알나스르",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-16T15:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cre3dqlegepwt",
+          "source": "BBC"
+        },
+        {
+          "title": "Licensable picture: Saudi Pro League - Al Fayha v Al Nassr",
+          "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-fayha-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxOFFHNzU",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "Cristiano Ronaldo learns new kick-off times for three 2027 Al-Nassr Saudi Pro League fixtures after seeing ...",
+          "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-learns-new-kick-off-times-for-three-2027-al-nassr-saudi-pro-league-fixtures-after-seeing-al-fayha-clash-brought-forward/",
+          "source": "World Soccer Talk"
+        }
+      ]
+    },
+    {
+      "keyword": "비야디",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-16T14:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiAaC1f8YSDjTtwVtZ95bVxsFpbJoih4mAEvCi8E3wQrCr99rw2I1GSDkVBfs",
+      "category": "기타",
+      "news": [
+        {
+          "title": "美의회 中자동차 빗장에 비야디 공장 기로…\"1천명 고용 어쩌나\"",
+          "url": "https://www.yna.co.kr/view/AKR20261215146700009",
           "source": "연합뉴스"
         },
         {
-          "title": "은마 이주기간 10개월로…강남구, '이주 쏠림' 막는다",
-          "url": "https://view.asiae.co.kr/article/2026121612403683254",
-          "source": "아시아경제"
+          "title": "中 빗장 강화하는 美·EU…추격 시간 확보한 K-車·배터리 - 경제 | 기사",
+          "url": "https://news.tf.co.kr/read/economy/2401438.htm",
+          "source": "더팩트"
         },
         {
-          "title": "강남구 \"은마 이주, 내년 5월부터 10개월간…기존대비 2배로\"",
-          "url": "https://www.mt.co.kr/estate/2026/12/16/2026121608490497781",
+          "title": "[중국 특징주] \"중국차 금지법\" 미 하원 통과…BYD 버스 공장 '불똥'",
+          "url": "https://www.newspim.com/news/view/20261215000694",
+          "source": "뉴스핌"
+        }
+      ]
+    },
+    {
+      "keyword": "이재명",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-16T13:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsYBBLCYmu8J3jT4sKwHUQoeA3PW6YOzauTAaI6PFT7AMZymPeXIA1F6eyxII",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야”",
+          "url": "https://www.khan.co.kr/article/202612161755001",
+          "source": "경향신문"
+        },
+        {
+          "title": "취임 후 첫 20%대‥\"따끔한 질책\" 몸 낮춰",
+          "url": "https://imnews.imbc.com/replay/2026/nw2500/article/10001135_36989.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "李 지지율 첫 20%대 추락… ‘콘크리트’ 40대마저 등 돌렸다 [뉴스 투데이]",
+          "url": "https://www.segye.com/newsView/20261216516462",
+          "source": "세계일보"
+        }
+      ]
+    },
+    {
+      "keyword": "근로장려금",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-16T15:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh6082Ya1bq7bsxYRhBEPk2fiClRGOJsld-upc7IAWc2ZtKUBmQCjdbJRE818",
+      "category": "기타",
+      "news": [
+        {
+          "title": "근로·자녀장려금 17일 지급... 금액 조회 방법은?",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199975",
+          "source": "금강일보"
+        },
+        {
+          "title": "자녀장려금, 근로장려금과 다른 4가지…소득 정산 구분",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636905",
+          "source": "CBC뉴스"
+        },
+        {
+          "title": "근로장려금·자녀장려금 신청 자격과 지급액 총정리",
+          "url": "https://news.jkn.co.kr/post/1168113",
+          "source": "재경일보"
+        }
+      ]
+    },
+    {
+      "keyword": "정유미",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-16T14:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHVA5ApLqRBfJzJR474Fp1iVA1glRDzDZWuvKRUyok39CIHMIiqRsou7H3pT0",
+      "category": "연예",
+      "news": [
+        {
+          "title": "정유미, 왼손 약지 반지 ♥강타와 '커플링'이었다..\"7년 열애, 결혼설 사실무근\" [공식입장]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GQ4WGZBWHBSTCNZRMZQTONLCMY/",
+          "source": "조선일보"
+        },
+        {
+          "title": "\"강타와 결혼해?\" 정유미 왼손 약지에 반지가…소속사 \"예전부터 착용\"",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620242566837",
+          "source": "머니투데이"
+        },
+        {
+          "title": "‘7년째 장기 연애’ 정유미-강타, 또 결혼설 불거져",
+          "url": "https://www.donga.com/news/Culture/article/all/20261216/135214009/2",
+          "source": "동아일보"
+        }
+      ]
+    },
+    {
+      "keyword": "에어부산",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-16T15:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-7wHZSl40qIGYt4Aq88ymzMYJcaNqDaLbo-fyxcd6UNJP8B-3XevpLm_hi_c",
+      "category": "기타",
+      "news": [
+        {
+          "title": "겨울비도 막지 못한 이웃사랑… 연탄 나눔 나선 에스와이행복나눔재단",
+          "url": "https://www.kyeonggi.com/article/20261216580538",
+          "source": "경기일보"
+        },
+        {
+          "title": "에어부산·진에어·에어서울 임직원, ‘사랑의 연탄 나눔 봉사’",
+          "url": "https://www.sedaily.com/article/20127442",
+          "source": "서울경제"
+        },
+        {
+          "title": "에어프레미아 승무원들, 연탄 1500장 나르며 이웃에 온기 전달",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02115606645679176",
+          "source": "마켓인"
+        }
+      ]
+    },
+    {
+      "keyword": "양현종",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-16T14:50:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtdOEOTxDa8e4SlkVjiU5Q2NNpF0RCgXmwB-EA2EqlHPiQXUETjMiUDIhPzws",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "“20초 남기고 600만 달러 더”…류현진이 밝힌 다저스 협상 비화",
+          "url": "https://www.mk.co.kr/news/hot-issues/12234487",
+          "source": "매일경제"
+        },
+        {
+          "title": "'라디오스타' 오늘(16일) 야구 특집⋯류현진ㆍ윤석민ㆍ황재균ㆍ양현종 출연",
+          "url": "https://www.etoday.co.kr/news/view/2661844",
+          "source": "이투데이"
+        },
+        {
+          "title": "'라디오스타' 황재균, 류현진·배지현 부부싸움 끼어든 사연",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620007248922",
           "source": "머니투데이"
         }
       ]
     },
     {
-      "keyword": "투수",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-16T03:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfPKXKSr34AFrWdjUs0XlF1D9ckIFX8VQ8z44U-Oo20UfYhLR9HvJWQaS0MUk",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "'100억 홍창기' KIA 보호선수 명단 나왔다...LG, 또 투수를 지명 할까, 깜짝 선택 나올까",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/16/MEZTENDDHA4WGOJRGFRWIMZZHE/",
-          "source": "조선일보"
-        },
-        {
-          "title": "KIA 야구계 충격에 빠뜨린 100억 투자→KS 우승 해피엔딩…이번에도 100억 승부수, 목표는 분명해졌다",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025351",
-          "source": "SPOTV NEWS"
-        },
-        {
-          "title": "KIA, 우승 도전의 열쇠는 좌투 전력 회복",
-          "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003294714",
-          "source": "오마이스타"
-        }
-      ]
-    },
-    {
-      "keyword": "버스",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-16T03:50:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2avTaFR6GAQ6CfnK2hPHn91kb0VHM0F1KGm_sYl-mxDAKkxVxBYyhKYUWCnY",
+      "keyword": "진중권",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-16T14:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZjc4Dvq0q3nxGvysPZTJchM_PgvfOTibvLck727HQ_B4HtL00ZMBWSpafp30",
       "category": "정치·사회",
       "news": [
         {
-          "title": "\"버스가 날아갔다니까!\" 초토화‥'돌진' 또 중국산 전기버스",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000810_37004.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "[단독] 차량 블랙박스에 잡힌 영등포 사고 순간...영상 입수",
-          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612161020053863_005.html",
-          "source": "YTN"
-        },
-        {
-          "title": "서울 시내버스 8중 추돌 1명 사망…30대 기사 \"브레이크 미작동\"(종합2보)",
-          "url": "https://www.yna.co.kr/view/AKR20261215115152004",
-          "source": "연합뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "김민수",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-16T03:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVku6IMEHIWpiG0LZdmHOLhw23SHI-xbEKtQFJA_UEjUU2rplxxFnEbZbRzbg",
-      "category": "기타",
-      "news": [
-        {
-          "title": "’물오른’ 김민수·엄지성·오현규…대표팀 경쟁 후끈",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215185942u0G",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "김민수의 레인저스, 관중석 홍염 사용·종교 차별 응원 '징계 가능성'",
-          "url": "https://www.newsis.com/view/NISX20261215_0003909906",
-          "source": "뉴시스"
-        },
-        {
-          "title": "‘1골 1도움’ 김민수, 원맨쇼로 유럽무대 첫 트로피!",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8738518",
-          "source": "KBS 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "노희경",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-16T04:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQK9Zw2Q9Vc7K7rcSG5V5JuerO_squqYNUPJdp2kv4jE9aM5reFjh4VbIsngvY",
-      "category": "기타",
-      "news": [
-        {
-          "title": "송혜교·공유 오작교, 알고보니 최민식 오른팔..이해우, '카지노'→'천천히 강렬하게' 활약",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/G42TSYTEGZSTAZLGGJTGIZJTMI/",
-          "source": "Chosunbiz"
-        },
-        {
-          "title": "흥행은 ‘천천히’, 논란은 ‘강렬하게’…노희경의 아쉬운 귀환 [한현정의 직구리뷰]",
-          "url": "https://www.mk.co.kr/news/hot-issues/12235493",
-          "source": "매일경제"
-        },
-        {
-          "title": "가진 게 없어 꿈을 꾸던 그시절… 격동 속에서 움튼 ‘K팝’",
-          "url": "https://www.munhwa.com/article/11639047",
+          "title": "진중권 “李정권은 진보 아니고 양아치들”",
+          "url": "https://www.munhwa.com/article/11639028",
           "source": "문화일보"
-        }
-      ]
-    },
-    {
-      "keyword": "ces",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-16T03:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDHFzN8F8Z8l30x-zeAlc5Gl6ZcCXgZogSrgyU8fXGanWOD1_rnEFQHFcWYfo",
-      "category": "기타",
-      "news": [
-        {
-          "title": "The Motorola Razr Flex Could Be Much Cheaper Than iPhone Duo",
-          "url": "https://gizmodo.com/motorola-razr-flex-price-2000852780",
-          "source": "Gizmodo"
         },
         {
-          "title": "Motorola’s new Razr Flex 2027 teaser shows the wide-body foldable in motion",
-          "url": "https://www.androidauthority.com/razr-flex-teaser-video-3746794/",
-          "source": "Android Authority"
+          "title": "박상용 \"면직 통지서 수령…검사가 아니더라도 끝까지 싸울 것\"",
+          "url": "https://www.yna.co.kr/view/AKR20261216099000004",
+          "source": "연합뉴스"
         },
         {
-          "title": "Motorola Razr Flex 27 leaks in new set of images - GSMArena.com news",
-          "url": "https://www.gsmarena.com/motorola_razr_flex_27_leaks_in_new_set_of_images_-news-75797.php",
-          "source": "GSMArena.com"
-        }
-      ]
-    },
-    {
-      "keyword": "김종국",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-16T03:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS5xZ1qpqMomhku7VHm9Rtp3VBYtAbkY4FNvikA7dhfmW5kAA6Gc3-OuQFFr4",
-      "category": "경제",
-      "news": [
-        {
-          "title": "“이자 내기 싫어서” 62억 집 현금으로 산 김종국…강남 집값 78%는 대출 아닌 ‘자기 돈’",
-          "url": "https://www.sedaily.com/article/20126348",
-          "source": "서울경제"
-        },
-        {
-          "title": "김종국 \"♥9살 연하 아내 믿어…동호회 가입도 허락\"",
-          "url": "https://www.news1.kr/entertain/broadcast-tv/6387990",
-          "source": "뉴스1"
-        },
-        {
-          "title": "김종국, ♥아내에 재산 오픈..결혼 후 달라진 근황 “은행어플도 사용” (‘옥문아’)",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/15/GUYWCN3DGRTGKMZWMVRTMZRSGM/",
-          "source": "Chosunbiz"
-        }
-      ]
-    },
-    {
-      "keyword": "랜섬웨어",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-16T04:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUGeQznIb6Hrh6g8-7F0-G8rZIxwmlOHtrPo4QOyRGD1FQZnukLuyEUAAi2dg",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "인천국제공항보안, ERP 애플리케이션 서버 랜섬웨어에 개인정보 유출 의심",
-          "url": "https://www.boannews.com/news/articleView.html?idxno=148035",
-          "source": "보안뉴스"
-        },
-        {
-          "title": "인천공항 자회사 2곳 연이어 해킹···“항공·여객 정보 유출 없어”",
-          "url": "https://www.khan.co.kr/article/202612161359001",
+          "title": "‘검사직 박탈’ 박상용, 조작기소 특검법에 헌법소원 예고…“난 대통령 공소취소 희생양”",
+          "url": "https://www.khan.co.kr/article/202612161753001",
           "source": "경향신문"
-        },
-        {
-          "title": "인천공항 보안 자회사 \"랜섬웨어 감염‥개인정보 유출 가능성\"",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10000829_36918.html",
-          "source": "MBC 뉴스"
         }
       ]
-    },
-    {
-      "keyword": "대한민국의 합동참모의장",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-16T04:10:00.000Z",
-      "picture": "",
-      "category": "기타",
-      "news": []
     }
   ]
 }
