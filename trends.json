@@ -1,277 +1,261 @@
 {
-  "updatedAt": "2026-12-15T11:14:59.820Z",
+  "updatedAt": "2026-12-16T05:42:27.834Z",
   "summary": [
     {
-      "category": "정치·사회",
-      "count": 3
-    },
-    {
-      "category": "IT·과학",
-      "count": 2
+      "category": "기타",
+      "count": 5
     },
     {
       "category": "경제",
-      "count": 2
-    },
-    {
-      "category": "기타",
       "count": 2
     },
     {
       "category": "스포츠",
       "count": 1
+    },
+    {
+      "category": "정치·사회",
+      "count": 1
+    },
+    {
+      "category": "IT·과학",
+      "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "한동훈 봉변",
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "startedAt": "2026-12-15T10:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQfUCR3P9V1_2q1PE0suJCgfHVf72CN8eHNsBKQ0v_SPOknS57nz8bdHty4Us",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "[속보] 한동훈, 영남대서 폭행당해... 탄핵 반대 집회 중에 ‘봉변’",
-          "url": "https://www.chosun.com/national/incident/2026/12/15/UBKYMMCHGFHMXHZSUPQAM3QWBM/",
-          "source": "조선일보"
-        },
-        {
-          "title": "한동훈, 시민이 던진 물체에 봉변…70대 여성 조사중",
-          "url": "https://www.kyeongin.com/article/1776797",
-          "source": "경인일보"
-        },
-        {
-          "title": "[속보]조희대 대법원장 탄핵 규탄 영남대총학 집회 찾은 한동훈 봉변 당해",
-          "url": "https://www.khan.co.kr/article/202612151822001",
-          "source": "경향신문"
-        }
-      ]
-    },
-    {
-      "keyword": "한덕수",
+      "keyword": "아시아나항공",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-15T08:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvJiHc3SHc1DqlKgZdI9luHPni14DEeG3HnwbWdr1f1FegLfJJBVqarUevmPM",
-      "category": "정치·사회",
+      "startedAt": "2026-12-16T04:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsyi_m0H-m3GQav4QG-dEa0GW0DBxyco_kV3zf59TKDpRuVfpF7ciSDGlICWo",
+      "category": "기타",
       "news": [
         {
-          "title": "대법원장 탄핵 부른 한덕수 ‘내란’ 파기환송…재판부 “비상계엄 선포 이후도 재판 대상”",
-          "url": "https://www.khan.co.kr/article/202612151715001",
-          "source": "경향신문"
+          "title": "아시아나 기내에 울려 퍼진 작별 인사…“승무원님 우시네요” [현장영상]",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740305",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "특검, 한덕수 파기환송심에 尹 \"유신 당시 美 지지 필요\" 진술 증거 신청",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10000658_36918.html",
-          "source": "MBC 뉴스"
+          "title": "[포토] 38년 색동 날개 역사 속으로…통합 대한항공 출범",
+          "url": "https://www.etnews.com/20261216000242",
+          "source": "전자신문"
         },
         {
-          "title": "한덕수 파기환송 범위 두고 공방…\"계엄 전후 모두 심리\"",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215180219xMj",
-          "source": "연합뉴스TV"
+          "title": "아시아나 제휴카드, 17일부터 대한항공 마일리지 적립… 기존 카드 계속 쓰는 게 유리할 수도",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/16/C6ZLTPJXRZEFRN6JSORDHE4PMA/",
+          "source": "조선일보"
         }
       ]
     },
     {
-      "keyword": "서울 sk 대 수원 kt",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-15T09:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMu1dwobQnXbqADe01tG3o44tuj6H5nvpjgnsleMQ93mt-I5-_BSoClKGX3g",
-      "category": "스포츠",
+      "keyword": "은마아파트",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-16T03:50:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFOq3MdkYNGbZjNOW5w_yLPne1QBU9SBPt2slNsKienKhG_qptevb89Z51FIU",
+      "category": "경제",
       "news": [
         {
-          "title": "◇오늘의 경기(15일)",
-          "url": "https://www.yna.co.kr/view/AKR20261214171700007",
+          "title": "강남구 \"은마아파트 이주기간 10개월…내년 5월부터 시작\"",
+          "url": "https://www.yna.co.kr/view/AKR20261216024100004",
           "source": "연합뉴스"
         },
         {
-          "title": "[사진]김낙현, '넘어져도'",
-          "url": "https://biz.chosun.com/sports/sports_photo/2026/12/15/HEYTSNBVHA4TCNLEGUZGCM3GGE/",
-          "source": "Chosunbiz"
+          "title": "은마 이주기간 10개월로…강남구, '이주 쏠림' 막는다",
+          "url": "https://view.asiae.co.kr/article/2026121612403683254",
+          "source": "아시아경제"
         },
         {
-          "title": "'장기 부상 복귀' 김선형이 경계 1순위... 전희철 감독 \"오래 쉬었는데 컨디션 좋아 보여\" [잠실 현장]",
-          "url": "https://www.mt.co.kr/sports/2026/12/15/2026121517200493371",
+          "title": "강남구 \"은마 이주, 내년 5월부터 10개월간…기존대비 2배로\"",
+          "url": "https://www.mt.co.kr/estate/2026/12/16/2026121608490497781",
           "source": "머니투데이"
         }
       ]
     },
     {
-      "keyword": "용인반도체클러스터",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-15T09:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqQOzxbd46vvhXX2EkS6eeAbPt51g9FNbv8B7crf0qgp_yb2w_h23YRz3M8aQ",
-      "category": "IT·과학",
+      "keyword": "투수",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-16T03:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfPKXKSr34AFrWdjUs0XlF1D9ckIFX8VQ8z44U-Oo20UfYhLR9HvJWQaS0MUk",
+      "category": "스포츠",
       "news": [
         {
-          "title": "SK하이닉스 용인 반도체 현장서 1년 만에 또 정전",
-          "url": "https://www.mk.co.kr/news/business/12234670",
-          "source": "매일경제"
+          "title": "'100억 홍창기' KIA 보호선수 명단 나왔다...LG, 또 투수를 지명 할까, 깜짝 선택 나올까",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/16/MEZTENDDHA4WGOJRGFRWIMZZHE/",
+          "source": "조선일보"
         },
         {
-          "title": "[단독] 용인 SK하이닉스 반도체 팹 건설 현장서 정전… “원인 파악 중”",
-          "url": "https://biz.chosun.com/topics/topics_social/2026/12/15/7G2T5MVVYZAYNO6ADCMH2AXBS4/",
+          "title": "KIA 야구계 충격에 빠뜨린 100억 투자→KS 우승 해피엔딩…이번에도 100억 승부수, 목표는 분명해졌다",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025351",
+          "source": "SPOTV NEWS"
+        },
+        {
+          "title": "KIA, 우승 도전의 열쇠는 좌투 전력 회복",
+          "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003294714",
+          "source": "오마이스타"
+        }
+      ]
+    },
+    {
+      "keyword": "버스",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-16T03:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2avTaFR6GAQ6CfnK2hPHn91kb0VHM0F1KGm_sYl-mxDAKkxVxBYyhKYUWCnY",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "\"버스가 날아갔다니까!\" 초토화‥'돌진' 또 중국산 전기버스",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000810_37004.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "[단독] 차량 블랙박스에 잡힌 영등포 사고 순간...영상 입수",
+          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612161020053863_005.html",
+          "source": "YTN"
+        },
+        {
+          "title": "서울 시내버스 8중 추돌 1명 사망…30대 기사 \"브레이크 미작동\"(종합2보)",
+          "url": "https://www.yna.co.kr/view/AKR20261215115152004",
+          "source": "연합뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "김민수",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-16T03:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVku6IMEHIWpiG0LZdmHOLhw23SHI-xbEKtQFJA_UEjUU2rplxxFnEbZbRzbg",
+      "category": "기타",
+      "news": [
+        {
+          "title": "’물오른’ 김민수·엄지성·오현규…대표팀 경쟁 후끈",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215185942u0G",
+          "source": "연합뉴스TV"
+        },
+        {
+          "title": "김민수의 레인저스, 관중석 홍염 사용·종교 차별 응원 '징계 가능성'",
+          "url": "https://www.newsis.com/view/NISX20261215_0003909906",
+          "source": "뉴시스"
+        },
+        {
+          "title": "‘1골 1도움’ 김민수, 원맨쇼로 유럽무대 첫 트로피!",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8738518",
+          "source": "KBS 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "노희경",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-16T04:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQK9Zw2Q9Vc7K7rcSG5V5JuerO_squqYNUPJdp2kv4jE9aM5reFjh4VbIsngvY",
+      "category": "기타",
+      "news": [
+        {
+          "title": "송혜교·공유 오작교, 알고보니 최민식 오른팔..이해우, '카지노'→'천천히 강렬하게' 활약",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/G42TSYTEGZSTAZLGGJTGIZJTMI/",
           "source": "Chosunbiz"
         },
         {
-          "title": "용인 SK하이닉스 반도체클러스터 현장 정전…근로자 8명 구조",
-          "url": "https://www.yna.co.kr/view/AKR20261215156300061",
-          "source": "연합뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "삼성 갤럭시 z 시리즈",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-15T09:00:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDvt_it6QrLwDBmsttN7dFqRRyTeUG5ASoxjCxle5yL_Um6ukpMNZQis9d-YA",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "“정말 갖고 싶은데 너무 비싸요”…판 커진 ‘폴더블폰’ 시장, 가격이 걸림돌",
-          "url": "https://www.mk.co.kr/news/it/12233770",
+          "title": "흥행은 ‘천천히’, 논란은 ‘강렬하게’…노희경의 아쉬운 귀환 [한현정의 직구리뷰]",
+          "url": "https://www.mk.co.kr/news/hot-issues/12235493",
           "source": "매일경제"
         },
         {
-          "title": "눈꽃 여행부터 연말 모임까지…갤럭시 Z로 즐기는 AI 일상",
-          "url": "https://www.hankyung.com/article/2026121501881",
-          "source": "한국경제"
-        },
-        {
-          "title": "“비싸도 너무 비싸” 10명 중 7명은 200만원 미만 원하는데…몸값 더 뛸 수도 있는 ‘접는 스마트폰’",
-          "url": "https://www.sedaily.com/article/20126168",
-          "source": "서울경제"
-        }
-      ]
-    },
-    {
-      "keyword": "상여금",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-15T09:00:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM0QSQtHDhlAalJAWdzNTRKysvek30BhHg4LdscoGYl5KubJzs3OFiijwnYmA",
-      "category": "경제",
-      "news": [
-        {
-          "title": "낙찰률·명절상여금 미지급···“공무직 차별 이유 없어”",
-          "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=42009",
-          "source": "참여와혁신"
-        },
-        {
-          "title": "10월 통화량 4.4조원 늘어…은행채 발행·수출대금 유입 영향",
-          "url": "https://www.yna.co.kr/view/AKR20261215076000002",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "코스피 급락한 달에 개미들 우르르…가계 통화 증가폭 7분의 1로 '뚝'",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02955286645678848&mediaCodeNo=257",
-          "source": "이데일리"
-        }
-      ]
-    },
-    {
-      "keyword": "천무 다연장로켓",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-15T08:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQI29YzcJYyKmYIRBezHdth8ZmsF-AF18Wrn1Sk4Vanhp5n-jMy7URpUbQiuE",
-      "category": "경제",
-      "news": [
-        {
-          "title": "韓 FA-50 18대 산 말레이…이번엔 천무·K2까지 눈여겨본 이유 [밀리터리+]",
-          "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261214601015",
-          "source": "나우뉴스"
-        },
-        {
-          "title": "방산진흥회, 경남중기청과 말레이 바이어 초청 방산 수출상담회",
-          "url": "https://www.news1.kr/press/press-release/6385535",
-          "source": "뉴스1"
-        },
-        {
-          "title": "방진회, 말레이시아 방산협회와 공급망·현지화 협력 추진",
-          "url": "https://www.munhwa.com/article/11638614",
+          "title": "가진 게 없어 꿈을 꾸던 그시절… 격동 속에서 움튼 ‘K팝’",
+          "url": "https://www.munhwa.com/article/11639047",
           "source": "문화일보"
         }
       ]
     },
     {
-      "keyword": "여론",
+      "keyword": "ces",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-15T08:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl6dSAfTNOdAjbAyl4tHQmRoNdJaGS5JywMV6iY7vnKzhf5dT21QHJOWi4dhU",
-      "category": "정치·사회",
+      "startedAt": "2026-12-16T03:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDHFzN8F8Z8l30x-zeAlc5Gl6ZcCXgZogSrgyU8fXGanWOD1_rnEFQHFcWYfo",
+      "category": "기타",
       "news": [
         {
-          "title": "[속보] 윤석열 ‘명태균 여론조사 무상 수수’ 혐의, 24일 대법원 선고",
-          "url": "https://www.khan.co.kr/article/202612151605001",
+          "title": "The Motorola Razr Flex Could Be Much Cheaper Than iPhone Duo",
+          "url": "https://gizmodo.com/motorola-razr-flex-price-2000852780",
+          "source": "Gizmodo"
+        },
+        {
+          "title": "Motorola’s new Razr Flex 2027 teaser shows the wide-body foldable in motion",
+          "url": "https://www.androidauthority.com/razr-flex-teaser-video-3746794/",
+          "source": "Android Authority"
+        },
+        {
+          "title": "Motorola Razr Flex 27 leaks in new set of images - GSMArena.com news",
+          "url": "https://www.gsmarena.com/motorola_razr_flex_27_leaks_in_new_set_of_images_-news-75797.php",
+          "source": "GSMArena.com"
+        }
+      ]
+    },
+    {
+      "keyword": "김종국",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-16T03:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS5xZ1qpqMomhku7VHm9Rtp3VBYtAbkY4FNvikA7dhfmW5kAA6Gc3-OuQFFr4",
+      "category": "경제",
+      "news": [
+        {
+          "title": "“이자 내기 싫어서” 62억 집 현금으로 산 김종국…강남 집값 78%는 대출 아닌 ‘자기 돈’",
+          "url": "https://www.sedaily.com/article/20126348",
+          "source": "서울경제"
+        },
+        {
+          "title": "김종국 \"♥9살 연하 아내 믿어…동호회 가입도 허락\"",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6387990",
+          "source": "뉴스1"
+        },
+        {
+          "title": "김종국, ♥아내에 재산 오픈..결혼 후 달라진 근황 “은행어플도 사용” (‘옥문아’)",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/15/GUYWCN3DGRTGKMZWMVRTMZRSGM/",
+          "source": "Chosunbiz"
+        }
+      ]
+    },
+    {
+      "keyword": "랜섬웨어",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-16T04:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUGeQznIb6Hrh6g8-7F0-G8rZIxwmlOHtrPo4QOyRGD1FQZnukLuyEUAAi2dg",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "인천국제공항보안, ERP 애플리케이션 서버 랜섬웨어에 개인정보 유출 의심",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148035",
+          "source": "보안뉴스"
+        },
+        {
+          "title": "인천공항 자회사 2곳 연이어 해킹···“항공·여객 정보 유출 없어”",
+          "url": "https://www.khan.co.kr/article/202612161359001",
           "source": "경향신문"
         },
         {
-          "title": "김건희는 무죄 확정…윤석열 ‘여론조사 무상 수수’ 24일 대법 선고",
-          "url": "https://news.jtbc.co.kr/article/NB12333110",
-          "source": "JTBC"
-        },
-        {
-          "title": "尹 '명태균 무상 여론조사' 24일 대법 선고…김건희는 무죄 확정",
-          "url": "https://www.yna.co.kr/view/AKR20261215150500004",
-          "source": "연합뉴스"
+          "title": "인천공항 보안 자회사 \"랜섬웨어 감염‥개인정보 유출 가능성\"",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10000829_36918.html",
+          "source": "MBC 뉴스"
         }
       ]
     },
     {
-      "keyword": "고양시",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-15T08:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPBaxnZURuw37tLWBjvNtXN5_hK4YOmi2pE3E_kpXpgBQybfKqxK393qNoAWA",
-      "category": "기타",
-      "news": [
-        {
-          "title": "고양 K-컬처밸리 아레나 공사 내년 3월 재개…2032년 준공",
-          "url": "https://www.yna.co.kr/view/AKR20261215096800061",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "최대 99년 임대… 라이브네이션, 고양에 2만석 아레나 짓는다",
-          "url": "https://www.kyeongin.com/article/1776756",
-          "source": "경인일보"
-        },
-        {
-          "title": "라이브네이션, 고양 K-컬처밸리에 2만석 아레나 건립…2032년 준공 목표",
-          "url": "https://www.newsis.com/view/NISX20261215_0003909842",
-          "source": "뉴시스"
-        }
-      ]
-    },
-    {
-      "keyword": "김동아",
+      "keyword": "대한민국의 합동참모의장",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-15T09:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSp5-QPCi0B9nsdvfWQAVyL8Wpn2ogSgi_EQm3RuuyCFHG0dC6jeHWM_7WgTBg",
+      "startedAt": "2026-12-16T04:10:00.000Z",
+      "picture": "",
       "category": "기타",
-      "news": [
-        {
-          "title": "민주당, 조희대 탄핵 국민소통위 구성하기로‥위원장 양부남",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/10000740_36911.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "송곳 질문 쏟아낸 외신 기자들…“들을수록 정치보복 느낌”",
-          "url": "https://ichannela.com/news/detail/000000564651.do",
-          "source": "채널A"
-        },
-        {
-          "title": "野, 시국선언 '복붙' 의혹 제기한 與에 \"청년 혐오 세력\"",
-          "url": "https://www.yna.co.kr/view/AKR20261215140600001",
-          "source": "연합뉴스"
-        }
-      ]
+      "news": []
     }
   ]
 }
