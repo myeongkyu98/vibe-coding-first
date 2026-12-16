@@ -1,108 +1,29 @@
 {
-  "updatedAt": "2026-12-16T16:52:13.460Z",
+  "updatedAt": "2026-12-16T23:21:45.354Z",
   "summary": [
     {
-      "category": "스포츠",
-      "count": 3
-    },
-    {
       "category": "기타",
-      "count": 3
-    },
-    {
-      "category": "정치·사회",
-      "count": 2
+      "count": 6
     },
     {
       "category": "IT·과학",
+      "count": 2
+    },
+    {
+      "category": "스포츠",
       "count": 1
     },
     {
-      "category": "연예",
+      "category": "정치·사회",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "psg 대 마멜로디 선다운즈",
+      "keyword": "비야 디",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-16T15:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSP2rCnKGYd26GLvq8yOyDrJdYv31UpRV6vTGAdgGZpTNwxx7OL2Bklbir9vU",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "PSG, 인터콘티넨털컵 2연패 도전…마멜로디와 결승 격돌",
-          "url": "https://www.etoday.co.kr/news/view/2661503",
-          "source": "이투데이"
-        },
-        {
-          "title": "마멜로디 선다운스 미겔 카르도소, FIFA 챌린저컵 경기 관전",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780263",
-          "source": "국제뉴스"
-        },
-        {
-          "title": "홍명보호와 울산 펑펑 울렸던 ‘남아공 챔피언’ 마멜로디, 세계 정상 향해 나아간다...‘남미 챔피언’ 제압하고 PSG와 결승 맞대결",
-          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102215",
-          "source": "포포투"
-        }
-      ]
-    },
-    {
-      "keyword": "대학",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-16T14:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2AbyZPHJXsNaLb8obBIxTLFAxmAlKMoH4baX6wDFiOxgWMvBhWK3JRUfCWng",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "교육부, 내년 'AI 기본교육과정 개발' 참여대학 20곳 추가 선정",
-          "url": "https://stock.mk.co.kr/news/view/1218315",
-          "source": "매일경제 마켓"
-        },
-        {
-          "title": "대학생 구독료 부담 없이 생성형 AI 이용··· ‘대학생 AI 공동구독 지원사업’ 추진 : 네이버 블로그",
-          "url": "https://blog.naver.com/PostView.naver?blogId=mcst_pr&logNo=224517255192&redirect=Dlog",
-          "source": "Naver Blog"
-        },
-        {
-          "title": "교육부, 문과·예체능 AI 교육에 132억원 투입…지원 대학 40곳으로 확대",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=852231",
-          "source": "제민일보"
-        }
-      ]
-    },
-    {
-      "keyword": "알파이하 대 알나스르",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-16T15:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cre3dqlegepwt",
-          "source": "BBC"
-        },
-        {
-          "title": "Licensable picture: Saudi Pro League - Al Fayha v Al Nassr",
-          "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-fayha-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxOFFHNzU",
-          "source": "Reuters Connect"
-        },
-        {
-          "title": "Cristiano Ronaldo learns new kick-off times for three 2027 Al-Nassr Saudi Pro League fixtures after seeing ...",
-          "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-learns-new-kick-off-times-for-three-2027-al-nassr-saudi-pro-league-fixtures-after-seeing-al-fayha-clash-brought-forward/",
-          "source": "World Soccer Talk"
-        }
-      ]
-    },
-    {
-      "keyword": "비야디",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-16T14:20:00.000Z",
+      "startedAt": "2026-12-16T22:00:00.000Z",
       "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiAaC1f8YSDjTtwVtZ95bVxsFpbJoih4mAEvCi8E3wQrCr99rw2I1GSDkVBfs",
       "category": "기타",
       "news": [
@@ -124,152 +45,211 @@
       ]
     },
     {
-      "keyword": "이재명",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-16T13:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsYBBLCYmu8J3jT4sKwHUQoeA3PW6YOzauTAaI6PFT7AMZymPeXIA1F6eyxII",
-      "category": "정치·사회",
+      "keyword": "weather",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-16T21:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQyqJujOb-G0WJKdAQvlIAdBcj_MzUzrbQJm4kGJ041zOZ5pQxiTKu64TV9No",
+      "category": "기타",
       "news": [
         {
-          "title": "‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야”",
-          "url": "https://www.khan.co.kr/article/202612161755001",
-          "source": "경향신문"
+          "title": "AccuWeather Alert for more snow moving into Chicago area overnight",
+          "url": "https://abc7chicago.com/videoClip/20169700/",
+          "source": "ABC7 Chicago"
         },
         {
-          "title": "취임 후 첫 20%대‥\"따끔한 질책\" 몸 낮춰",
-          "url": "https://imnews.imbc.com/replay/2026/nw2500/article/10001135_36989.html",
+          "title": "Chicagoans to shiver through the coldest morning in 9 months",
+          "url": "https://www.yahoo.com/news/weather-news/articles/tonight-chilliest-temps-nine-months-015306352.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "MORNING BUZZ:Chicago Zoo shares photos of zebras and lions playing in first snow of season",
+          "url": "https://abcnews4.com/news/local/morning-buzzchicago-zoo-shares-photos-of-zebras-and-lions-playing-in-first-snow-of-season",
+          "source": "WCIV"
+        }
+      ]
+    },
+    {
+      "keyword": "필라델피아 반도체 지수",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-16T22:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJztmGMXXJd979gIKUCOcZd55zwH5uyxjQK_q2Z4H0oxMAXfEWc96N83inyb0",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "필라델피아 반도체 6% 급등‥국제유가는 3% 안팎 올라",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10001191_36925.html",
           "source": "MBC 뉴스"
         },
         {
-          "title": "李 지지율 첫 20%대 추락… ‘콘크리트’ 40대마저 등 돌렸다 [뉴스 투데이]",
-          "url": "https://www.segye.com/newsView/20261216516462",
-          "source": "세계일보"
-        }
-      ]
-    },
-    {
-      "keyword": "근로장려금",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-16T15:10:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh6082Ya1bq7bsxYRhBEPk2fiClRGOJsld-upc7IAWc2ZtKUBmQCjdbJRE818",
-      "category": "기타",
-      "news": [
-        {
-          "title": "근로·자녀장려금 17일 지급... 금액 조회 방법은?",
-          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199975",
-          "source": "금강일보"
+          "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑",
+          "url": "https://www.yna.co.kr/view/AKR20261217010100072",
+          "source": "연합뉴스"
         },
         {
-          "title": "자녀장려금, 근로장려금과 다른 4가지…소득 정산 구분",
-          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636905",
-          "source": "CBC뉴스"
-        },
-        {
-          "title": "근로장려금·자녀장려금 신청 자격과 지급액 총정리",
-          "url": "https://news.jkn.co.kr/post/1168113",
-          "source": "재경일보"
-        }
-      ]
-    },
-    {
-      "keyword": "정유미",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-16T14:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHVA5ApLqRBfJzJR474Fp1iVA1glRDzDZWuvKRUyok39CIHMIiqRsou7H3pT0",
-      "category": "연예",
-      "news": [
-        {
-          "title": "정유미, 왼손 약지 반지 ♥강타와 '커플링'이었다..\"7년 열애, 결혼설 사실무근\" [공식입장]",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GQ4WGZBWHBSTCNZRMZQTONLCMY/",
-          "source": "조선일보"
-        },
-        {
-          "title": "\"강타와 결혼해?\" 정유미 왼손 약지에 반지가…소속사 \"예전부터 착용\"",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620242566837",
-          "source": "머니투데이"
-        },
-        {
-          "title": "‘7년째 장기 연애’ 정유미-강타, 또 결혼설 불거져",
-          "url": "https://www.donga.com/news/Culture/article/all/20261216/135214009/2",
-          "source": "동아일보"
-        }
-      ]
-    },
-    {
-      "keyword": "에어부산",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-16T15:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-7wHZSl40qIGYt4Aq88ymzMYJcaNqDaLbo-fyxcd6UNJP8B-3XevpLm_hi_c",
-      "category": "기타",
-      "news": [
-        {
-          "title": "겨울비도 막지 못한 이웃사랑… 연탄 나눔 나선 에스와이행복나눔재단",
-          "url": "https://www.kyeonggi.com/article/20261216580538",
-          "source": "경기일보"
-        },
-        {
-          "title": "에어부산·진에어·에어서울 임직원, ‘사랑의 연탄 나눔 봉사’",
-          "url": "https://www.sedaily.com/article/20127442",
-          "source": "서울경제"
-        },
-        {
-          "title": "에어프레미아 승무원들, 연탄 1500장 나르며 이웃에 온기 전달",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02115606645679176",
+          "title": "마이크론테크놀로지, GE버노바, TSMC",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01423526645679504",
           "source": "마켓인"
         }
       ]
     },
     {
-      "keyword": "양현종",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-16T14:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtdOEOTxDa8e4SlkVjiU5Q2NNpF0RCgXmwB-EA2EqlHPiQXUETjMiUDIhPzws",
-      "category": "스포츠",
+      "keyword": "맥도날드",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-16T21:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc8b77AEqSNLBczahXs_7zXNjNMHM0IkbLVHDCW0rmZOZ511-ocDd3yJpvALg",
+      "category": "기타",
       "news": [
         {
-          "title": "“20초 남기고 600만 달러 더”…류현진이 밝힌 다저스 협상 비화",
-          "url": "https://www.mk.co.kr/news/hot-issues/12234487",
-          "source": "매일경제"
+          "title": "[단독]사재기 막는다…맥도날드 ‘치이카와’ 2차 판매 1인당 4개 제한",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02427206645679176&mediaCodeNo=257",
+          "source": "이데일리"
         },
         {
-          "title": "'라디오스타' 오늘(16일) 야구 특집⋯류현진ㆍ윤석민ㆍ황재균ㆍ양현종 출연",
-          "url": "https://www.etoday.co.kr/news/view/2661844",
-          "source": "이투데이"
+          "title": "\"작고 귀여운 건 우리도 있다\"…먼작귀 열풍에 자체 IP 앞세우는 식품업계",
+          "url": "https://www.newsis.com/view/NISX20261216_0003911589",
+          "source": "뉴시스"
         },
         {
-          "title": "'라디오스타' 황재균, 류현진·배지현 부부싸움 끼어든 사연",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620007248922",
-          "source": "머니투데이"
+          "title": "\"이거 나잖아\" 직장인들 푹 빠졌다…현실 버티며 작은 행복 찾는 '치이카와'의 반전",
+          "url": "https://premium.sbs.co.kr/article/DgOlgi5nRx",
+          "source": "스브스프리미엄"
         }
       ]
     },
     {
-      "keyword": "진중권",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-16T14:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZjc4Dvq0q3nxGvysPZTJchM_PgvfOTibvLck727HQ_B4HtL00ZMBWSpafp30",
-      "category": "정치·사회",
+      "keyword": "변호사",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-16T21:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_Tyw3nX8kGb5iefxC0RjxN0OeXS9g2WESr5AJaZjmahE2QrysNz7FQgGCJh8",
+      "category": "IT·과학",
       "news": [
         {
-          "title": "진중권 “李정권은 진보 아니고 양아치들”",
-          "url": "https://www.munhwa.com/article/11639028",
-          "source": "문화일보"
-        },
-        {
-          "title": "박상용 \"면직 통지서 수령…검사가 아니더라도 끝까지 싸울 것\"",
-          "url": "https://www.yna.co.kr/view/AKR20261216099000004",
+          "title": "변호사 없이 AI로 소송 준비…대형 보험사 상대 1심 승소",
+          "url": "https://www.yna.co.kr/view/AKR20261215171600065",
           "source": "연합뉴스"
         },
         {
-          "title": "‘검사직 박탈’ 박상용, 조작기소 특검법에 헌법소원 예고…“난 대통령 공소취소 희생양”",
-          "url": "https://www.khan.co.kr/article/202612161753001",
-          "source": "경향신문"
+          "title": "[이슈 톡톡] 변호사 없이 챗GPT로 소송‥보험사 상대 1심 승소",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001197_37012.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "'큰 가슴 아파 수술했는데'…챗GPT 믿은 남편, 결과는 '깜짝'",
+          "url": "https://www.hankyung.com/article/2026121633747",
+          "source": "한국경제"
+        }
+      ]
+    },
+    {
+      "keyword": "arosa vs atlético",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-16T21:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5UGIV3sWrdN4FY1J1_6A3sBaqFhIoksnDNcWOqFvvaB2iR72p52kbM77yIig",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Directo: Arosa 0-4 Atlético de Madrid",
+          "url": "https://www.atleticodemadrid.com/directos/arosa-atletico-de-madrid-15-12-2026-21-00",
+          "source": "Página oficial del Atlético de Madrid"
+        },
+        {
+          "title": "Simeone alinea un once con rotaciones condicionado por las bajas",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/16/simeone-alinea-un-once-con-rotaciones-condicionado-por-las-bajas/",
+          "source": "Infobae"
+        },
+        {
+          "title": "El Atleti recupera la sonrisa en Copa con un póker de Arnau",
+          "url": "https://www.lasexta.com/noticias/deportes/futbol/atleti-recupera-sonrisa-copa-poker-arnau_202612166b2306e2a7447d0a78c444a2.html",
+          "source": "LaSexta"
+        }
+      ]
+    },
+    {
+      "keyword": "셀트리온",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-16T22:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh3TWTkL9VMmgrXhm3W85zBQP5jxsjTiC9WIVOMN0KiAp6ymQwDC76GrQK7Q",
+      "category": "기타",
+      "news": [
+        {
+          "title": "내 몸 공격 항체 잡는다…셀트리온, 자가면역질환 신약개발 박차",
+          "url": "https://www.yna.co.kr/view/AKR20261216126700017",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "셀트리온, 미국 AET 학회서 신약 ‘CT-P77/KG006’ 비임상 결과 첫 공개",
+          "url": "https://www.kyeonggi.com/article/20261216580343",
+          "source": "경기일보"
+        },
+        {
+          "title": "셀트리온, 자가면역 신약 ‘CT-P77’ 비임상 결과 美 학회서 첫 공개",
+          "url": "https://pharm.edaily.co.kr/News/Read?newsId=01853206645679176",
+          "source": "팜이데일리"
+        }
+      ]
+    },
+    {
+      "keyword": "오커스",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-16T21:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnm7aye9EPo8rYQnsrzG2k2EKNGHCbrhafwVzSgh-aMl7G8nrrARMhi56y0Ms",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "한국 핵잠수함이 호주에도 호재?…오커스와 협력 가능성 주목",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04198406645679176&mediaCodeNo=257",
+          "source": "이데일리"
+        },
+        {
+          "title": "[경인어젠다] 핵잠 도입, 주변국 설득에도 노력해야",
+          "url": "https://www.kyeongin.com/article/1776692",
+          "source": "경인일보"
+        },
+        {
+          "title": "핵잠 개발도 안전검사도 국방부가?…핵잠 특별법 ‘셀프 규제’ 우려",
+          "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526463",
+          "source": "일요서울i"
+        }
+      ]
+    },
+    {
+      "keyword": "한화솔루션",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-16T21:40:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
+    },
+    {
+      "keyword": "คริสตัลพาเลซ พบ ซันเดอร์แลนด์",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-16T21:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS48TzcUEApegwggGfv0aY07hD5ZS9iENAVGiExg9wUPzDujYZt2_VHZlE-aJk",
+      "category": "기타",
+      "news": [
+        {
+          "title": "ดูบอลสด วิเคราะห์บอลคาราบาว คัพ คริสตัล พาเลซ พบ ซันเดอร์แลนด์ 16 ธ.ค.26",
+          "url": "https://www.pptvhd36.com/sport/news/288773",
+          "source": "pptvhd36"
+        },
+        {
+          "title": "วิเคราะห์บอล คริสตัล พาเลซ พบ ซันเดอร์แลนด์ 16 ธ.ค. 69 อีเกิลส์วัดแมวดำแย่งตั๋วตัดเชือก",
+          "url": "https://www.siamsport.co.th/football-international/league-cup/113366/",
+          "source": "Siamsport"
+        },
+        {
+          "title": "รายชื่อผู้เล่น คริสตัล พาเลซ พบ ซันเดอร์แลนด์: 11 ตัวจริง แผนการเล่น & นักเตะบาดเจ็บ",
+          "url": "https://m.dongqiudi.com/th/lineups/54639051",
+          "source": "懂球帝"
         }
       ]
     }
