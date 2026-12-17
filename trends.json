@@ -1,16 +1,20 @@
 {
-  "updatedAt": "2026-12-17T12:38:15.059Z",
+  "updatedAt": "2026-12-17T18:14:48.403Z",
   "summary": [
     {
       "category": "기타",
-      "count": 4
+      "count": 2
     },
     {
       "category": "연예",
       "count": 2
     },
     {
-      "category": "스포츠",
+      "category": "경제",
+      "count": 2
+    },
+    {
+      "category": "생활·날씨",
       "count": 2
     },
     {
@@ -18,226 +22,258 @@
       "count": 1
     },
     {
-      "category": "생활·날씨",
+      "category": "IT·과학",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "어린이",
+      "keyword": "대진연",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-17T11:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8OZ2C2r7gHbJfjmjhMzBLJSwUZJmBfNrGDn_qqP-TPemVhzefld5yM8GYBXI",
+      "startedAt": "2026-12-17T16:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBygYwhnwgyQgg8tvJf7AqS3ay6iSkiSgmLnDw0HjycyXM-0mP6HKg9beGpFQ",
       "category": "정치·사회",
       "news": [
         {
-          "title": "충북교육청, 유관기관과 어린이 약취‧유인 예방 합동캠페인 : 네이버 블로그",
-          "url": "https://blog.naver.com/PostView.naver?blogId=cbe_news&logNo=224520361081&redirect=Dlog",
-          "source": "Naver Blog"
-        },
-        {
-          "title": "충북도, 어린이 범죄예방·통학로 안심 캠페인",
-          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118524",
-          "source": "충청매일"
-        },
-        {
-          "title": "강남·서초·송파경찰, 연말연시 학교 주변 특별치안활동",
-          "url": "https://www.yna.co.kr/view/AKR20261216180700004",
-          "source": "연합뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "한파",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-17T10:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUFbY6g9GvGn24NypLWGU9m4qqA-BRZda__mdcxvG0B3Ix2sVHgsI9h07M6d0",
-      "category": "생활·날씨",
-      "news": [
-        {
-          "title": "겨울철 건강 안전망 강화...인천 검단구 한파 대응 체계 구축",
-          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044538",
-          "source": "기호일보"
-        },
-        {
-          "title": "전주시, 한파 대비 '취약계층 방문 건강관리' 강화한다",
-          "url": "https://www.newsis.com/view/NISX20261217_0003912814",
-          "source": "뉴시스"
-        },
-        {
-          "title": "[액티브 시니어] 35명의 나이팅게일, 송파구 한파 취약가구 찾아간다",
-          "url": "https://www.viva100.com/article/20261216501430",
-          "source": "브릿지경제"
-        }
-      ]
-    },
-    {
-      "keyword": "대한민국 국세청",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-17T11:30:00.000Z",
-      "picture": "",
-      "category": "기타",
-      "news": []
-    },
-    {
-      "keyword": "추재현",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-17T11:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3YtMpXhFmnoG5HyL3zI7RMB9OSnhs7Ek5q4FxlOhFUyp13DBvKxtNDo4zOrE",
-      "category": "연예",
-      "news": [
-        {
-          "title": "‘키움→롯데→두산→키움’ 친정팀 돌아오니 경사 생겼다…추재현, 6년 열애 끝 결혼",
-          "url": "https://www.mt.co.kr/sports/2026/12/17/202612171409775315O",
-          "source": "머니투데이"
-        },
-        {
-          "title": "트레이드→트레이드→2차 드래프트 시련에도 80안타 알짜 활약, 6년 열애 끝에 결혼까지 골인 \"내년엔 더 좋은 모습\" 약속",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025680",
-          "source": "SPOTV NEWS"
-        },
-        {
-          "title": "“평생 함께할 사람과 새 출발 하게 돼 기뻐”…키움 추재현, 19일 결혼",
-          "url": "https://www.mk.co.kr/news/sports/12237068",
-          "source": "매일경제"
-        }
-      ]
-    },
-    {
-      "keyword": "나 혼자 산다",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-17T11:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSK8F2UKkuoZT_9jC5T9oW6z8TyQ7whO72eMR3wg3p-G2SZ2j7GlJUbVd0WmDQ",
-      "category": "연예",
-      "news": [
-        {
-          "title": "구성환, 알고보니 1일 2팩+요거트..습기 찬 욕실서 포착된 배우 모드 ('나혼산')",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/ME3TAODEGIZDQMBRGI3GIOLEGM/",
-          "source": "Chosunbiz"
-        },
-        {
-          "title": "'나 혼자 산다' 구성환, 영화 촬영 앞두고 '배우 모드'…\"오전은 가볍게\"",
-          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/528434",
-          "source": "iMBC 연예"
-        },
-        {
-          "title": "구성환, ‘입금 후’ 비주얼 맞아요? 본업 배우 모드 켜고 피부 관리(나혼산)",
-          "url": "https://m.newsen.com/news_view.php?uid=202612171304156710",
-          "source": "뉴스엔"
-        }
-      ]
-    },
-    {
-      "keyword": "sxmb",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-17T11:20:00.000Z",
-      "picture": "",
-      "category": "기타",
-      "news": []
-    },
-    {
-      "keyword": "교통망",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-17T10:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSuYmKSd7ppkJUAxHbUCDped7-NKWv4ipOiXs0QH4NGIk-7JAtTBsQf6iM0eQ",
-      "category": "기타",
-      "news": [
-        {
-          "title": "고흥~광주, 대전~제천… 고속道 23개 새로 뚫는다",
-          "url": "https://www.chosun.com/national/transport-environment/2026/12/17/CJE3FJZ54JEONDGYUNJBLFXHRE/",
+          "title": "간담회 나온 與청년위원장 \"탄핵 납득 청년 거의 없다\"",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/",
           "source": "조선일보"
         },
         {
-          "title": "국가간선도로망 7736km→8426km…지방권 중심으로 확대",
-          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978129",
-          "source": "대한민국 정책브리핑"
+          "title": "'시국선언 복붙' 與 김동아 \"발언 사과드린다…진정성 폄훼할 의도 없었어\"",
+          "url": "https://www.newsis.com/view/NISX20261217_0003913970",
+          "source": "뉴시스"
         },
         {
-          "title": "도로 교통망 크게 확충…사통팔달 도시로",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740807",
+          "title": "민주당 ‘탄핵 국민소통위’, 오늘 국회서 10개 대학 총학생회 면담",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8742143",
           "source": "KBS 뉴스"
         }
       ]
     },
     {
-      "keyword": "두산 베어스",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-17T10:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQssrJR7eA0LM5hpMzY2pmTRtge9bJ8FUQDgljieZBZitSqzQd6EcYf2Lm6u0U",
+      "keyword": "압구정동",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-17T14:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjo1cF6FOFQ9b06yQDElpX4B1wlAfjbAqEzL9gu_41bUo1T48ext7JHnWnkD4",
       "category": "기타",
       "news": [
         {
-          "title": "또 한 번의 황금기를 꿈꾸며… 두산의 내일 밝히는 ‘두 살 터울’ 네 남자",
-          "url": "https://www.sportsworldi.com/newsView/20261216510471",
-          "source": "스포츠월드"
+          "title": "압구정 36억·반포 22억 '뚝'…강남 분위기 심상치 않다 [시장톡]",
+          "url": "https://www.hankyung.com/article/2026121631496",
+          "source": "한국경제"
         },
         {
-          "title": "'홍창기 보니, 구자욱이 싸게 느껴진다' 308억, 100억 연속 대충격...그런데 두산이 성적 내버리면",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/17/GY4DANRZME3WGODBMM4GENDCGQ/",
-          "source": "조선일보"
+          "title": "강남발 집값 하락, 어디까지 이어질까",
+          "url": "http://topclass.chosun.com/news/articleView.html?idxno=37208",
+          "source": "톱클래스"
         },
         {
-          "title": "“발은 안 빨라도 되는데…” 외부 보강 ‘불발’ 두산, 외인 타자 영입 ‘더’ 중요해졌다 [SS시선집중]",
-          "url": "https://www.sportsseoul.com/news/read/1657068",
-          "source": "스포츠서울"
+          "title": "'강남 집값 상징' 원베일리 3채중 1채꼴 매물로",
+          "url": "https://stock.mk.co.kr/news/view/1219438",
+          "source": "매일경제 마켓"
         }
       ]
     },
     {
-      "keyword": "윤석민",
+      "keyword": "혼인",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-17T10:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQl-4iX3xOXVcLL9gv2f5TXdXb4eOg_HqKiMk6D31Xp84YX8Ym4iZ1PqGZfWw",
-      "category": "스포츠",
+      "startedAt": "2026-12-17T14:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7mhsOMAUUfbCw081bh7bfhXcRPUT_UMkNiuSSb9xUGApInqd2IqRd0P04tis",
+      "category": "연예",
       "news": [
         {
-          "title": "류현진 \"LA다저스 계약 마감 20초 남기고 65억 더 얹어\"...특급 조항까지 ('라스')",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GI3WKNRZGBSDEY3CGU4DMM3EHA/",
-          "source": "조선일보"
+          "title": "혼인신고하면 현금 100만원…초혼·재혼 상관없이 정부가 쏜다",
+          "url": "https://www.kyeonggi.com/article/20261217580518",
+          "source": "경기일보"
         },
         {
-          "title": "\"FA? 무조건 돈 많이 주는 곳\"…김구라, 양현종에 야구 조언",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121707074780975",
-          "source": "머니투데이"
+          "title": "혼인신고 했더니 부부 통장에 50만원씩…대체 무슨 돈",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03266886645679504&mediaCodeNo=257",
+          "source": "이데일리"
         },
         {
-          "title": "류현진, 메이저리그 스펠링 맞히고 \"다행이다\" 미소",
-          "url": "https://www.news1.kr/entertain/broadcast-tv/6389449",
-          "source": "뉴스1"
+          "title": "“결혼하면 100만원 쏜다”…전남광주, 혼인지원금 도입",
+          "url": "https://www.sedaily.com/article/20127847",
+          "source": "서울경제"
         }
       ]
     },
     {
-      "keyword": "england vs south africa",
+      "keyword": "김우석",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-17T10:00:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJAgem1VkdYekrzjNtZZvnj6cvJKD60T5wUXV8zOECNrGXwEoJjF2uiNCTGTU",
-      "category": "스포츠",
+      "startedAt": "2026-12-17T14:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkPaBBk86yf6Nl0O9ApRpABagvpRDFhETfCqY1NcijuOmGvpa5HzYbmf84prY",
+      "category": "연예",
       "news": [
         {
-          "title": "South Africa v England: first men’s cricket Test, day one – live",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates?page=with:block-6b23cf668f08de297189ee48",
-          "source": "The Guardian"
+          "title": "김우석 강나언 2년 만에 결별...“좋은 동료로” [공식]",
+          "url": "https://www.mk.co.kr/news/hot-issues/12236580",
+          "source": "매일경제"
         },
         {
-          "title": "SA vs ENG 2026/27, SA vs ENG 1st Test Match Report, December 17 - 21, 2026 - Openers hand England dominant start",
-          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-report",
-          "source": "Cricinfo"
+          "title": "군 복무도 버텼는데…김우석X강나언, 공개 열애 2년 만에 결별",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898061",
+          "source": "SBS 뉴스"
         },
         {
-          "title": "South Africa vs England, first Test LIVE! Cricket score, commentary, video and analysis as Joe Root's side play at Wanderers in Johannesburg",
-          "url": "https://www.skysports.com/cricket/live-blog/13624486/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-play-at-wanderers-in-johannesburg",
-          "source": "Sky Sports"
+          "title": "21개월 기다린 임지연·18개월 기다린 강나언, 꽃신 꺾였다..군대 기다렸더니 '이별' 엔딩 [Oh!쎈 이슈]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GI2WIOLDGJSTSOBYGFRDOMRZGI/",
+          "source": "조선일보"
+        }
+      ]
+    },
+    {
+      "keyword": "연합뉴스",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-17T14:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIvPWo0i95FTtXB29CRestA_KPwDC0sDoX_AJq17_qazGKFWRmWv8MmqWIKao",
+      "category": "경제",
+      "news": [
+        {
+          "title": "마이크론이 이끈 반등, 뉴욕증시 3대 지수 일제히 상승",
+          "url": "https://story.pay.naver.com/content/4238_2_C1",
+          "source": "네이버페이 머니스토리"
+        },
+        {
+          "title": "애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산",
+          "url": "https://zdnet.co.kr/view/?no=20261217074948",
+          "source": "지디넷코리아"
+        },
+        {
+          "title": "뉴욕증시, 기술주 강세에 상승 출발",
+          "url": "https://www.yna.co.kr/view/AKR20261218000600009",
+          "source": "연합뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "마이크론 실적발표",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-17T14:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt3xKwtlP4yvrrbFWFAJQeziGG6umyuH8V7TAzmyvfGAgpbK4IwB8Y1-xGylk",
+      "category": "경제",
+      "news": [
+        {
+          "title": "마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=852619",
+          "source": "제민일보"
+        },
+        {
+          "title": "마이크론, 모더나, 머크, 엔비디아,",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04828166645679504",
+          "source": "마켓인"
+        },
+        {
+          "title": "마이크론 D-1, 먼저 볼 숫자는 다음 분기 674억 달러… 시나리오 세 칸과 하이닉스 반응 12번",
+          "url": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/261216190902124jz",
+          "source": "네이버 프리미엄콘텐츠"
+        }
+      ]
+    },
+    {
+      "keyword": "연구",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-17T14:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTe9LCnTtYOB9_whsK8wueciGnh53MZdd6xaqq_WM5lCL-LzSqvWLvGV5Eg1bo",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "'누리호 4차 발사 성공' 등 국가 연구성과 100선 발표",
+          "url": "https://www.yna.co.kr/view/AKR20261217093800017",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "ETRI, '국가연구개발 우수 성과' 8년 연속 최다 선정",
+          "url": "https://stock.mk.co.kr/news/view/1219332",
+          "source": "매일경제 마켓"
+        },
+        {
+          "title": "누리호 쏘고 AI로 유전자 교정…대한민국 과학기술 100대 성과는",
+          "url": "https://www.ddaily.co.kr/page/view/2026121710393567306",
+          "source": "디지털데일리"
+        }
+      ]
+    },
+    {
+      "keyword": "편의점",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-17T14:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVBkotxsER_W82s_bR_ZcnSPQRO7tig1VtIidWFZ2e2jSAV0iiWT-1NXash1U",
+      "category": "생활·날씨",
+      "news": [
+        {
+          "title": "[2026결산] \"한국인 일상을 산다\"…방한객 2천만명이 다시 쓴 유통 지도",
+          "url": "https://www.yna.co.kr/view/AKR20261214047700030",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "외국인 ‘뚱바’ 열풍에 얼음컵까지 불티… CU 매출 50% 껑충",
+          "url": "https://biz.chosun.com/distribution/channel/2026/12/17/AUW4GH2FKBD2FBIKLXVUI5YFOE/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "“또 왔어요”…‘부산앓이’ 성지 올영 남포타운 가보니 [쇼핑이 관광이 된 나라③]",
+          "url": "https://www.etoday.co.kr/news/view/2658042",
+          "source": "이투데이"
+        }
+      ]
+    },
+    {
+      "keyword": "노무현",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-17T13:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPDwzwXKONFOUdhbPYnsDpEF89sP1WgUwbp7nFNZfHjHAZYigo4C-Hu_meDWM",
+      "category": "기타",
+      "news": [
+        {
+          "title": "\"노무현이 옳았다, 원칙 버린 우리가 바보\"…2007년 탈당한 '정동영의 고백'",
+          "url": "https://www.newstomato.com/ReadNews.aspx?no=1324552",
+          "source": "뉴스토마토"
+        },
+        {
+          "title": "천주교정의평화연대,\"노무현 계승은 오늘의 책임으로 입증해야\"",
+          "url": "http://www.todaysn.com/458319",
+          "source": "뉴스팟"
+        },
+        {
+          "title": "【白雲漫評】 칼을 들기 전에 거울부터 보라",
+          "url": "https://www.c1news.kr/news/articleView.html?idxno=205991",
+          "source": "씨원뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "스팀 겨울할인",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-17T15:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkL0zPCFGl_ctsdCdjIJ4Enkh6quyFICr7D7bWQySd0eITtKQb2FD3S0d-KeU",
+      "category": "생활·날씨",
+      "news": [
+        {
+          "title": "'정령의 기사단' 80% 할인, CFK 겨울 프로모션 시작",
+          "url": "https://www.thisisgame.com/articles/434380",
+          "source": "디스이즈게임"
+        },
+        {
+          "title": "연말연시 불태울 게임 찾자, 스팀 겨울 할인 18일 시작",
+          "url": "https://www.gamemeca.com/view.php?gid=1785621",
+          "source": "게임메카"
+        },
+        {
+          "title": "CFK 스팀·닌텐도 스위치 겨울 할인 프로모션 진행, 최대 80% 할인",
+          "url": "http://www.gamefocus.co.kr/detail.php?number=181341",
+          "source": "게임포커스"
         }
       ]
     }
