@@ -1,255 +1,267 @@
 {
-  "updatedAt": "2026-12-16T23:21:45.354Z",
+  "updatedAt": "2026-12-17T05:07:47.798Z",
   "summary": [
     {
       "category": "기타",
       "count": 6
     },
     {
-      "category": "IT·과학",
-      "count": 2
+      "category": "경제",
+      "count": 3
     },
     {
       "category": "스포츠",
-      "count": 1
-    },
-    {
-      "category": "정치·사회",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "비야 디",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-16T22:00:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiAaC1f8YSDjTtwVtZ95bVxsFpbJoih4mAEvCi8E3wQrCr99rw2I1GSDkVBfs",
+      "keyword": "부부",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "startedAt": "2026-12-17T03:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRICM2LwYyjIoObvbT9KeuM5Fd8lyZhUVe9lPPvq9jNq_agLenOtFnA-JnIIM",
       "category": "기타",
       "news": [
         {
-          "title": "美의회 中자동차 빗장에 비야디 공장 기로…\"1천명 고용 어쩌나\"",
-          "url": "https://www.yna.co.kr/view/AKR20261215146700009",
-          "source": "연합뉴스"
+          "title": "아내 폭행 부인하더니…\"여자 때리는 쓰레기 아냐, 멱살은 잡았다\"",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121709451783420",
+          "source": "머니투데이"
         },
         {
-          "title": "中 빗장 강화하는 美·EU…추격 시간 확보한 K-車·배터리 - 경제 | 기사",
-          "url": "https://news.tf.co.kr/read/economy/2401438.htm",
-          "source": "더팩트"
+          "title": "폭행 부인하던 남편, 결국 멱살 잡은 사실 인정 (이혼숙려캠프)",
+          "url": "https://sports.donga.com/ent/article/all/20261217/135215897/1",
+          "source": "스포츠동아"
         },
         {
-          "title": "[중국 특징주] \"중국차 금지법\" 미 하원 통과…BYD 버스 공장 '불똥'",
-          "url": "https://www.newspim.com/news/view/20261215000694",
-          "source": "뉴스핌"
+          "title": "‘기억부부’ 남편 “아내 멱살은 잡았지만, 때릴 정도는 아냐” (이숙캠)",
+          "url": "https://sports.khan.co.kr/article/202612171015003",
+          "source": "스포츠경향"
         }
       ]
     },
     {
-      "keyword": "weather",
+      "keyword": "듄: 파트 3",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-16T21:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQyqJujOb-G0WJKdAQvlIAdBcj_MzUzrbQJm4kGJ041zOZ5pQxiTKu64TV9No",
+      "startedAt": "2026-12-17T02:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRl4ruSkR54LQu-geMOkskfThhy66NU_k_7sffwZxPA_dtfJHqdcvD_lL5Mql0",
       "category": "기타",
       "news": [
         {
-          "title": "AccuWeather Alert for more snow moving into Chicago area overnight",
-          "url": "https://abc7chicago.com/videoClip/20169700/",
-          "source": "ABC7 Chicago"
+          "title": "[단독]‘어벤져스’ 관객 차별 논란…“쿠키 영상 보려면 웃돈내라?”",
+          "url": "https://www.munhwa.com/article/11639346",
+          "source": "문화일보"
         },
         {
-          "title": "Chicagoans to shiver through the coldest morning in 9 months",
-          "url": "https://www.yahoo.com/news/weather-news/articles/tonight-chilliest-temps-nine-months-015306352.html",
-          "source": "Yahoo"
+          "title": "“멀티버스는 역병”···길 잃은 마블, ‘로다주’에게 다시 운명을 걸다",
+          "url": "https://www.khan.co.kr/article/202612170600091",
+          "source": "경향신문"
         },
         {
-          "title": "MORNING BUZZ:Chicago Zoo shares photos of zebras and lions playing in first snow of season",
-          "url": "https://abcnews4.com/news/local/morning-buzzchicago-zoo-shares-photos-of-zebras-and-lions-playing-in-first-snow-of-season",
-          "source": "WCIV"
+          "title": "'어벤져스:둠스데이' 첫 날 67만명…호불호 너무 심하다",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912312",
+          "source": "뉴시스"
         }
       ]
     },
     {
-      "keyword": "필라델피아 반도체 지수",
+      "keyword": "조진웅",
       "traffic": "1000+",
       "trafficValue": 1000,
-      "startedAt": "2026-12-16T22:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJztmGMXXJd979gIKUCOcZd55zwH5uyxjQK_q2Z4H0oxMAXfEWc96N83inyb0",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "필라델피아 반도체 6% 급등‥국제유가는 3% 안팎 올라",
-          "url": "https://imnews.imbc.com/news/2026/world/article/10001191_36925.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑",
-          "url": "https://www.yna.co.kr/view/AKR20261217010100072",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "마이크론테크놀로지, GE버노바, TSMC",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01423526645679504",
-          "source": "마켓인"
-        }
-      ]
-    },
-    {
-      "keyword": "맥도날드",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-16T21:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc8b77AEqSNLBczahXs_7zXNjNMHM0IkbLVHDCW0rmZOZ511-ocDd3yJpvALg",
+      "startedAt": "2026-12-17T03:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl8K7ztjFdzrHKK3DL0QFiEC76rRiiLjhBTly2cDEbZYB-PL3BA1VUQQ935rU",
       "category": "기타",
       "news": [
         {
-          "title": "[단독]사재기 막는다…맥도날드 ‘치이카와’ 2차 판매 1인당 4개 제한",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02427206645679176&mediaCodeNo=257",
-          "source": "이데일리"
+          "title": "“은퇴한 조진웅이 김혜수·이제훈 제쳤다”…‘두번째 시그널’ 화제성 1위 찍자 벌어진 일",
+          "url": "https://www.twig24.com/news/world/2026/12/16/20261216500167",
+          "source": "TWIG"
         },
         {
-          "title": "\"작고 귀여운 건 우리도 있다\"…먼작귀 열풍에 자체 IP 앞세우는 식품업계",
-          "url": "https://www.newsis.com/view/NISX20261216_0003911589",
-          "source": "뉴시스"
+          "title": "'두번째 시그널' 김혜수, 묵직한 활약에 시청률 6%대 반등",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121608237252872",
+          "source": "머니투데이"
         },
         {
-          "title": "\"이거 나잖아\" 직장인들 푹 빠졌다…현실 버티며 작은 행복 찾는 '치이카와'의 반전",
-          "url": "https://premium.sbs.co.kr/article/DgOlgi5nRx",
-          "source": "스브스프리미엄"
+          "title": "‘소년범 은퇴’ 조진웅 돌아온 ‘두번째 시그널’, 6% 반등했지만…시즌1 최저 시청률도 못 넘었다",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12235523",
+          "source": "매일경제"
         }
       ]
     },
     {
-      "keyword": "변호사",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-16T21:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_Tyw3nX8kGb5iefxC0RjxN0OeXS9g2WESr5AJaZjmahE2QrysNz7FQgGCJh8",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "변호사 없이 AI로 소송 준비…대형 보험사 상대 1심 승소",
-          "url": "https://www.yna.co.kr/view/AKR20261215171600065",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "[이슈 톡톡] 변호사 없이 챗GPT로 소송‥보험사 상대 1심 승소",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001197_37012.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "'큰 가슴 아파 수술했는데'…챗GPT 믿은 남편, 결과는 '깜짝'",
-          "url": "https://www.hankyung.com/article/2026121633747",
-          "source": "한국경제"
-        }
-      ]
-    },
-    {
-      "keyword": "arosa vs atlético",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-16T21:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5UGIV3sWrdN4FY1J1_6A3sBaqFhIoksnDNcWOqFvvaB2iR72p52kbM77yIig",
+      "keyword": "신진서",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-17T03:00:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFdwE8A69QEbai_07LIIe0ocsLKLIh08Lq06lYhPr72qdEgWM1o8m08n_EGxQ",
       "category": "스포츠",
       "news": [
         {
-          "title": "Directo: Arosa 0-4 Atlético de Madrid",
-          "url": "https://www.atleticodemadrid.com/directos/arosa-atletico-de-madrid-15-12-2026-21-00",
-          "source": "Página oficial del Atlético de Madrid"
+          "title": "승률 99%에서 역전패한 신진서 “이기는 것도 중요하지만 ‘작품’ 남기고 싶었다”",
+          "url": "https://www.hankookilbo.com/news/article/A2026121404310005163",
+          "source": "한국일보"
         },
         {
-          "title": "Simeone alinea un once con rotaciones condicionado por las bajas",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/16/simeone-alinea-un-once-con-rotaciones-condicionado-por-las-bajas/",
-          "source": "Infobae"
+          "title": "15년 만에 명인전 2연패한 신진서, 통산 5회 우승에 도전",
+          "url": "https://m.cyberoro.com/news/news_view.oro?div_no=A1&num=533030",
+          "source": "사이버오로"
         },
         {
-          "title": "El Atleti recupera la sonrisa en Copa con un póker de Arnau",
-          "url": "https://www.lasexta.com/noticias/deportes/futbol/atleti-recupera-sonrisa-copa-poker-arnau_202612166b2306e2a7447d0a78c444a2.html",
-          "source": "LaSexta"
+          "title": "“최우수 기사상은 신진서 독무대? 올해는 달라” [서정보 기자의 반집패]",
+          "url": "https://www.donga.com/news/Culture/article/all/20261216/135213363/1",
+          "source": "동아일보"
         }
       ]
     },
     {
-      "keyword": "셀트리온",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-16T22:00:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh3TWTkL9VMmgrXhm3W85zBQP5jxsjTiC9WIVOMN0KiAp6ymQwDC76GrQK7Q",
+      "keyword": "이자",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-17T04:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWG-1usixKbFB9d-5cyUHc0rfyB6pNBKfnJdcO2CJ6diD6NHYgTTt8Eriq344",
+      "category": "경제",
+      "news": [
+        {
+          "title": "오늘(12월 17일) 은행 금리: 1억 VND를 예금하면 3년 후 1410만 VND의 이자를 받습니다.",
+          "url": "https://www.vietnam.vn/ko/lai-suat-ngan-hang-hom-nay-17-12-gui-100-trieu-sau-3-nam-nhan-14-1-trieu-lai",
+          "source": "Vietnam.vn"
+        },
+        {
+          "title": "12월 16일 최신 Agribank, Vietcombank, BIDV 및 VietinBank 금리",
+          "url": "https://ko.laodong.vn/tien-te-dau-tu/lai-suat-agribank-vietcombank-bidv-va-vietinbank-moi-nhat-ngay-1612-1818183.ldo",
+          "source": "Laodong.vn"
+        },
+        {
+          "title": "온라인으로 1억 VND를 36개월 만기, 연 4.7% 이자율로 예치하면 1,410만 VND의 이자를 받으실 수 있습니다.",
+          "url": "https://www.vietnam.vn/ko/gui-tiet-kiem-truc-tuyen-100-trieu-dong-ky-han-36-thang-muc-4-7-nam-nhan-14-1-trieu-dong-lai",
+          "source": "Vietnam.vn"
+        }
+      ]
+    },
+    {
+      "keyword": "lg그룹",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-17T03:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsgtpWTwDhMgSPKD-WbDjj2HznrUclK6xxpInDkPnfJ7V2_-vzL6J3V5fj9i0",
       "category": "기타",
       "news": [
         {
-          "title": "내 몸 공격 항체 잡는다…셀트리온, 자가면역질환 신약개발 박차",
-          "url": "https://www.yna.co.kr/view/AKR20261216126700017",
-          "source": "연합뉴스"
+          "title": "[단독]LG 4개 계열사 임직원 포털 ID 유출…개인정보위 신고",
+          "url": "https://www.donga.com/news/Economy/article/all/20261217/135216214/1",
+          "source": "동아일보"
         },
         {
-          "title": "셀트리온, 미국 AET 학회서 신약 ‘CT-P77/KG006’ 비임상 결과 첫 공개",
-          "url": "https://www.kyeonggi.com/article/20261216580343",
+          "title": "LG, 4개 계열사 임직원 포털 ID 유출 정황…관계기관 신고",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217105946N3K",
+          "source": "연합뉴스TV"
+        },
+        {
+          "title": "해킹에 뒤집어진 LG…LG엔솔은 김앤장·세종, CNS는 광장 선임",
+          "url": "https://www.investchosun.com/site/data/html_dir/2026/12/11/2026121180105.html",
+          "source": "인베스트조선"
+        }
+      ]
+    },
+    {
+      "keyword": "자화전자",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-17T03:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYpkfBuuxGBraE8fuo3D3SPv_UxliElOLwf5NTEspUwXO0Z7_lrKLMou3edYk",
+      "category": "경제",
+      "news": [
+        {
+          "title": "삼기, 휴머노이드 로봇 상체 프레임 6배 규모 추가 수주",
+          "url": "https://stock.mk.co.kr/news/view/1218926",
+          "source": "매일경제 마켓"
+        },
+        {
+          "title": "주가 80% 폭락하더니…하루 만에 17% 급등 '반전' [종목+]",
+          "url": "https://www.hankyung.com/article/2026121755136",
+          "source": "한국경제"
+        },
+        {
+          "title": "교보증권 “자화전자, 글로벌 휴머노이드 3사 공급망 진입 기대…기업가치 재평가 필요”",
+          "url": "http://www.popcornnews.net/news/articleView.html?idxno=144460",
+          "source": "팝콘뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "실종자",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-17T02:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-CGCLMFIb1ach5oJFd6zWXsmjvl-jjy4gjam9vze1hEe372RJD70vO7lJWWw",
+      "category": "기타",
+      "news": [
+        {
+          "title": "네팔, 8월 대홍수 사망 4027명, 실종자 포함 4627명으로 확정",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912713",
+          "source": "뉴시스"
+        },
+        {
+          "title": "네팔 \"8월 대홍수 참사로 4627명 사망·실종 확인\"",
+          "url": "https://www.news1.kr/world/asia-australia/6390024",
+          "source": "뉴스1"
+        },
+        {
+          "title": "[단독] 못 찾은 성인 실종자 63%가 남성…20대는 여자가 더 많아",
+          "url": "https://news.tf.co.kr/read/ptoday/2402065.htm",
+          "source": "더팩트"
+        }
+      ]
+    },
+    {
+      "keyword": "산타",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-17T02:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzHLTOh1aKRGNcNOkFEgFwSOsgUo0c7E5kDPh-r-OdSuFV5WrA6BOKNf2vMYo",
+      "category": "기타",
+      "news": [
+        {
+          "title": "“산타 없다, 초등3 되면 다 안다…그래도 성탄 선물은 초등6까지 유효”",
+          "url": "https://www.donga.com/news/Society/article/all/20261217/135216794/1",
+          "source": "동아일보"
+        },
+        {
+          "title": "학부모 10명 중 7명 \"산타클로스 비밀 해제는 초등 3학년\"",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217091722GRs",
+          "source": "연합뉴스TV"
+        },
+        {
+          "title": "“엄마, 산타 없는 거 다 알아”…친구들이 다 알려준다, 언제?",
+          "url": "https://www.kyeonggi.com/article/20261217580032",
           "source": "경기일보"
-        },
-        {
-          "title": "셀트리온, 자가면역 신약 ‘CT-P77’ 비임상 결과 美 학회서 첫 공개",
-          "url": "https://pharm.edaily.co.kr/News/Read?newsId=01853206645679176",
-          "source": "팜이데일리"
         }
       ]
     },
     {
-      "keyword": "오커스",
+      "keyword": "권도형",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-16T21:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnm7aye9EPo8rYQnsrzG2k2EKNGHCbrhafwVzSgh-aMl7G8nrrARMhi56y0Ms",
-      "category": "정치·사회",
+      "startedAt": "2026-12-17T03:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYm5LwpwywPxWUl02PKxMHmMZrPbT8brHkwykNYJ_Xa2881qVsFDoR8yhQKQ0",
+      "category": "경제",
       "news": [
         {
-          "title": "한국 핵잠수함이 호주에도 호재?…오커스와 협력 가능성 주목",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=04198406645679176&mediaCodeNo=257",
-          "source": "이데일리"
+          "title": "\"권도형, 美 교도소서 스마트폰 사용·투자 활동 의혹\"",
+          "url": "https://www.digitalasset.works/news/articleView.html?idxno=45019",
+          "source": "디지털애셋"
         },
         {
-          "title": "[경인어젠다] 핵잠 도입, 주변국 설득에도 노력해야",
-          "url": "https://www.kyeongin.com/article/1776692",
-          "source": "경인일보"
+          "title": "권도형, 감옥서 뭐하나 봤더니…스마트폰 쥐고 '코딩·투자'",
+          "url": "https://bloomingbit.io/feed/news/126783",
+          "source": "블루밍비트"
         },
         {
-          "title": "핵잠 개발도 안전검사도 국방부가?…핵잠 특별법 ‘셀프 규제’ 우려",
-          "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526463",
-          "source": "일요서울i"
-        }
-      ]
-    },
-    {
-      "keyword": "한화솔루션",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-16T21:40:00.000Z",
-      "picture": "",
-      "category": "기타",
-      "news": []
-    },
-    {
-      "keyword": "คริสตัลพาเลซ พบ ซันเดอร์แลนด์",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-16T21:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS48TzcUEApegwggGfv0aY07hD5ZS9iENAVGiExg9wUPzDujYZt2_VHZlE-aJk",
-      "category": "기타",
-      "news": [
-        {
-          "title": "ดูบอลสด วิเคราะห์บอลคาราบาว คัพ คริสตัล พาเลซ พบ ซันเดอร์แลนด์ 16 ธ.ค.26",
-          "url": "https://www.pptvhd36.com/sport/news/288773",
-          "source": "pptvhd36"
-        },
-        {
-          "title": "วิเคราะห์บอล คริสตัล พาเลซ พบ ซันเดอร์แลนด์ 16 ธ.ค. 69 อีเกิลส์วัดแมวดำแย่งตั๋วตัดเชือก",
-          "url": "https://www.siamsport.co.th/football-international/league-cup/113366/",
-          "source": "Siamsport"
-        },
-        {
-          "title": "รายชื่อผู้เล่น คริสตัล พาเลซ พบ ซันเดอร์แลนด์: 11 ตัวจริง แผนการเล่น & นักเตะบาดเจ็บ",
-          "url": "https://m.dongqiudi.com/th/lineups/54639051",
-          "source": "懂球帝"
+          "title": "권도형 판결문 형량 오기, 법원 15년형 재확인",
+          "url": "https://www.tokenpost.kr/news/policy/456846",
+          "source": "토큰포스트"
         }
       ]
     }
