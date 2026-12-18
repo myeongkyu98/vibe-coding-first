@@ -1,24 +1,16 @@
 {
-  "updatedAt": "2026-12-18T19:34:51.072Z",
+  "updatedAt": "2026-12-18T23:26:24.369Z",
   "summary": [
     {
       "category": "기타",
       "count": 5
     },
     {
-      "category": "경제",
-      "count": 1
-    },
-    {
-      "category": "생활·날씨",
-      "count": 1
-    },
-    {
-      "category": "정치·사회",
-      "count": 1
-    },
-    {
       "category": "스포츠",
+      "count": 3
+    },
+    {
+      "category": "연예",
       "count": 1
     },
     {
@@ -28,231 +20,252 @@
   ],
   "items": [
     {
-      "keyword": "앤트로픽 주가",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-18T15:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTANTerbic2-MQkKNA1EGcnjt8FMNMo5_jlnqt_9SRMTPYXrpi9nIQdus4Uohg",
-      "category": "경제",
-      "news": [
-        {
-          "title": "앤트로픽, 상장 한달만에 나스닥100 입성…JP모건 \"25조원 매수 수요\"",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04523126645679832",
-          "source": "마켓인"
-        },
-        {
-          "title": "앤트로픽, '페이블 넥스트' 루머로 1.7% 상승",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450064",
-          "source": "연합인포맥스"
-        },
-        {
-          "title": "[ETF 특징주] 앤스로픽 나스닥100 편입...QQQ 투자자 '고점 매수'",
-          "url": "https://www.newspim.com/news/view/20261217001188",
-          "source": "뉴스핌"
-        }
-      ]
-    },
-    {
-      "keyword": "아들",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-18T15:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5Y1sQFjxWYTf1KTlOq_Hfz3fJC0VNXhB6ik8U8D7vHPbiIHKPs3WQIDk9O6A",
+      "keyword": "현대 싼타페",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "startedAt": "2026-12-18T21:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVZ_Cme7VX7GFVcXNthu0-nDaU683Rq5D9ExcX72vGpVN72Z3VsExmMDuJcRo",
       "category": "기타",
       "news": [
         {
-          "title": "‘유동근♥전인화’ 아들, 택배 상하차까지…“부모에 손 벌리기 싫어”",
-          "url": "https://www.mk.co.kr/news/hot-issues/12237420",
-          "source": "매일경제"
+          "title": "현대차 싼타페 ‘신차급 변신’… 판매 부진 뚫는다",
+          "url": "https://www.chosun.com/economy/auto/2026/12/17/AGFR4V43PJF27AQQ5AO64U2E4I/",
+          "source": "조선일보"
         },
         {
-          "title": "전인화 아들 유지상 “식당·상하차 알바까지”…부모 이름 숨기고 홀로선 이유",
-          "url": "https://www.donga.com/news/Culture/article/all/20261218/135223802/2",
-          "source": "동아일보"
+          "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+          "url": "https://auto.danawa.com/news/6089464",
+          "source": "다나와 자동차"
         },
         {
-          "title": "전인화, 유동근 반찬 투정 고쳤다 \"3일 동안 요리 파업\"",
-          "url": "https://www.newsis.com/view/NISX20261218_0003914581",
-          "source": "뉴시스"
+          "title": "“너무 못생겼다” 혹평받던 아빠차의 변신…확 바뀐 싼타페 가격은 얼마?",
+          "url": "https://www.sedaily.com/article/20128371",
+          "source": "서울경제"
         }
       ]
     },
     {
-      "keyword": "일본 지진",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-18T13:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqsza0qp1ZzybAVhUNlQ3XZ2JGhtIqqV0qc__bqNjK7SzjsYXUCybd26odwOU",
-      "category": "생활·날씨",
+      "keyword": "하정우",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-18T21:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuilOcz6LJ960hp1M2WhVFjtinvsZBMwKIxraqmh6GOOXBM1N6MnPO93vLa04",
+      "category": "연예",
       "news": [
         {
-          "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
-          "url": "https://www.yna.co.kr/view/AKR20261218176900530",
-          "source": "연합뉴스"
+          "title": "차정원, 하정우와 결혼 후 뒤늦은 인사…\"속상하고 아쉬웠다\"",
+          "url": "https://www.ytn.co.kr/_sn/0117_202612180937342730",
+          "source": "YTN"
         },
         {
-          "title": "日 홋카이도 지진 규모 7.2→7.4 상향…후발지진 주의정보 발령",
-          "url": "https://www.donga.com/news/Inter/article/all/20261218/135229017/1",
-          "source": "동아일보"
+          "title": "[단독] 하정우♥차정원 결혼한 날, 모델 부부 탄생..게바라♥홍보현, 연예계 웨딩데이 (종합)",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GJRDQNLDGY3TGZJQGIZDKN3BGA/",
+          "source": "Chosunbiz"
         },
         {
-          "title": "日 홋카이도 동쪽 해역서 규모 7.2 강진…피해 미확인",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
+          "title": "[센터엔터] 하정우, 결혼식 사진 직접 공개…차정원도 손편지外",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261218132225Kc1",
           "source": "연합뉴스TV"
         }
       ]
     },
     {
-      "keyword": "황인범",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-18T15:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfGui1nJR4-htMegDqvoXqnkRa-T17iqvMHuoTv4wdObtq9iJzXUbxRUizJwA",
-      "category": "기타",
-      "news": [
-        {
-          "title": "[스포츠 영상] 머리로 한번, 오른발로 한번‥황인범 '폭풍 2도움'",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001689_37004.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "황인범, 50일 만의 선발서 2도움…FC포르투 포르투갈컵 8강 이끌었다",
-          "url": "http://www.jemin.com/news/articleView.html?idxno=853050",
-          "source": "제민일보"
-        },
-        {
-          "title": "2도움으로 포르투갈컵 8강 견인…황인범 맹활약",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900150",
-          "source": "SBS 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "김포시",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-18T15:10:00.000Z",
-      "picture": "",
-      "category": "기타",
-      "news": []
-    },
-    {
-      "keyword": "해병대 교육훈련단",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-18T13:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVg0rj0Sb2Khm1e22szjfSk4cyIJ4BnPutsx-_9dqsbCZ_1xbnZahABS7TdWE",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "포항문화재단, 해병대 교육훈련단과 장병 문화예술 향유 맞손",
-          "url": "https://www.kbmaeil.com/article/20261216500492",
-          "source": "경북매일"
-        },
-        {
-          "title": "필리핀 해병, 포항 해병대교육훈련단서 4주간 한국형장갑차 교육",
-          "url": "https://www.news1.kr/local/daegu-gyeongbuk/6391813",
-          "source": "뉴스1"
-        }
-      ]
-    },
-    {
-      "keyword": "이하늬",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-18T13:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrvLSWADXzDcGoNiUGEg57O7A4bMPtHnRMiw_kKWw6MTFqQGffZZ6lAG50TQ8",
-      "category": "기타",
-      "news": [
-        {
-          "title": "이하늬, 둘째 임신 중 D라인 포착…‘천천히 강렬하게’ 촬영 현장 공개",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261217/135222261/1",
-          "source": "동아일보"
-        },
-        {
-          "title": "패티 김·조용필 거친 미8군 무대… K팝 사관학교 였다",
-          "url": "https://www.chosun.com/culture-life/2026/12/15/UYNHA2LTCFHM3IASPI2WDETNUM/",
-          "source": "조선일보"
-        },
-        {
-          "title": "아역 사이…'천천히 강렬하게' 이하늬, 파트1 이끈 존재감[김가영의 View]",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=03450566645679832&mediaCodeNo=257",
-          "source": "이데일리"
-        }
-      ]
-    },
-    {
-      "keyword": "프로시노네 대 라치오",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-18T18:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+      "keyword": "골프",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-18T21:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfCZQ3oD1dcsdduUL3E9nhj0nSLH9nkLTm9l2MWmLJidfnRsP_0WRMUqIGVag",
       "category": "스포츠",
       "news": [
         {
-          "title": "Frosinone vs Lazio: Italian Serie A stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/ckx28z35nzg3t",
-          "source": "BBC"
+          "title": "한미 정상회담 시작…이 대통령 “경제 안보 분야 논의”",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743177",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "Preview: Frosinone vs Lazio - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html",
-          "source": "Sports Mole"
+          "title": "李 \"모든 국가, 자기 국방 책임져야\", 트럼프 \"주한미군 대가 받겠다\"",
+          "url": "https://www.chosun.com/politics/politics_general/2026/12/19/FBYB34JMMBEU5G5QDEFLXQU5BM/",
+          "source": "조선일보"
         },
         {
-          "title": "Frosinone Calcio - Lazio LIVE. Serie A latest updates",
-          "url": "https://www.marca.com/en/soccer/serie-a/frosinone-calcio-lazio/2026/12/18/01_0107_20261218_2037_129-live.html",
-          "source": "MARCA"
+          "title": "李대통령, 한미정상회담서 \"스스로 방어하겠다…오늘도 그 얘기하게 될 것\"",
+          "url": "https://www.mt.co.kr/politics/2026/12/19/2026121907035299637",
+          "source": "머니투데이"
         }
       ]
     },
     {
-      "keyword": "gta",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-18T14:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlo97WteDuf0gfDUzPsL4YShsiHgdtG-pYartScTuavF91_-5x3H7E5fOdm5o",
+      "keyword": "코트",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-18T21:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQywKTlp2E4mtcgAaAiJvMt-1PJJ64DL9bvOT3d6q_V6xE4EDTFWawFfveRwqM",
       "category": "기타",
       "news": [
         {
-          "title": "Your Spoiler-Free Guide to Uncovering All of GTA 6's Weirdest Mysteries",
-          "url": "https://lifehacker.com/entertainment/how-to-uncover-gta-6s-weirdest-paranormal-mysteries",
-          "source": "Lifehacker"
+          "title": "아이젠코트 \"가자 옐로라인 군 철수 안 해\"...22일 트럼프와 회담",
+          "url": "https://www.ytn.co.kr/_ln/0104_202612190449185250",
+          "source": "YTN"
         },
         {
-          "title": "50 Things You Didn’t Know In Grand Theft Auto 6",
-          "url": "https://www.gamespot.com/videos/50-things-you-didnt-know-in-grand-theft-auto-6/",
-          "source": "GameSpot"
+          "title": "이스라엘 “가자 옐로라인서 군 철수 안해”…트럼프 구상과 엇박자",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743106",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "5 Tips For Exploring The Open World Of ‘Grand Theft Auto VI’",
-          "url": "https://newsone.com/6877465/tips-for-exploring-grand-theft-auto-vi/",
-          "source": "NewsOne"
+          "title": "아이젠코트 \"가자 옐로라인서 軍 철수 안 해\"‥트럼프 구상과 엇박자",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10001697_36925.html",
+          "source": "MBC 뉴스"
         }
       ]
     },
     {
-      "keyword": "roblox replay",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-18T14:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc5YiviyQpPpgCMNSR1_QEjrmw1jpYji5nkPpdh75Ndo_ZV09meF7cFL6FVe0",
+      "keyword": "김하성",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-18T21:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6n3kltr6AboFSSIHk7WlM8dwrgInU5in5DeD-jhZnhXaz5SW3tO-I9xOxLHM",
+      "category": "기타",
+      "news": [
+        {
+          "title": "\"걱정된다, 걱정된다\"하면서도…DET전문 기자 또 김하성 분석→\"사실, 3년간 오프시즌마다 '어썸킴'에게 관심보였었다\"",
+          "url": "https://www.sportschosun.com/baseball/2026-12-17/202612170100101300007798",
+          "source": "스포츠조선"
+        },
+        {
+          "title": "그때 66억 쓰지 그랬어…타율 1할1푼6리 김하성 품은 디트로이트, 필라델피아 매체의 뒤늦은 아쉬움 “탁월한 수비력”",
+          "url": "https://www.mt.co.kr/sports/2026/12/13/202612131104773196O",
+          "source": "머니투데이"
+        },
+        {
+          "title": "김하성 어쩌나…디트로이트, ‘3억2500만 달러’ 거물 유격수 시거 영입 시나리오 등장",
+          "url": "https://mhnse.com/news/articleView.html?idxno=1741840",
+          "source": "MHN스포츠"
+        }
+      ]
+    },
+    {
+      "keyword": "개",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-18T22:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHKdZHwMiq4Yk7zkJEV6TF9MDZW_8Y2vTjphBPHSkzSza6SnJlfuI4AAKvBN4",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "50세 이후 나의 삶을 다시 쓰다…72개 문장으로 필사",
+          "url": "https://www.news1.kr/life-culture/book/6390969",
+          "source": "뉴스1"
+        },
+        {
+          "title": "[신간] 쓰다 보니, 내 얘기",
+          "url": "https://web.insight.co.kr/news/586045",
+          "source": "web.insight.co.kr"
+        },
+        {
+          "title": "이정현 역시 해결사…프로농구 소노, 삼성 꺾고 2연패 탈출",
+          "url": "https://www.yna.co.kr/view/AKR20261218174800007",
+          "source": "연합뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "tqqq",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-18T22:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc6OmWMIwFa2NZMeM1980EcNdkRmeeP5s4SIQHt8vx4mJ0C0UvFg7VHNWxdoU",
+      "category": "기타",
+      "news": [
+        {
+          "title": "TQQQ: 3x The Nasdaq, Minus A Lot",
+          "url": "https://seekingalpha.com/article/4978930-tqqq-3x-the-nasdaq-minus-a-lot",
+          "source": "Seeking Alpha"
+        },
+        {
+          "title": "Invesco QQQ ETF Rises 1.05% as Consumer Sentiment Improves and Big Tech Offsets Micron Drop. Here’s Why.",
+          "url": "https://www.tipranks.com/news/invesco-qqq-etf-rises-1-05-as-consumer-sentiment-improves-and-big-tech-offsets-micron-drop-heres-why",
+          "source": "TipRanks"
+        },
+        {
+          "title": "Is the Chip Rally Pausing After a Record Micron (NASDAQ:MU) Quarter, and How Do Invesco QQQ Trust (NASDAQ:QQQ), iShares Semiconductor ETF (NASDAQ:SOXX), Sandisk (NASDAQ:SNDK) and Direxion Daily Semiconductor Bull 3X Shares (NYSEAR",
+          "url": "https://kalkine.com/news/technology/is-the-chip-rally-pausing-after-a-record-micron-nasdaqmu-quarter-and-how-do-invesco-qqq-trust-nasdaqqqq-ishares-semiconductor-etf-nasdaqsoxx-sandisk-nasdaqsndk-and-direxion-daily-semiconductor-bull-3x-shares-nysearcasoxl-fit",
+          "source": "kalkine.com"
+        }
+      ]
+    },
+    {
+      "keyword": "ionq",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-18T22:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzeXnXeFXr7VRS2-ByJVSpmEV6kWb_DOSFaEBNmN8rz2vcAOJyQTJmD_aqnoM",
+      "category": "기타",
+      "news": [
+        {
+          "title": "This Quantum Computing Stock Looks Too Cheap to Ignore",
+          "url": "https://www.fool.com/investing/2026/12/16/this-quantum-computing-stock-looks-too-cheap-to-ignore/",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "BofA Stays Bullish on IonQ (IONQ) and Quantinuum (QNT) Heading into 2027",
+          "url": "https://www.tipranks.com/news/bofa-stays-bullish-on-ionq-ionq-and-quantinuum-qnt-heading-into-2027",
+          "source": "TipRanks"
+        },
+        {
+          "title": "IonQ Ticks 2.63% Higher as Trading Volume Tops 2.4 Million Shares",
+          "url": "https://news.jkn.co.kr/editions/english/post/1177130",
+          "source": "재경일보"
+        }
+      ]
+    },
+    {
+      "keyword": "나스닥 지수",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-18T22:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBlhDV5qAbmQqQZof2aZXk9nudlK2TPw6Nt0agq0N4AQ0eo7iGfj5hNTlHGOo",
       "category": "IT·과학",
       "news": [
         {
-          "title": "The 2026 Roblox Replay: What Players Searched, Wore, and Watched, and What Comes Next",
-          "url": "https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next",
-          "source": "Roblox"
+          "title": "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑",
+          "url": "https://www.yna.co.kr/view/AKR20261219008900072",
+          "source": "연합뉴스"
         },
         {
-          "title": "Roblox plans a global Build AI tool and ad tests for 2027",
-          "url": "https://qz.com/roblox-plans-for-2027-as-the-company-laid-them-out-in-its-year-end",
-          "source": "qz.com"
+          "title": "나스닥 1.9%↑…마이크론 급락에도 모든 업종 상승",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01256246645680160",
+          "source": "마켓인"
         },
         {
-          "title": "Roblox’s 2026 Replay: Brookhaven RP leads playtime, ‘shawarma’ searches hit 56 million",
-          "url": "https://astig.ph/roblox-2026-replay-brookhaven-rp-shawarma-56-million/",
-          "source": "astig.ph"
+          "title": "AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑",
+          "url": "https://story.pay.naver.com/content/4246_2_C1",
+          "source": "네이버페이 머니스토리"
+        }
+      ]
+    },
+    {
+      "keyword": "사직야구장",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-18T22:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1VOJOQkI8AZ8F8uO384Fy90STvq7_dvrF7VcjqeGLA_bdBurZp0UFikQqqN0",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "동래구 사직야구장 재건축 추진협의체, 시민 서명부 국회로 전달",
+          "url": "https://mobile.busan.com/view/bstoday/view.php?code=2026121817024250686",
+          "source": "부산일보"
+        },
+        {
+          "title": "사직야구장 재건축 추진협, 서지영 의원에 7만7106명 서명부 전달",
+          "url": "https://www.news1.kr/local/busan-gyeongnam/6392044",
+          "source": "뉴스1"
+        },
+        {
+          "title": "[부산소식] 사직야구장 재건축 추진 촉구 서명 7만7천여명",
+          "url": "https://www.yna.co.kr/view/AKR20261217072100051",
+          "source": "연합뉴스"
         }
       ]
     }
