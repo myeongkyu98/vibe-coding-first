@@ -1,255 +1,275 @@
 {
-  "updatedAt": "2026-12-18T07:53:00.599Z",
+  "updatedAt": "2026-12-18T14:47:02.502Z",
   "summary": [
     {
-      "category": "기타",
-      "count": 6
+      "category": "IT·과학",
+      "count": 3
     },
     {
-      "category": "정치·사회",
+      "category": "기타",
+      "count": 3
+    },
+    {
+      "category": "연예",
       "count": 2
     },
     {
-      "category": "경제",
+      "category": "스포츠",
       "count": 1
     },
     {
-      "category": "스포츠",
+      "category": "경제",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "류이서",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-18T05:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJ2hmm_O016_4GuQkIM5wIc9SXYFq73OWgWsqe4zhtr-PR0ruRhM3K_B_ro14",
-      "category": "기타",
-      "news": [
-        {
-          "title": "아시아나 고별 비행 보며 \"푸바오 환송회냐\"…통합 대한항공, 시작부터 '삐걱'",
-          "url": "https://www.fnnews.com/news/202612171642425428",
-          "source": "파이낸셜뉴스"
-        },
-        {
-          "title": "[자막뉴스] \"망시가 찐댄인 척? 역겹다\"…대한항공 내부서 '순수 혈통' 논란",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898990",
-          "source": "SBS 뉴스"
-        },
-        {
-          "title": "순간 못 참고 \"박삼구 개XX\" 외치자 박수 나왔다 '몰락의 시작'",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/10001350_36932.html",
-          "source": "MBC 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "괴물 컵",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-18T05:30:00.000Z",
-      "picture": "",
-      "category": "기타",
-      "news": []
-    },
-    {
-      "keyword": "고속도로",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-18T05:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAQoc1T0THIkLPdiurdzf751P5IFICxiHMNWTFygBGCCYo492jBy9hv9yfj54",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "포천·가평 숙원 도로망 5개 사업, 정부 국가건설계획 최종 반영",
-          "url": "https://www.kgnews.co.kr/news/article.html?no=924140",
-          "source": "경기신문"
-        },
-        {
-          "title": "연천군 숙원 ‘양주~연천 고속도로’ 국가계획 반영",
-          "url": "https://www.kyeonggi.com/article/20261218580129",
-          "source": "경기일보"
-        },
-        {
-          "title": "국가간선도로망 7736km→8426km…지방권 중심으로 확대",
-          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978129",
-          "source": "대한민국 정책브리핑"
-        }
-      ]
-    },
-    {
-      "keyword": "허가",
+      "keyword": "시장",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-18T06:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgsct19EKgVj3VezQSjpDmwzrkW22Du5QGVo4G9BPSgwY7WZ78VC8Ct_Y59QQ",
-      "category": "경제",
+      "startedAt": "2026-12-18T12:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTldem40QSOkYllfh6tsXLHLsG4tlTERjfmIfEye7v6FByKIwXO27-fzZecFVI",
+      "category": "IT·과학",
       "news": [
         {
-          "title": "서울 전역·경기 12곳 또 묶였다…토지거래허가구역 6개월 연장",
-          "url": "https://news.jtbc.co.kr/article/NB12333670",
-          "source": "JTBC"
+          "title": "[김병철 기획시선] 이상일 용인특례시장이 그리는 미래도시…반도체·경강선 연장·JTX",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726166",
+          "source": "뉴스타운"
         },
         {
-          "title": "[속보]서울 전역·경기 12곳 토허제 6개월 연장...현행 유지",
-          "url": "https://www.mt.co.kr/estate/2026/12/18/2026121814064653443",
+          "title": "이상일 용인시장, '경강선 연장' 국가철도망 신규사업 반영 재차 촉구",
+          "url": "https://www.etnews.com/20261218000467",
+          "source": "전자신문"
+        },
+        {
+          "title": "이상일 \"경강선 추가검토는 JTX 근거…5년전과 사정 명백히 달라\"",
+          "url": "https://www.etoday.co.kr/news/view/2662889",
+          "source": "이투데이"
+        }
+      ]
+    },
+    {
+      "keyword": "스타필드 하남",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-18T12:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLqgpznmVDY1z5SoTTIuJUIAlAjEjpMHx3oQoMeCpenQZI4W_gp3F6hXvLb-A",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "젠틀몬스터, 스타필드 하남점 리뉴얼 오픈",
+          "url": "https://www.mt.co.kr/living/2026/12/18/2026121822383681368",
           "source": "머니투데이"
         },
         {
-          "title": "'부동산시장 아직 불안' 판단에 정부는 토허구역 연장 카드",
-          "url": "https://www.yna.co.kr/view/AKR20261218122000003",
-          "source": "연합뉴스"
+          "title": "젠틀몬스터, 스타필드 하남점 새 단장…AI 아이웨어 체험 공간 마련",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612182008323414204ead0791_12",
+          "source": "로이슈"
+        },
+        {
+          "title": "[패션브리핑] 젠틀몬스터, 스타필드 하남점에 '인텔리전트 존' 선봬 외",
+          "url": "https://www.seoulfn.com/news/articleView.html?idxno=646202",
+          "source": "서울파이낸스"
         }
       ]
     },
     {
-      "keyword": "대만",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-18T06:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaAjegkoeCD7SiizaZRFgiWIRcDyYqzDhrPraZMSECmOp70aWdC6qhQL3xPEo",
-      "category": "기타",
-      "news": [
-        {
-          "title": "대만, '트럼프, 대만 지도자 지지 안해' 中발표에 \"사실 왜곡\"",
-          "url": "https://www.yna.co.kr/view/AKR20261217097200083",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "中 \"트럼프도 대만 지도부 반대\" 주장에 美 반박…\"부정확한 인용\"",
-          "url": "https://www.mt.co.kr/world/2026/12/18/2026121813540279761",
-          "source": "머니투데이"
-        },
-        {
-          "title": "대만, ‘트럼프 대만 지도자 지지 안해’ 중국 발표에…“또 사실 왜곡”",
-          "url": "https://www.khan.co.kr/article/202612171358001",
-          "source": "경향신문"
-        }
-      ]
-    },
-    {
-      "keyword": "전용기",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-18T06:00:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTey4og_205YP06sx6ElgTV9yH0zo-V0wOqZF2QH5cKIMnsKWEQWY_f6yJ71C4",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "대학생들 “민주당, 조희대 탄핵 기각 시 어떤 정치적 책임 질건지 약속하라”",
-          "url": "https://www.khan.co.kr/article/202612181538001",
-          "source": "경향신문"
-        },
-        {
-          "title": "서울대 로스쿨도 '대법원장 탄핵 규탄'‥\"법학도로서 반대\"",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10001618_36918.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "與 부대변인, 대학가 시국선언에 \"극우 세력에 현혹되지 말아야\"",
-          "url": "https://www.chosun.com/politics/politics_general/2026/12/18/NBA7MN42TJGPTOHSPV2IASAOG4/",
-          "source": "조선일보"
-        }
-      ]
-    },
-    {
-      "keyword": "골프",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-18T06:00:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGdMmQp_hqcoG2txB0KzJWQDP_p4JBX2wzjRz-7WGfInTilaVgg02kUMwK26c",
+      "keyword": "기성용",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-18T12:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiTvpY8f6w25D61ixs0ymzR5pFyTdCJgS7AUYNNcExWpUDHdBva2o0fwyD6w0",
       "category": "스포츠",
       "news": [
         {
-          "title": "분짠, 우승상금 10억원 걸린 골프존 차이나오픈 첫날 선두",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02594486645679832&mediaCodeNo=257",
-          "source": "이데일리"
+          "title": "‘기성용♥’ 한혜진, 축구선수 아내 14년 차인데…“오프사이드도 몰라”",
+          "url": "https://sports.khan.co.kr/article/202612181531003",
+          "source": "스포츠경향"
         },
         {
-          "title": "태국 짜라위 분짠, 골프존 차이나 오픈 첫날 선두…심현우·홍현지 1타 차 추격",
-          "url": "https://www.newspim.com/news/view/20261218000311",
-          "source": "뉴스핌"
+          "title": "한혜진은 14년 마음고생, 야노 시호는 남편 은퇴에 뭉클…스포츠 스타 아내의 무게 [Oh!쎈 이슈]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/18/GQ4DMMRUME3TQNZZGUZDKMBWHA/",
+          "source": "조선일보"
         },
         {
-          "title": "스크린·인조잔디 오가며 남녀 함께 경쟁…우승상금 10억 걸고 ‘시티골프’로 ‘맞짱’",
-          "url": "https://www.sedaily.com/article/20127508",
-          "source": "서울경제"
+          "title": "남편이 축구선수 기성용인데…결혼 14년 차 한혜진 “아직도 축구 몰라”",
+          "url": "https://biz.heraldcorp.com/article/10974158",
+          "source": "헤럴드경제"
         }
       ]
     },
     {
-      "keyword": "강릉아산병원",
+      "keyword": "도박",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-18T06:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIumDjZXSE6Qt0N9ZNOMDTHwMDGmmngC8sHcqceaaL2boTW4NtrxeSIKsyhTE",
+      "startedAt": "2026-12-18T12:00:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXPW4UxrEK9w2No-OMl9D8eyWijQH0qWMF0m5J7cLtCK0h-2Vxk2p-0aPoAFk",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "“AI가 도박 부추겨 빚더미…해결책 묻자 극단선택 조언” 유족 소송",
+          "url": "https://www.donga.com/news/Inter/article/all/20261218/135225527/2",
+          "source": "동아일보"
+        },
+        {
+          "title": "\"AI 챗봇 '그록'이 도박 부추겨\"‥이용자 사망에 머스크 피소",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10001503_36925.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "’그록’ 조언받아 도박에 빠진 배관공의 비극…유족, 머스크에 손배소",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218112707yjd",
+          "source": "연합뉴스TV"
+        }
+      ]
+    },
+    {
+      "keyword": "스테파니",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-18T12:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZgaYYTTMfYmlgl537jlA-i5c7_j0_alPHJoRndiNtbZLH3a2-AE9EegL7Dcg",
       "category": "기타",
       "news": [
         {
-          "title": "강원 상급종합병원 소요 병상 감축 추진…\"철회하라\" 반발 확산",
-          "url": "https://www.yna.co.kr/view/AKR20261218062700062",
+          "title": "\"엄마와 4살차\"...스테파니 '23세 연상' 남친 공개",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121811180374506",
+          "source": "머니투데이"
+        },
+        {
+          "title": "애정 이상 無…스테파니, 23세 연상 ♥브래디 앤더슨 최초 공개 (미우새)",
+          "url": "https://sports.donga.com/ent/article/all/20261218/135224844/1",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "스테파니, ♥23세 연상 美 남친과 한국 데이트…거침없는 스킨십에 깜짝 (미우새)",
+          "url": "https://biz.chosun.com/entertainment/tv/2026/12/18/MU4TOMTBMMYTQNRSHEYDAZRUG4/",
+          "source": "Chosunbiz"
+        }
+      ]
+    },
+    {
+      "keyword": "베스티",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-18T12:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq5ev3aUtZ_2e9P2nfmq6S0p-Lo9OYC6uLBVvEsbc8xPInJ849iANx_O9DmiQ",
+      "category": "연예",
+      "news": [
+        {
+          "title": "베스티, 역주행 돌풍에 13년 만에 TV 음악 방송 첫 1위",
+          "url": "https://www.yna.co.kr/view/AKR20261218174600005",
           "source": "연합뉴스"
         },
         {
-          "title": "\"강릉아산병원 상급종합병원 탈락 위기\"…강릉시의회, 병상 감축 반발",
-          "url": "https://www.news1.kr/local/kangwon/6391599",
-          "source": "뉴스1"
+          "title": "베스티, '가요대축제'서 '연애의 조건' 무대…같은 날 '뮤직뱅크' 1위까지",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=852975",
+          "source": "제민일보"
         },
         {
-          "title": "아주대·가천대·인하대, ‘빅5’보다 높은 평가… 상급종합병원 판도 바뀌나",
-          "url": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801313.html",
-          "source": "헬스조선"
+          "title": "카리나도 빠진 ‘뚜뚜루’…13년 전 걸그룹 ‘기적의 역주행’",
+          "url": "https://biz.heraldcorp.com/article/10973926",
+          "source": "헤럴드경제"
         }
       ]
     },
     {
-      "keyword": "경기도교육청",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-18T06:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2wsZdXzfqQfAwTBJCKpgzGfyLU6OaqrjCqTtp_BZDGHjIo1aAF3cVK2kd7x0",
-      "category": "기타",
-      "news": [
-        {
-          "title": "안민석 교육감, 남이섬과 손잡고 생태·문화예술 체험학습 확대",
-          "url": "https://www.ajunews.com/view/20261218155138303",
-          "source": "아주경제"
-        },
-        {
-          "title": "경기도교육청, 남이섬과 현장체험학습 활성화 업무협약",
-          "url": "https://news.tf.co.kr/read/national/2403059.htm",
-          "source": "더팩트"
-        },
-        {
-          "title": "경기도교육청, 남이섬과 협력해 학생 체험 중심 교육 강화",
-          "url": "https://www.ghottimenews.com/news/article.html?no=463980",
-          "source": "경기핫타임뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "이화여대",
+      "keyword": "경상북도",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-18T05:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXxDYIwDThy9c42yZJtJxt33O8gJrjBf5a1u9hPQSNW8bKBOY3R83I39tmhp8",
-      "category": "기타",
+      "startedAt": "2026-12-18T13:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjCUuoC151G4i-et2iLUMixe60QH-ew2QWxwLYndH5VJIRCkWb-ubThbbfsj4",
+      "category": "경제",
       "news": [
         {
-          "title": "이화여대 오세은 교수팀, 사이버보안 학술대회 우수논문상 수상",
-          "url": "https://www.newsis.com/view/NISX20261218_0003914562",
+          "title": "경북도, 올해 투자유치 13조원 달성…7개사 시상",
+          "url": "https://www.newsis.com/view/NISX20261218_0003914236",
           "source": "뉴시스"
         },
         {
-          "title": "최재천 이화여대 명예교수, 경기도 인권아카데미서 ‘양심·다양성·공정’ 강연",
-          "url": "https://www.lecturernews.com/news/articleView.html?idxno=215608",
-          "source": "한국강사신문"
+          "title": "[패트롤]경북도-박순범 경북도의회 부의장-경북공무원노조-경북교육청",
+          "url": "https://m.ekn.kr/view.php?key=20261218025215213",
+          "source": "에너지경제신문"
         },
         {
-          "title": "최재천의 희망수업",
-          "url": "https://brunch.co.kr/@8aadaac8bb0b4bc/744",
-          "source": "브런치"
+          "title": "경북도, 올해 12조9656억 투자유치…'경북형 투자 플랫폼' 실행력 증명",
+          "url": "https://www.mt.co.kr/policy/2026/12/18/2026121810303611253",
+          "source": "머니투데이"
+        }
+      ]
+    },
+    {
+      "keyword": "보그",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-18T13:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_e98w3q_ENvY7wEBhTI0oWO6-03XlsENA5mPt3mEiZc5tARhoE-S-Oo8S1Wg",
+      "category": "기타",
+      "news": [
+        {
+          "title": "비 오는 겨울 날 청바지에 '이 신발'도 괜찮아요!",
+          "url": "https://www.vogue.co.kr/2026/12/18/%EC%A0%9C%EB%8B%88%ED%8D%BC-%EB%A1%9C%EB%A0%8C%EC%8A%A4%EA%B0%80-%EB%B9%84-%EC%98%A4%EB%8A%94-%EB%82%A0-%EC%B2%AD%EB%B0%94%EC%A7%80%EC%97%90-%EC%8B%A0%EC%9D%80-%EC%9D%98%EC%99%B8%EC%9D%98-%EC%8B%A0/",
+          "source": "Vogue korea"
+        },
+        {
+          "title": "10년 뒤에도 멋있을 코트를 찾고 있다면",
+          "url": "https://www.wkorea.com/2026/12/13/%EC%9C%A0%ED%96%89%ED%95%98%EB%8A%94-%EC%BD%94%ED%8A%B8%EB%8A%94-%EB%A7%8E%EC%A7%80%EB%A7%8C-%EA%B2%B0%EA%B5%AD-%EC%9D%B4-%EC%BD%94%ED%8A%B8%EB%A5%BC-%EC%B0%BE%EA%B2%8C-%EB%90%98%EB%8D%94%EA%B5%B0/",
+          "source": "W Korea"
+        },
+        {
+          "title": "롱 코트 입는 날엔 ‘이 청바지’가 예쁩니다",
+          "url": "https://www.vogue.co.kr/2026/12/18/%EB%A1%B1-%EC%BD%94%ED%8A%B8-%EC%9E%85%EB%8A%94-%EB%82%A0%EC%97%94-%EC%9D%B4-%EC%B2%AD%EB%B0%94%EC%A7%80%EA%B0%80-%EC%98%88%EC%81%A9%EB%8B%88%EB%8B%A4/",
+          "source": "Vogue korea"
+        }
+      ]
+    },
+    {
+      "keyword": "나영희",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-18T13:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA6QjVb3JumEtECeBVAuIWOPk5q1-C3br7DCY9ipGO8uKHaXoTDLm0feREE88",
+      "category": "연예",
+      "news": [
+        {
+          "title": "상주 모습까지 SNS에…한지일, 나영희 모친상 빈소 공개 사과",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217103058xvW",
+          "source": "연합뉴스TV"
+        },
+        {
+          "title": "\"이걸 왜 올리나\"…나영희 빈소 사진 공개한 선배 배우에 '눈살'",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121706462323341",
+          "source": "머니투데이"
+        },
+        {
+          "title": "한지일, 나영희 모친 빈소 사진 공개에 시끌",
+          "url": "https://www.hankookilbo.com/news/article/A2026121708040003884",
+          "source": "한국일보"
+        }
+      ]
+    },
+    {
+      "keyword": "포항시",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-18T12:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBRnZLNzTZ0xSTurMTZ4QuuwecbC7uD5SnqEXX38ES4RNdaMyaQvE4vReT9dY",
+      "category": "기타",
+      "news": [
+        {
+          "title": "포항 도시 숲 '온실가스 96t 흡수'…지자체 중 최다",
+          "url": "https://www.newsis.com/view/NISX20261218_0003915500",
+          "source": "뉴시스"
+        },
+        {
+          "title": "포항 도시숲 7곳, 탄소배출권 외부사업 승인… 전국 지자체 최다",
+          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318080",
+          "source": "스트레이트뉴스"
+        },
+        {
+          "title": "포항시 도시숲 7곳 온실가스 30년간 2880톤 줄여…탄소중립 도시 박차",
+          "url": "https://www.etoday.co.kr/news/view/2662900",
+          "source": "이투데이"
         }
       ]
     }
