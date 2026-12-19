@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:43:48.237Z",
+  "updatedAt": "2026-12-19T19:37:05.663Z",
   "summary": [
     {
       "category": "스포츠",
@@ -7,172 +7,214 @@
     },
     {
       "category": "기타",
-      "count": 3
-    },
-    {
-      "category": "생활·날씨",
-      "count": 1
-    },
-    {
-      "category": "연예",
-      "count": 1
+      "count": 5
     }
   ],
   "items": [
     {
-      "keyword": "맨 시티 대 헐 시티",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-19T14:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAwoF2tqSSW_P0cs8axxdhJ5MGu4uAG-UHweXWC-7Y-rMyBDicl7n4FLJJ_6k",
+      "keyword": "리버풀 대 토트넘",
+      "traffic": "20000+",
+      "trafficValue": 20000,
+      "startedAt": "2026-12-19T16:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjX49qBIJQJYWi6Eobp-ACFjUKIrJv9ZImDM_lMFTx9EaW6dOAgs5OrgPsWuk",
       "category": "스포츠",
       "news": [
         {
-          "title": "Premier League: Man City host Hull plus two more matches - after Newcastle thrash Brentford",
-          "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
-          "source": "BBC"
+          "title": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853358",
+          "source": "제민일보"
         },
         {
-          "title": "Manchester City vs Hull Confirmed Lineups",
-          "url": "https://www.whoscored.com/news/P84SPDGfnU6pSOw3GlxZCg/show/cng112-20261219-manchester-city-vs-hull-confirmed-lineup-1797688285",
-          "source": "WhoScored.com"
+          "title": "“맨유는 매우 위험한 상대다” 아스널 아르테타, 방심은 없다...“작년에도 비슷하게 캐릭한테 졌잖아”",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102513",
+          "source": "포포투"
         },
         {
-          "title": "Licensable picture: UK: Premier League: Manchester City v Hull City",
-          "url": "https://www.reutersconnect.com/item/uk-premier-league-manchester-city-v-hull-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDMFJTWlI",
-          "source": "Reuters Connect"
-        }
-      ]
-    },
-    {
-      "keyword": "아옳이",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-19T13:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpVOmwFsOQU_xgrXLld_GR5j_cWLgff7ihN60e7EbNOn-AEOfgKC2OOThFihM",
-      "category": "생활·날씨",
-      "news": [
-        {
-          "title": "아옳이, 백화점 브랜드 90% 할인 내걸었다가 ‘역풍’…“본인들도 안 입을 옷 팔지 마세요”",
-          "url": "https://sports.khan.co.kr/article/202612191351003",
-          "source": "스포츠경향"
-        },
-        {
-          "title": "아옳이, 의류 택갈이 의혹·가격 품질 논란에 입 열었다 \"나도 너무 당혹\" [스타이슈]",
-          "url": "https://www.starnewskorea.com/star/2026/12/19/2026121923212825926",
-          "source": "스타뉴스"
-        },
-        {
-          "title": "`아옳이♥` 한의사 김형배, 수영장 복근+대흉근 사진 공개 후 근황",
-          "url": "https://mydaily.co.kr/page/view/2026121515383373024",
-          "source": "마이데일리"
+          "title": "손흥민이 골 넣어준 그날 딱 한 번 이겼다… ‘꼴찌 추락 위기’ 포체티노 맨유 감독, 하필 악몽의 에미레이츠 원정",
+          "url": "https://www.besteleven.com/news/articleView.html?idxno=314990",
+          "source": "베스트일레븐"
         }
       ]
     },
     {
       "keyword": "이영애",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-19T14:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNYI5Esq8jVfjEGZoTPLowFRfgaHln0ob9hem9lIp0uvL3d4nep1ahvDqD2s",
+      "category": "기타",
+      "news": [
+        {
+          "title": "55세 이영애, 미니스커트 입고 각선미 과시…미모도 몸매도 여신",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261219/135229849/1",
+          "source": "동아일보"
+        },
+        {
+          "title": "55세 이영애, 가죽 미니스커트로 뽐낸 각선미…조깅 통한 관리도 주목",
+          "url": "https://www.newsis.com/view/NISX20261219_0003915881",
+          "source": "뉴시스"
+        },
+        {
+          "title": "이영애, 55세 안 믿기는 초미니 '영애씨'…'산소 같은 여자'의 반전",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GY4WEZRVGZTGIOJTGVRGCYZVHE/",
+          "source": "Chosunbiz"
+        }
+      ]
+    },
+    {
+      "keyword": "리즈 유나이티드 대 풀럼",
       "traffic": "1000+",
       "trafficValue": 1000,
       "startedAt": "2026-12-19T14:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTB8_29nxSGUQf1qQ1jkjNxIaMjd-Si5lQAjBMwWnfL2WpxR_Qk1boMca0tr4",
-      "category": "연예",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuczZsvKRhWNs4htHzsSwiOLEZkjkMEGCUjvReLzvT4VvxY5_QSs0cqyePhVw",
+      "category": "스포츠",
       "news": [
         {
-          "title": "구찌, 배우 이영애 브랜드 앰버서더로 선정",
-          "url": "https://www.yna.co.kr/view/AKR20261218164000030",
-          "source": "연합뉴스"
+          "title": "리즈 vs 풀럼 예측: 상위권 경쟁의 뜨거운 승부",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau",
+          "source": "Vietnam.vn"
         },
         {
-          "title": "구찌, ‘한류 아이콘’ 이영애 앰버서더 발탁",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=04201686645679832&mediaCodeNo=257",
-          "source": "이데일리"
+          "title": "레알 마드리드 망치더니…프리미어리그서도 맨유급 강등권, 부임 5개월 만에 ‘경질 직전’",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102501",
+          "source": "포포투"
         },
         {
-          "title": "이영애, 구찌 새 앰버서더 선정 “무척 설렌다”",
-          "url": "https://sports.donga.com/ent/article/all/20261218/135227965/1",
-          "source": "스포츠동아"
+          "title": "리즈 유나이티드, 풀럼 3-0 완파…홈 강세 이어가",
+          "url": "https://news.jkn.co.kr/post/1179496",
+          "source": "재경일보"
         }
       ]
     },
     {
       "keyword": "노리치 시티 대 울브스",
-      "traffic": "500+",
-      "trafficValue": 500,
+      "traffic": "1000+",
+      "trafficValue": 1000,
       "startedAt": "2026-12-19T14:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1DjQCVpnnIH4YoVyYB3hoIBgZNDnFMsITKKgxaQ4Ldbo7Ze06F2lMx2EgdZQ",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Norwich City v Wolverhampton Wanderers: Championship stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c6kgrxrx5y4pt",
-          "source": "BBC"
-        },
-        {
-          "title": "Norwich vs. Wolves Lineups, Live Streaming, How & Where to Watch EFL Championship on TV",
-          "url": "https://athlonsports.com/soccer/norwich-vs-wolves-lineups-live-streaming-how-where-watch-efl-championship",
-          "source": "Athlon Sports"
-        },
-        {
-          "title": "Djiga | 'We have to make a difference in this game' | Men's First-Team | Latest News",
-          "url": "https://www.wolves.co.uk/news/mens-first-team/20261218-djiga-we-have-to-make-a-difference-in-this-game/",
-          "source": "Wolverhampton Wanderers FC"
-        }
-      ]
-    },
-    {
-      "keyword": "아우크스부르크 대 파더보른",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-19T14:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Augsburg vs Paderborn: German Bundesliga stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cqy4jzjz3xrmt",
-          "source": "BBC"
-        },
-        {
-          "title": "Preview: Augsburg vs SC Paderborn - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/augsburg/preview/augsburg-vs-sc-paderborn-prediction-team-news-lineups_611420.html",
-          "source": "Sports Mole"
-        },
-        {
-          "title": "Augsburg-Paderborn, Saturday: Augsburg arrive with two absentees",
-          "url": "https://www.tufutbolero.com/en/news/augsburg-paderborn-saturday-augsburg-arrive-with-two-2a6740",
-          "source": "Tu Futbolero"
-        }
-      ]
-    },
-    {
-      "keyword": "국가교육위원회",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-19T13:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6wilmcRc_SObQcAMQbgqsIIWDZa5zd92av7r_mquUm7RK5Wh3RRuakbCzN88",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoCTsdNF2Di5z4LPvEV8aRB8792Sxo-ID01Is-fJ_32rl97oZZJUu085jJtqY",
       "category": "기타",
       "news": [
         {
-          "title": "국교위 '교원 정치기본권 제외'에 13개 단체 \"'입틀막' 교육은 허구\"",
-          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295576",
-          "source": "OhmyNews"
+          "title": "Garry reacts after Norwich beat Wolves",
+          "url": "https://www.bbc.com/sport/football/articles/cw33g322418ko?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+          "source": "BBC"
         },
         {
-          "title": "국교위, 국가교육발전계획 시안서 '한자 병기' 배제 가닥",
-          "url": "https://www.yna.co.kr/view/AKR20261217178500530",
-          "source": "연합뉴스"
+          "title": "Norwich 3-1 Wolves: Canaries hit back for victory despite finishing with nine men",
+          "url": "https://www.skysports.com/football/news/13624056/norwich-3-1-wolves-canaries-hit-back-for-victory-despite-finishing-with-nine-men",
+          "source": "Sky Sports"
         },
         {
-          "title": "사교육 논란 의식했나… 초등 교과서에 한자 병기 안 한다",
-          "url": "https://www.hankookilbo.com/news/article/A2026121713370002836",
-          "source": "한국일보"
+          "title": "Nine-man Norwich show solidarity with Clement to shock Wolves",
+          "url": "https://sports.yahoo.com/general/articles/nine-man-norwich-show-solidarity-173053389.html",
+          "source": "Yahoo Sports"
+        }
+      ]
+    },
+    {
+      "keyword": "ลิเวอร์พูล พบ สเปอร์ส",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-19T18:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_kLx5wxA9GLVb5GudABGkboc3ZQ9M015SeCn5ofA_m95d5of-MCAfniQXKSQ",
+      "category": "기타",
+      "news": [
+        {
+          "title": "การทำนายผลการแข่งขันระหว่างลิเวอร์พูลกับท็อตแนม: คำสาป 15 ปีที่แอนฟิลด์",
+          "url": "https://www.vietnam.vn/th/nhan-dinh-liverpool-vs-tottenham-loi-nguyen-15-nam-o-anfield",
+          "source": "Vietnam.vn"
+        },
+        {
+          "title": "ลิงก์ดูบอลสดฟรี ตารางถ่ายทอดสด ฟุตบอลพรีเมียร์ลีกวันนี้ 20 ธ.ค.69",
+          "url": "https://www.thansettakij.com/sport/676224",
+          "source": "thansettakij"
+        },
+        {
+          "title": "\"เต้ยเป๋าตุง\" ฟันธง (19 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
+          "url": "https://siamrath.co.th/sports/342702",
+          "source": "สยามรัฐ"
+        }
+      ]
+    },
+    {
+      "keyword": "liverpool vs spurs",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-19T17:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtALUbNj9qAg7jvr3af9lMqj_JCE0WkGsPgpR1N09fc4N-rvXCtNmvOw7TP1s",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Liverpool v Tottenham LIVE: Match stats, score updates & live text commentary from the Premier League",
+          "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
+          "source": "BBC"
+        },
+        {
+          "title": "Alan Shearer and Chris Sutton agree on Liverpool vs Tottenham prediction",
+          "url": "https://www.liverpool.com/liverpool-fc-news/features/shearer-sutton-liverpool-tottenham-prediction-35078126",
+          "source": "Liverpool.com"
+        },
+        {
+          "title": "Liverpool 1-1 Tottenham: Gakpo and Maddison at Anfield",
+          "url": "https://karlobag.eu/en/sports/liverpool-and-tottenham-share-the-points-at-anfield-after-goals-from-cody-gakpo-ss7u0/",
+          "source": "KarloBag.eu"
+        }
+      ]
+    },
+    {
+      "keyword": "레버쿠젠 대 아인트라흐트",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-19T15:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3Ojk4dMnKdo2yoH1lhRoCFFaOazU-Xdnts-7lbrwyEFbePKD2fYz1B_YcaMc",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "European football: Afonso Moreira double sends Leverkusen top and puts pressure on Dortmund",
+          "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Bayer Leverkusen moves atop the Bundesliga",
+          "url": "https://www.wral.com/news/ap/ceaf1-bayer-leverkusen-moves-atop-the-bundesliga/",
+          "source": "WRAL"
+        },
+        {
+          "title": "Preview: Bayer Leverkusen vs Eintracht Frankfurt - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html",
+          "source": "Sports Mole"
+        }
+      ]
+    },
+    {
+      "keyword": "남현희",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-19T14:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQps6KC1G5vISMKZ7wAqec6wGvdN2grhhDSYrXt-prcSGkbMlEiUJVUamlp8Q4",
+      "category": "기타",
+      "news": [
+        {
+          "title": "'징역 13년' 전청조, 남현희 향해 \"몰랐을까요?\"…체포 순간 재조명",
+          "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/17/2026121790205.html",
+          "source": "TV조선뉴스"
+        },
+        {
+          "title": "아버지는 수백억 자산가, 딸은 재벌 혼외자...판박이 사기극 [이슈톺]",
+          "url": "https://www.ytn.co.kr/_ln/0134_202612181441564590",
+          "source": "YTN"
+        },
+        {
+          "title": "\"현, 한 번만\"·\"나 좀 사기꾼 같은데\"…전청조 발언 재조명",
+          "url": "https://www.hankyung.com/article/202612175382H",
+          "source": "한국경제"
         }
       ]
     },
     {
       "keyword": "엄지성",
-      "traffic": "100+",
-      "trafficValue": 100,
+      "traffic": "200+",
+      "trafficValue": 200,
       "startedAt": "2026-12-19T14:30:00.000Z",
       "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRn082Q8MoZyU-kDGKAXniY7zVd_gr_ZlcN46xZM7vVmWkOXX-TNP-PPqjzRU",
       "category": "스포츠",
@@ -183,89 +225,29 @@
           "source": "연합뉴스"
         },
         {
-          "title": "완전 물오른 엄지성, 연속골 작렬! ‘공격포인트 10개’ 6골 4도움 도달",
-          "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218093",
-          "source": "풋볼리스트"
+          "title": "‘2경기 연속골’ 엄지성, 프레스턴전 선제골…스완지 1-1 무승부",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853365",
+          "source": "제민일보"
         },
         {
-          "title": "펄펄 나는 ‘와카 듀오’…쩔쩔매는 ‘병역 입방아 듀오’",
-          "url": "https://sports.khan.co.kr/article/202612181012006",
-          "source": "스포츠경향"
+          "title": "스완지시티 엄지성 연속골, 시즌 두자릿수 공격P(6골4도움)",
+          "url": "https://www.koreadaily.com/article/20261219074018743",
+          "source": "미주중앙일보"
         }
       ]
     },
     {
-      "keyword": "듄: 파트 3",
+      "keyword": "티비",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-19T14:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTw3f0qRdw4sYc764R4euaaAWTnjjpfO1j6zth2qdyByAAx2K0w7aN7tcWt3lg",
+      "startedAt": "2026-12-19T17:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdvfKeQuzlFQUV9Se5o7HZm-XWKiNJ-UAhOQ_5GfC6-jjhDeAYvVUcmLsyNpw",
       "category": "기타",
       "news": [
         {
-          "title": "중국서 ‘듄: 파트 3’ 시사회 취소 잇따라···정식 개봉도 ‘불투명’ 무슨 일?",
-          "url": "https://www.khan.co.kr/article/202612191602001",
-          "source": "경향신문"
-        },
-        {
-          "title": "中서 '듄3' 시사회 돌연 취소…달라이 라마 관련 언급 때문 추정",
-          "url": "https://www.yna.co.kr/view/AKR20261219039800083",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "조용한 ‘듄친자’들? ‘듄3’ 이틀간 18만…피날레에도 전작만 못한 화력",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261218/135223739/1",
-          "source": "동아일보"
-        }
-      ]
-    },
-    {
-      "keyword": "의왕시장",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-19T13:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTniEDSYMjmAMwHESqWuBTFBxnPIy2QB0sNftbnWRWeyLCDu1cJEKYgFX6qEx0",
-      "category": "기타",
-      "news": [
-        {
-          "title": "[예산소식]온 국민 대상 올해 빛낸 10대 예산뉴스 선정 등",
-          "url": "https://www.newsis.com/view/NISX20261218_0003915606",
-          "source": "뉴시스"
-        },
-        {
-          "title": "[용인소식] 22일까지 시정 '올해의 뉴스' 시민 투표",
-          "url": "https://www.yna.co.kr/view/AKR20261217052800061",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "예산군, ‘2026년 10대 뉴스’ 군민이 직접 뽑는다…31일까지 투표",
-          "url": "https://m.anewsa.com/article_sub3.php?number=3230166&type=&mobile=",
-          "source": "아시아뉴스통신"
-        }
-      ]
-    },
-    {
-      "keyword": "เบรนต์ฟอร์ด พบ นิวคาสเซิล",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-19T13:10:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbTgbpxqXovK6214rRgrj4KNEriTmbliCzfSJIhB8i1nJVakr0pvTosH5Vxuc",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "เบรนท์ฟอร์ด vs นิวคาสเซิล – 11 ตัวจริงทางการ | All Football",
-          "url": "https://m.dongqiudi.com/th/live/4558664",
-          "source": "懂球帝"
-        },
-        {
-          "title": "ผลบอลสด เบรนท์ฟอร์ด 10 คน แพ้นิวคาสเซิล ยับคาบ้าน อดขึ้นที่ 2 พรีเมียร์ลีก",
-          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2979199",
-          "source": "Thairath.co.th"
-        },
-        {
-          "title": "นิวคาสเซิล บุกถล่ม เบรนท์ฟอร์ด ที่เหลือ 10 คน คาบ้าน 4-1 รั้งอันดับ 6",
-          "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6019953",
-          "source": "มติชนออนไลน์"
+          "title": "2026년형 가성비 TV 추천: 가격별 최적의 선택지 가이드",
+          "url": "https://news.jkn.co.kr/post/1179324",
+          "source": "재경일보"
         }
       ]
     }
