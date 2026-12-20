@@ -1,279 +1,275 @@
 {
-  "updatedAt": "2026-12-20T01:44:00.714Z",
+  "updatedAt": "2026-12-20T07:44:46.876Z",
   "summary": [
     {
       "category": "스포츠",
-      "count": 5
+      "count": 3
     },
     {
       "category": "정치·사회",
-      "count": 1
-    },
-    {
-      "category": "연예",
-      "count": 1
+      "count": 2
     },
     {
       "category": "기타",
-      "count": 1
-    },
-    {
-      "category": "생활·날씨",
-      "count": 1
+      "count": 2
     },
     {
       "category": "경제",
+      "count": 2
+    },
+    {
+      "category": "생활·날씨",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "키움 히어로즈",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-19T23:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGOgW_DCdiM-xAluRORl29Rn_0-A-GErVHY_H_kgEsL1QuQGFtySTFrySejOM",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "프로야구 키움, FA 외야수 김호령과 4년 총액 55억원에 계약",
-          "url": "https://www.yna.co.kr/view/AKR20261220019300007",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "'44억과 67억 사이' 34세 중견수 기준선은 나왔다…'C등급 매력까지' KIA 잔류? 전격 이적?",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/20/GM2WINZRGAZDCMRYMVSTCN3GGY/",
-          "source": "조선일보"
-        },
-        {
-          "title": "KIA 구애 속 김호령의 추운 겨울…소속팀 언제 찾을까",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261219183452wZA",
-          "source": "연합뉴스TV"
-        }
-      ]
-    },
-    {
-      "keyword": "김예건",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-20T00:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkpa45aeOHjYg67VQ3SWfoVocC0KYArEwDCh0KM9hfPaqz3ijiHdpX62PAUuU",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "'김예건 후반 교체' 즈베즈다, UCL 2-1 역전승…'조규성 선발' 미트윌란 무승부",
-          "url": "https://www.newspim.com/news/view/20261218000183",
-          "source": "뉴스핌"
-        },
-        {
-          "title": "韓 축구 '18세 초신성' 최악의 소식! 김예건 벌써 퇴출?…\"성인·유럽 축구에 익숙하지 않아\" 반년 만에 쫓겨날 위기→\"새 팀 찾는 중\"",
-          "url": "https://www.xportsnews.com/article/2230425",
-          "source": "엑스포츠뉴스"
-        },
-        {
-          "title": "“성인 무대에서 필요한 힘도, 진지함도 부족하다” 韓 축구 기대주 김예건 향한 혹평…35분 만에 드리블 공동 1위에도 쓴소리",
-          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700968",
-          "source": "인터풋볼"
-        }
-      ]
-    },
-    {
-      "keyword": "아틀레티코 마드리드",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-20T00:00:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPyDdJTUNw3VfVl2n8429sERAKPlIJOFwKKj9a7LgH4zwSwMUMZzfkCmMH0mI",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "[오피셜]아틀레티코 최고의 '공식발표', 이강인 이렇게 대단한 감독에게 배운다...시메오네 인정받은 대기록, 라리가 역사상 최다승 기념상 전달",
-          "url": "https://www.sportschosun.com/football/2026-12-20/202612200100113740008745",
-          "source": "스포츠조선"
-        },
-        {
-          "title": "[오피셜]초대박 '공식발표'! 아틀레티코 마드리드, '역대급 유관력' 이강인 덕분에 꽃길 걷는다…코파 델 레이 16강서 3부 팀과 격돌",
-          "url": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DOYZXMVTGEODCMVQWCZRYMI/",
-          "source": "조선일보"
-        },
-        {
-          "title": "\"이강인, 그리즈만 축구화나 닦을 수준\" 선 넘은 스페인의 모욕...그런데 마냥 흘려들을 수만은 없는 이유",
-          "url": "https://www.mt.co.kr/sports/2026/12/19/202612181923774681O",
-          "source": "머니투데이"
-        }
-      ]
-    },
-    {
-      "keyword": "경마",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-19T23:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcxMnGuRrmZJe-YdwclalVp2o3RC5I7Z-03-fw7Cno6YhgwY0Xgmhoa8aAE3w",
+      "keyword": "황우여",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-20T05:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkqb5j0Kc4UmUBIDZUX4VtQ-LgyI_7XBjPMMD11T2jcvVW7bFEdIUy0QgrzQM",
       "category": "정치·사회",
       "news": [
         {
-          "title": "한국마사회, 경마공원 이전 논의 가속…경기도와 협력 방안 모색",
-          "url": "https://www.newspim.com/news/view/20261219000095",
-          "source": "뉴스핌"
+          "title": "황우여 “우리 당이 사법부 지켜야”…김무성 “대의 위해 화해-대통합”",
+          "url": "https://www.donga.com/news/Politics/article/all/20261220/135231671/2",
+          "source": "동아일보"
         },
         {
-          "title": "제주도 마사회 유치 총력, 레저세 감면·복지 지원 제안",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=852844",
-          "source": "제민일보"
+          "title": "정점식 \"초유의 상황에 이재명 대통령은 비겁한 침묵\" [현장영상+]",
+          "url": "https://www.ytn.co.kr/_ln/0101_202612201229416304",
+          "source": "YTN"
         },
         {
-          "title": "위성곤·제주 국회의원 \"마사회 본사 제주로…4년간 레저세 50% 감면\"",
-          "url": "https://www.news1.kr/local/jeju/6391998",
-          "source": "뉴스1"
+          "title": "정점식 만난 前당대표들 \"曺 탄핵 막으려면 분열 말고 화합해야\"(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261220030751001",
+          "source": "연합뉴스"
         }
       ]
     },
     {
-      "keyword": "윤석화",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-20T00:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hehM-snxooiKBd4vkEfq03t7nA0G6ms7EE_FnJ02sp4T8W5tZlzEM0nOZnc",
-      "category": "연예",
-      "news": [
-        {
-          "title": "윤석화, 오늘 1주기…\"일주일을 살더라도 나답게\"",
-          "url": "https://www.newsis.com/view/NISX20261219_0003915811",
-          "source": "뉴시스"
-        },
-        {
-          "title": "'1세대 연극 배우' 윤석화, 뇌종양으로 사망한지 벌써 1년…그리운 이름",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6392255",
-          "source": "뉴스1"
-        },
-        {
-          "title": "“한 시대의 공연계를 이끈 예술가”…故 윤석화, 오늘 1주기",
-          "url": "https://www.mk.co.kr/news/hot-issues/12238249",
-          "source": "매일경제"
-        }
-      ]
-    },
-    {
-      "keyword": "도경완",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-19T23:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLmqkuZF7SkEoQAebygszuGDATgLRhJWvTwvP8m8VSCOUKfcsGzq609YKSDLo",
+      "keyword": "경북매일신문",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-20T05:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwg5ltEE42mCft2uiLJsNjLj2WJzxWeHRI2zuNXBTco74qA542FuISh38qDS4",
       "category": "기타",
       "news": [
         {
-          "title": "도경완, 318만 원 시계 구매 후 쏟아진 반응에… \"형편 맞게 구매\"",
-          "url": "https://www.hankookilbo.com/news/article/A2026121915410004683",
-          "source": "한국일보"
+          "title": "대구경북기자협회 2026년 올해의 기자상 시상식",
+          "url": "https://www.kbmaeil.com/article/20261220500530",
+          "source": "경북매일"
         },
         {
-          "title": "'가난 코스프레 뭇매' 도경완, 얼굴 바뀌었다 \"징그러워 가까이 못 가\"...\"형편에 맞게\" 해명",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/19/GMZGGNLBHAYGKNZVMFSTOMBXME/",
-          "source": "조선일보"
+          "title": "매일신문 `대구고립보고서`, 대구경북기자협회 올해의 기자상 장려상",
+          "url": "https://www.imaeil.com/page/view/2026121416351817198",
+          "source": "매일신문"
         },
         {
-          "title": "“귀가 너무 얇았나”…도경완, 성형외과 친구 한마디에 이게 무슨 일? 결말은 얼굴 대공사",
-          "url": "https://www.sportsseoul.com/news/read/1657623",
-          "source": "스포츠서울"
+          "title": "대경기자협회 올해의 기자상...TBC 2개 부문 석권",
+          "url": "https://www.tbc.co.kr/news/view?pno=20261217194345AE00338&id=214705&c1=code&c2=",
+          "source": "Tbc.co.kr"
         }
       ]
     },
     {
-      "keyword": "nfl",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-19T23:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfJnd-GQW56HZhK4CiFfR6Bq6jYYp72M2RHAG0VsoiZgWqLaLBuRh4u0EZXDs",
-      "category": "스포츠",
+      "keyword": "실업",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-20T06:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBq2fSvN7uvsRcdg8W8ZSApncUByGI7xi2jjPLJHwifp8WAH3nmfYf-MUn4w8",
+      "category": "기타",
       "news": [
         {
-          "title": "Seahawks Recall Smith-Njigba and Love's Breakout Against Eagles",
-          "url": "https://cwibc.co.id/en/seahawks-eagles-breakout-stars",
-          "source": "cwibc.co.id"
-        },
-        {
-          "title": "Polymarket Promo Code FOX Unlocks $25 Bonus for the NFL Doubleheader, Eagles vs. Seahawks, Bills vs. Bears",
-          "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code-fox-unlocks-25-bonus-nfl-doubleheader-eagles-vs-seahawks-bills-vs-bears",
-          "source": "FOX Sports"
-        },
-        {
-          "title": "Instant reaction: Seahawks outlast the Eagles to move to 9-5",
-          "url": "https://seahawksdraftblog.com/instant-reaction-seahawks-outlast-the-eagles-to-move-to-9-5",
-          "source": "Seahawks Draft Blog"
-        }
-      ]
-    },
-    {
-      "keyword": "편의점",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-19T23:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwM92Ed32dFvTYEm6zAtvbENzQ2s7-AXr0cJUJaX23girimuTwf5kzLk6ijXM",
-      "category": "생활·날씨",
-      "news": [
-        {
-          "title": "편의점 라면 먹고 다이소 쇼핑하고…외국인 관광객 18조원 긁었다",
-          "url": "https://www.mk.co.kr/news/business/12237906",
-          "source": "매일경제"
-        },
-        {
-          "title": "“한국 오면 꼭 들른다” 외국인들 캐리어 꽉 채워 가더니…매출 폭증한 CU",
-          "url": "https://www.sedaily.com/article/20128477",
-          "source": "서울경제"
-        },
-        {
-          "title": "국내 소비 둔화와 CU 외국인 매출 역대 최대까지 이시각 주요뉴스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450100",
-          "source": "연합인포맥스"
-        }
-      ]
-    },
-    {
-      "keyword": "lg에너지솔루션",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-19T23:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSH5ilDo2ch8krs-tzx7QLNmEI6uBwNQ1c1hfpOxN642jegpA3Th0Yr-ryK4lA",
-      "category": "경제",
-      "news": [
-        {
-          "title": "LG에너지솔루션, 폴란드 ESS 1GWh 돌파…공정률 80% 시운전 돌입",
-          "url": "https://www.g-enews.com/article/World/2026/12/2026122007165118702bd56fbc3c_1",
-          "source": "글로벌이코노믹"
-        },
-        {
-          "title": "LG에너지솔루션, 日 이스즈 배터리 공급액 3806억원 공개",
-          "url": "http://www.inews24.com/view/2039107",
-          "source": "아이뉴스24"
-        },
-        {
-          "title": "김동명 LG에너지솔루션 사장, 이스즈 배터리 계약 3806억 공개",
-          "url": "https://www.ceojhn.com/news/articleView.html?idxno=11649",
-          "source": "CEO저널"
-        }
-      ]
-    },
-    {
-      "keyword": "김길리",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-19T23:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThtFpQsAdwSjPT8YJWUYSaZgWWAymbbdRZqC0K0-7WOXzKmCH0enOFB-xA0es",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "최민정·김길리 나선 성남시청, 회장배 쇼트트랙 여자 계주 2위",
-          "url": "https://www.yna.co.kr/view/AKR20261219057800007",
+          "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
+          "url": "https://www.yna.co.kr/view/AKR20261219052600002",
           "source": "연합뉴스"
         },
         {
-          "title": "‘김길리 3000m 우승’ 회장배 쇼트트랙…최민정은 1000m 동메달·계주 은메달",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853398",
+          "title": "실업급여 3명 중 1명이 60세 이상… 정년 연장 논의 변수로",
+          "url": "https://www.kyeonggi.com/article/20261220580159",
+          "source": "경기일보"
+        },
+        {
+          "title": "실업급여 받는 60세 이상 고령자 17년간 3만명→19만5000명",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261220.99099006389",
+          "source": "국제신문"
+        }
+      ]
+    },
+    {
+      "keyword": "파산",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-20T05:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8k7nI_Ex3SbnoF7miLYZs2klFQqQHmECfUoiwufygsfywRExKPfW3Y08lEgA",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "내일(21일)부터 개인회생·파산용 ‘부채증명서’ 통합 발급",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743497",
+          "source": "KBS 뉴스"
+        },
+        {
+          "title": "발언하는 노경필 법원행정처장",
+          "url": "https://www.newsis.com/view/NISI20261218_0021573282",
+          "source": "뉴시스"
+        },
+        {
+          "title": "개인회생·파산 부채증빙 부담 던다…통합 부채증명서 발급 개시",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01521926645680488",
+          "source": "마켓인"
+        }
+      ]
+    },
+    {
+      "keyword": "포항시",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-20T06:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaSfmwZZaXjLmUDugE-b1vKUivShniBJA8IoA43G_ys-R5HKiFkZOvtCbpPPg",
+      "category": "경제",
+      "news": [
+        {
+          "title": "영주시, 2680억원 투자유치·740명 고용 성과…경북 투자유치대상 3관왕",
+          "url": "https://www.etoday.co.kr/news/view/2663061",
+          "source": "이투데이"
+        },
+        {
+          "title": "포항시, 이차전지·첨단소재·친환경 등 투자 유치 성과",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916391",
+          "source": "뉴시스"
+        },
+        {
+          "title": "경상북도 투자유치 12조 9,656억 원…구미는 AI센터 착공, 안동은 공장 재건",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=853062",
+          "source": "제민일보"
+        }
+      ]
+    },
+    {
+      "keyword": "강원 fc",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-20T06:00:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGUKt2yBe6Vd5N7c4_Hk8Lxf33I0051gznPT8Cg3JExij_51djg1YeMBvNGDg",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "K리그1 강원, 2027시즌 코칭스태프 선임 완료…최효진 수석 코치",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901520",
+          "source": "SBS 뉴스"
+        },
+        {
+          "title": "[공식발표] '정경호호 3년 차' 강원FC, 코칭스태프 구성 완료...최효진 수석코치 승격→오범석·김경중 친정팀 복귀",
+          "url": "https://www.chosun.com/sports/football/2026/12/20/G4YGEZBYGRRWMNZSGIYTCMDBHE/",
+          "source": "조선일보"
+        },
+        {
+          "title": "최효진 수석코치 승격, '월드컵 국대' 오범석에 김경중까지 돌아왔다... 강원FC 정경호호 3년차 코치진 구성 완료",
+          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015012820950",
+          "source": "머니투데이"
+        }
+      ]
+    },
+    {
+      "keyword": "규제 완화",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-20T05:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTk0o1EHb7hnor4ouiURvdLrDMXF9LUQX6uvoaE8Pe9FusuguY_oEM6FgxYkNQ",
+      "category": "경제",
+      "news": [
+        {
+          "title": "장기렌터카 규제 완화…금융사, 시장 판 흔든다",
+          "url": "https://stock.mk.co.kr/news/view/1220715",
+          "source": "매일경제 마켓"
+        },
+        {
+          "title": "[CAR 브리프] 롯데렌탈ㆍ오토노머스에이투지ㆍ유모스원ㆍ벤츠ㆍBMWㆍ아우디ㆍ캐딜락ㆍ혼다ㆍ한국자동차연구원ㆍ타타대우모빌리티ㆍ타이어뱅크ㆍ빈센",
+          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171929197930881",
+          "source": "대한경제"
+        },
+        {
+          "title": "롯데렌터카, 신차 장기렌터카 계약기간 확대… 월 부담 낮춰",
+          "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46478",
+          "source": "S저널"
+        }
+      ]
+    },
+    {
+      "keyword": "jersey vs italy",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-20T05:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmSkBb8xz2jJE2u_M_ptyqb6LSwcSm5VA5cUpZzTlXDlkTGXXR9MqjoYPkthY",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "JSY:0/0 (0.0) | Live Cricket Score | ITA vs JSY | icc cwc qualifiers playoff 2026 | Cricket Scoreboard",
+          "url": "https://sports.ndtv.com/cricket/ita-vs-jsy-scorecard-live-cricket-score-icc-cricket-world-cup-qualifiers-playoff-2026-match-26-itje12202026276114",
+          "source": "NDTV Sports"
+        },
+        {
+          "title": "ICC Cricket World Cup Qualifier Play-off - 2026-27",
+          "url": "https://www.cricketnmore.com/cricket-livescore/scorecard/13072011522/icc-cricket-world-cup-qualifier-play-off-1",
+          "source": "Cricketnmore"
+        },
+        {
+          "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
+          "url": "https://www.indiatoday.in/live-score/cricket/italy-jersey-live-cricket-scorecard-276114",
+          "source": "India Today"
+        }
+      ]
+    },
+    {
+      "keyword": "정호연",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-20T05:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIQYY71usQz86LRIUHIkGx4pWbcO9-lP7hTVTUxitfaEu-SNKPEqvgB5CY6QI",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "한국영화제작가협회상...'암살자(들)' 작품상, '가능한 사랑' 감독상",
+          "url": "https://kstar.kbs.co.kr/list_view.html?idx=417228",
+          "source": "KBS연예"
+        },
+        {
+          "title": "이창동 ’가능한 사랑’, 한국영화제작가협회상 4관왕",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218143312PRx",
+          "source": "연합뉴스TV"
+        },
+        {
+          "title": "수영, 악역으로 일냈다…연기 19년 만에 첫 수상",
+          "url": "https://mobile.newsis.com/view.html?ar_id=NISX20261218_0003914589",
+          "source": "뉴시스"
+        }
+      ]
+    },
+    {
+      "keyword": "강주은",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-20T05:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvwf4C02GzVO0ANjXZb8Fj4HRQtBoebVvzwWnGcpZjlahYaqsH-i88Oyo37uc",
+      "category": "생활·날씨",
+      "news": [
+        {
+          "title": "‘전참시’ 강주은, 갤러리 같은 자택 공개…최민수의 과거 셀프 폭로까지",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=853233",
           "source": "제민일보"
         },
         {
-          "title": "'올림픽 2관왕이 국내 대회서 꼴찌라니' 김길리, 1000m 준결승 충격 탈락...월드투어 金 싹쓸이한 최민정도 우승 실패",
-          "url": "https://www.mt.co.kr/sports/2026/12/19/202612191828776054O",
+          "title": "'전참시' 강주은, 연 매출 600억 '홈쇼핑계 제니'의 본업 현장 大공개",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121917057252377",
           "source": "머니투데이"
+        },
+        {
+          "title": "강주은, 부모님 합가 나선 ♥최민수에 고마움 “5년 설득..30년 납치한 날 갚는다고”",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/20/GRTDQODEGRQWCMTEGNSDCYJWGA/",
+          "source": "Chosunbiz"
         }
       ]
     }
