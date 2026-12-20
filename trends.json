@@ -1,267 +1,279 @@
 {
-  "updatedAt": "2026-12-19T22:51:06.023Z",
+  "updatedAt": "2026-12-20T01:44:00.714Z",
   "summary": [
     {
       "category": "스포츠",
-      "count": 8
+      "count": 5
     },
     {
-      "category": "경제",
+      "category": "정치·사회",
+      "count": 1
+    },
+    {
+      "category": "연예",
       "count": 1
     },
     {
       "category": "기타",
+      "count": 1
+    },
+    {
+      "category": "생활·날씨",
+      "count": 1
+    },
+    {
+      "category": "경제",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "부동산",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-19T20:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVe9gUKfwTCMsbOhdtTXbT4qbEQpuL1PLlKeeoS1_VaHVBubH_bWNDNpa8LjQ",
-      "category": "경제",
-      "news": [
-        {
-          "title": "\"내년 부동산 결국 오른다\"…전문가가 꼽은 세 가지 이유",
-          "url": "https://www.newsis.com/view/NISX20261218_0003914767",
-          "source": "뉴시스"
-        },
-        {
-          "title": "\"내년 월세 오른다\" 70% 첫 돌파…전셋값 상승 전망도 60% 육박",
-          "url": "https://www.fnnews.com/news/202612180733593489",
-          "source": "파이낸셜뉴스"
-        },
-        {
-          "title": "내년 이사 어쩌나…10명 중 7명 “월세 더 오른다”",
-          "url": "https://www.dailian.co.kr/news/view/1729075/%EB%82%B4%EB%85%84-%EC%9D%B4%EC%82%AC-%EC%96%B4%EC%A9%8C%EB%82%9810%EB%AA%85-%EC%A4%91-7%EB%AA%85-%E2%80%9C%EC%9B%94-2026",
-          "source": "데일리안"
-        }
-      ]
-    },
-    {
-      "keyword": "saint-pierre milizac 대 psg",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-19T19:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+      "keyword": "키움 히어로즈",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "startedAt": "2026-12-19T23:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGOgW_DCdiM-xAluRORl29Rn_0-A-GErVHY_H_kgEsL1QuQGFtySTFrySejOM",
       "category": "스포츠",
       "news": [
         {
-          "title": "Saint-Pierre Milizac vs Paris Saint-Germain: Coupe de France stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt",
-          "source": "BBC"
+          "title": "프로야구 키움, FA 외야수 김호령과 4년 총액 55억원에 계약",
+          "url": "https://www.yna.co.kr/view/AKR20261220019300007",
+          "source": "연합뉴스"
         },
         {
-          "title": "SP Milizac 0-6 PSG (Dec 19, 2026) Game Analysis",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401937577",
-          "source": "ESPN"
-        },
-        {
-          "title": "Hakimi leads PSG absentees for Coupe de France tie",
-          "url": "https://www.goal.com/en/news/hakimi-leads-psg-absentees-for-coupe-de-france-tie/bltd99158393f16a601",
-          "source": "Goal.com"
-        }
-      ]
-    },
-    {
-      "keyword": "김연경",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-19T19:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfJ0BEW3yX41NtioZ18-wbZXNziohEeMIFuiBHI4hfCQnQhk2ZKX2myqJuwiI",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "김연경 우려가 현실로?…새 기준 따르면 한 번뿐인 FA 기회 47.4% 사라진다 [발리볼 비키니]",
-          "url": "https://www.donga.com/news/Sports/article/all/20261218/135222998/1",
-          "source": "동아일보"
-        },
-        {
-          "title": "김연경, KOVO 샐러리캡·FA 개편 연일 비판…\"연봉 어디까지 낮추나\"",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853404",
-          "source": "제민일보"
-        },
-        {
-          "title": "새로운 변화와 새로운 시작! 26-27시즌 여자 프로배구🏐 : 네이버 블로그",
-          "url": "https://blog.naver.com/mcstkorea/224509809877?fromRss=true&trackingCode=rss",
-          "source": "Naver Blog"
-        }
-      ]
-    },
-    {
-      "keyword": "barcelona vs real sociedad",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-19T19:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWetiqAWlP19yA8cq5SyWAFfIRFglGiYT1WfqrYnJ-Tbh5W7bKUNym7yTT5vA",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "3-0. Doblete de Raphinha y goleada con diez en la duodécima victoria del Barça de Flick",
-          "url": "https://holanews.com/3-0-doblete-de-raphinha-y-goleada-con-diez-en-la-duodecima-victoria-del-barca-de-flick/",
-          "source": "HolaNews"
-        },
-        {
-          "title": "El FC Barcelona resiste con 10 y mantiene su ventaja en Liga",
-          "url": "https://www.fichajes.com/a3383771720817070063-el-fc-barcelona-resiste-con-10-y-mantiene-su-ventaja-en-liga",
-          "source": "Fichajes.com"
-        },
-        {
-          "title": "Vídeo: un cierre de año a la altura de los magos. El Barcelona interpreta la sinfonía de la revancha y la historia",
-          "url": "https://es-us.noticias.yahoo.com/deportes/v%C3%ADdeo-cierre-a%C3%B1o-altura-magos-221355118.html",
-          "source": "Yahoo"
-        }
-      ]
-    },
-    {
-      "keyword": "ลำดับของ ลิเวอร์พูล พบ สเปอร์ส",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-19T21:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_kLx5wxA9GLVb5GudABGkboc3ZQ9M015SeCn5ofA_m95d5of-MCAfniQXKSQ",
-      "category": "기타",
-      "news": [
-        {
-          "title": "การทำนายผลการแข่งขันระหว่างลิเวอร์พูลกับท็อตแนม: คำสาป 15 ปีที่แอนฟิลด์",
-          "url": "https://www.vietnam.vn/th/nhan-dinh-liverpool-vs-tottenham-loi-nguyen-15-nam-o-anfield",
-          "source": "Vietnam.vn"
-        },
-        {
-          "title": "ลิงก์ดูบอลสดฟรี ตารางถ่ายทอดสด ฟุตบอลพรีเมียร์ลีกวันนี้ 20 ธ.ค.69",
-          "url": "https://www.thansettakij.com/sport/676224",
-          "source": "Thansettakij"
-        },
-        {
-          "title": "\"เต้ยเป๋าตุง\" ฟันธง (19 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
-          "url": "https://siamrath.co.th/sports/342702",
-          "source": "สยามรัฐ"
-        }
-      ]
-    },
-    {
-      "keyword": "맨시티 대 헐 시티",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-19T19:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlAj8Di-gtjpgqjfwQ643czZh8d-QGEyhl4AvXcikBlPCbeZE9K45gXex9NLQ",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "‘홀란드 멀티골’ 맨시티, 헐 시티 2-1 제압…아스널 승점 3점 차 추격",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853371",
-          "source": "제민일보"
-        },
-        {
-          "title": "마레스카, 헐 시티전 앞두고 부상 현황 전해",
-          "url": "https://kr.mancity.com/news/mens/manchester-city-v-hull-city-enzo-maresca-provides-injury-update-63933197",
-          "source": "Manchester City FC"
-        },
-        {
-          "title": "선발 라인업 맨체스터 시티 대 헐 시티: 팀 소식·부상자 명단 | 프리미어리그",
-          "url": "https://m.dongqiudi.com/ko/lineups/54483778",
-          "source": "懂球帝"
-        }
-      ]
-    },
-    {
-      "keyword": "왕즈이",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-19T21:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzIUHB-nhV_5Cz-y1BolcrnaUt3tcRiB4xFehAN14yC6Cd633VYljaUYaFR0U",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "'안세영 57연승 박살낸 바로 그 선수' 벌써 15점제 적응 중이다! 왕즈이, 44분 혈투 끝 2-1 대역전승...내년이 더 무섭다",
-          "url": "https://www.chosun.com/sports/sports_general/2026/12/19/HAYGEYTFGM2GKZLGGU3DSNZYMI/",
+          "title": "'44억과 67억 사이' 34세 중견수 기준선은 나왔다…'C등급 매력까지' KIA 잔류? 전격 이적?",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/20/GM2WINZRGAZDCMRYMVSTCN3GGY/",
           "source": "조선일보"
         },
         {
-          "title": "‘여제와 함께 꿈을’ 안세영, 덴마크 WBL 개막 앞두고 현지 소녀 30명과 특별 훈련",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853052",
-          "source": "제민일보"
+          "title": "KIA 구애 속 김호령의 추운 겨울…소속팀 언제 찾을까",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261219183452wZA",
+          "source": "연합뉴스TV"
+        }
+      ]
+    },
+    {
+      "keyword": "김예건",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-20T00:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkpa45aeOHjYg67VQ3SWfoVocC0KYArEwDCh0KM9hfPaqz3ijiHdpX62PAUuU",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "'김예건 후반 교체' 즈베즈다, UCL 2-1 역전승…'조규성 선발' 미트윌란 무승부",
+          "url": "https://www.newspim.com/news/view/20261218000183",
+          "source": "뉴스핌"
         },
         {
-          "title": "역대 승률 1위도 안세영, 2위도 안세영이었다... 中서도 조명한 위대한 대기록 \"35년간 유지됐던 기록마저 깨뜨렸다\"",
-          "url": "https://www.mt.co.kr/sports/2026/12/18/2026121815161093587",
+          "title": "韓 축구 '18세 초신성' 최악의 소식! 김예건 벌써 퇴출?…\"성인·유럽 축구에 익숙하지 않아\" 반년 만에 쫓겨날 위기→\"새 팀 찾는 중\"",
+          "url": "https://www.xportsnews.com/article/2230425",
+          "source": "엑스포츠뉴스"
+        },
+        {
+          "title": "“성인 무대에서 필요한 힘도, 진지함도 부족하다” 韓 축구 기대주 김예건 향한 혹평…35분 만에 드리블 공동 1위에도 쓴소리",
+          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700968",
+          "source": "인터풋볼"
+        }
+      ]
+    },
+    {
+      "keyword": "아틀레티코 마드리드",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-20T00:00:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPyDdJTUNw3VfVl2n8429sERAKPlIJOFwKKj9a7LgH4zwSwMUMZzfkCmMH0mI",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "[오피셜]아틀레티코 최고의 '공식발표', 이강인 이렇게 대단한 감독에게 배운다...시메오네 인정받은 대기록, 라리가 역사상 최다승 기념상 전달",
+          "url": "https://www.sportschosun.com/football/2026-12-20/202612200100113740008745",
+          "source": "스포츠조선"
+        },
+        {
+          "title": "[오피셜]초대박 '공식발표'! 아틀레티코 마드리드, '역대급 유관력' 이강인 덕분에 꽃길 걷는다…코파 델 레이 16강서 3부 팀과 격돌",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DOYZXMVTGEODCMVQWCZRYMI/",
+          "source": "조선일보"
+        },
+        {
+          "title": "\"이강인, 그리즈만 축구화나 닦을 수준\" 선 넘은 스페인의 모욕...그런데 마냥 흘려들을 수만은 없는 이유",
+          "url": "https://www.mt.co.kr/sports/2026/12/19/202612181923774681O",
           "source": "머니투데이"
         }
       ]
     },
     {
-      "keyword": "라이언 와이스",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-19T20:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmfJnoyIDAcegbhCJQZOA71TTzX6yLpvf5ZPqp__bwCG5BD_1dLsqcSdeBAAw",
-      "category": "스포츠",
+      "keyword": "경마",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-19T23:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcxMnGuRrmZJe-YdwclalVp2o3RC5I7Z-03-fw7Cno6YhgwY0Xgmhoa8aAE3w",
+      "category": "정치·사회",
       "news": [
         {
-          "title": "'한화 복귀설 → 극적 생존' 비참한 평가 받았다 \"올해 가치는 -500만달러\"",
-          "url": "https://www.chosun.com/sports/world-baseball/2026/12/18/MUYTSYTCGEYGEZRWGZQTMZJSGY/",
+          "title": "한국마사회, 경마공원 이전 논의 가속…경기도와 협력 방안 모색",
+          "url": "https://www.newspim.com/news/view/20261219000095",
+          "source": "뉴스핌"
+        },
+        {
+          "title": "제주도 마사회 유치 총력, 레저세 감면·복지 지원 제안",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=852844",
+          "source": "제민일보"
+        },
+        {
+          "title": "위성곤·제주 국회의원 \"마사회 본사 제주로…4년간 레저세 50% 감면\"",
+          "url": "https://www.news1.kr/local/jeju/6391998",
+          "source": "뉴스1"
+        }
+      ]
+    },
+    {
+      "keyword": "윤석화",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-20T00:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hehM-snxooiKBd4vkEfq03t7nA0G6ms7EE_FnJ02sp4T8W5tZlzEM0nOZnc",
+      "category": "연예",
+      "news": [
+        {
+          "title": "윤석화, 오늘 1주기…\"일주일을 살더라도 나답게\"",
+          "url": "https://www.newsis.com/view/NISX20261219_0003915811",
+          "source": "뉴시스"
+        },
+        {
+          "title": "'1세대 연극 배우' 윤석화, 뇌종양으로 사망한지 벌써 1년…그리운 이름",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6392255",
+          "source": "뉴스1"
+        },
+        {
+          "title": "“한 시대의 공연계를 이끈 예술가”…故 윤석화, 오늘 1주기",
+          "url": "https://www.mk.co.kr/news/hot-issues/12238249",
+          "source": "매일경제"
+        }
+      ]
+    },
+    {
+      "keyword": "도경완",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-19T23:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLmqkuZF7SkEoQAebygszuGDATgLRhJWvTwvP8m8VSCOUKfcsGzq609YKSDLo",
+      "category": "기타",
+      "news": [
+        {
+          "title": "도경완, 318만 원 시계 구매 후 쏟아진 반응에… \"형편 맞게 구매\"",
+          "url": "https://www.hankookilbo.com/news/article/A2026121915410004683",
+          "source": "한국일보"
+        },
+        {
+          "title": "'가난 코스프레 뭇매' 도경완, 얼굴 바뀌었다 \"징그러워 가까이 못 가\"...\"형편에 맞게\" 해명",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/19/GMZGGNLBHAYGKNZVMFSTOMBXME/",
           "source": "조선일보"
         },
         {
-          "title": "'한화 복귀 NO, MLB 또 도전' 와이스, 신의 한 수 될까…美 매체 샌디에이고서 반등 가능성 주목→\"자신을 완전히 바꿀 기회\"",
-          "url": "https://www.xportsnews.com/article/2230426",
-          "source": "엑스포츠뉴스"
-        },
-        {
-          "title": "'대전 돌아갈걸 그랬나' 와이스, 휴스턴 악몽→샌디에이고에선?…美유력지 \"하락세는 맞아, 그래도 154㎞ 포심+스위퍼→5선발 경쟁 가능\"",
-          "url": "https://www.sportschosun.com/baseball/2026-12-14/202612150100085250006610",
-          "source": "스포츠조선"
+          "title": "“귀가 너무 얇았나”…도경완, 성형외과 친구 한마디에 이게 무슨 일? 결말은 얼굴 대공사",
+          "url": "https://www.sportsseoul.com/news/read/1657623",
+          "source": "스포츠서울"
         }
       ]
     },
     {
-      "keyword": "와퍼",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-19T20:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpy_JpQ39DudlGkdDKm6yjRG1oMSnDzdqq12KEzvanauF1eYmkPzBGYfqIuP8",
+      "keyword": "nfl",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-19T23:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfJnd-GQW56HZhK4CiFfR6Bq6jYYp72M2RHAG0VsoiZgWqLaLBuRh4u0EZXDs",
       "category": "스포츠",
       "news": [
         {
-          "title": "[무엇이든 리뷰] '갈아타영' 할 만해? 닷츠에 물어보니…올리브영 vs 무신사",
-          "url": "https://www.etnews.com/20261219000004",
-          "source": "전자신문"
+          "title": "Seahawks Recall Smith-Njigba and Love's Breakout Against Eagles",
+          "url": "https://cwibc.co.id/en/seahawks-eagles-breakout-stars",
+          "source": "cwibc.co.id"
         },
         {
-          "title": "\"맥도날드 가면 버거킹 와퍼가 13원\"…무신사도 작정했다 [권용훈의 트렌드워치]",
-          "url": "https://www.hankyung.com/article/202612164610i",
-          "source": "한국경제"
+          "title": "Polymarket Promo Code FOX Unlocks $25 Bonus for the NFL Doubleheader, Eagles vs. Seahawks, Bills vs. Bears",
+          "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code-fox-unlocks-25-bonus-nfl-doubleheader-eagles-vs-seahawks-bills-vs-bears",
+          "source": "FOX Sports"
         },
         {
-          "title": "[데스크]“입점 방해라더니”…공정위 면담서 맥 못 춘 무신사, ‘노이즈 마케팅’ 역풍 부나 By 알파경제 alphabiz",
-          "url": "https://kr.investing.com/news/stock-market-news/article-2214109",
-          "source": "Investing.com 한국어"
+          "title": "Instant reaction: Seahawks outlast the Eagles to move to 9-5",
+          "url": "https://seahawksdraftblog.com/instant-reaction-seahawks-outlast-the-eagles-to-move-to-9-5",
+          "source": "Seahawks Draft Blog"
         }
       ]
     },
     {
-      "keyword": "프리미어리그 순위",
+      "keyword": "편의점",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-19T23:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwM92Ed32dFvTYEm6zAtvbENzQ2s7-AXr0cJUJaX23girimuTwf5kzLk6ijXM",
+      "category": "생활·날씨",
+      "news": [
+        {
+          "title": "편의점 라면 먹고 다이소 쇼핑하고…외국인 관광객 18조원 긁었다",
+          "url": "https://www.mk.co.kr/news/business/12237906",
+          "source": "매일경제"
+        },
+        {
+          "title": "“한국 오면 꼭 들른다” 외국인들 캐리어 꽉 채워 가더니…매출 폭증한 CU",
+          "url": "https://www.sedaily.com/article/20128477",
+          "source": "서울경제"
+        },
+        {
+          "title": "국내 소비 둔화와 CU 외국인 매출 역대 최대까지 이시각 주요뉴스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450100",
+          "source": "연합인포맥스"
+        }
+      ]
+    },
+    {
+      "keyword": "lg에너지솔루션",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-19T19:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQfB5jWKRMXyLFvEduEJpsGK7cSzvQTNWsZmRoxBcnPP0h8cA6fE1DAvyXdug",
+      "startedAt": "2026-12-19T23:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSH5ilDo2ch8krs-tzx7QLNmEI6uBwNQ1c1hfpOxN642jegpA3Th0Yr-ryK4lA",
+      "category": "경제",
+      "news": [
+        {
+          "title": "LG에너지솔루션, 폴란드 ESS 1GWh 돌파…공정률 80% 시운전 돌입",
+          "url": "https://www.g-enews.com/article/World/2026/12/2026122007165118702bd56fbc3c_1",
+          "source": "글로벌이코노믹"
+        },
+        {
+          "title": "LG에너지솔루션, 日 이스즈 배터리 공급액 3806억원 공개",
+          "url": "http://www.inews24.com/view/2039107",
+          "source": "아이뉴스24"
+        },
+        {
+          "title": "김동명 LG에너지솔루션 사장, 이스즈 배터리 계약 3806억 공개",
+          "url": "https://www.ceojhn.com/news/articleView.html?idxno=11649",
+          "source": "CEO저널"
+        }
+      ]
+    },
+    {
+      "keyword": "김길리",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-19T23:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThtFpQsAdwSjPT8YJWUYSaZgWWAymbbdRZqC0K0-7WOXzKmCH0enOFB-xA0es",
       "category": "스포츠",
       "news": [
         {
-          "title": "탐색전 할 시간이 어딨어? ‘초전박살’ EPL···“킥오프 후 15분이 무섭다” 확 바뀐 득점공식, 왜?",
-          "url": "https://www.khan.co.kr/article/202612161548011",
-          "source": "경향신문"
+          "title": "최민정·김길리 나선 성남시청, 회장배 쇼트트랙 여자 계주 2위",
+          "url": "https://www.yna.co.kr/view/AKR20261219057800007",
+          "source": "연합뉴스"
         },
         {
-          "title": "2026/27 잉글랜드 프리미어 리그 순위 - 16라운드 (최신)",
-          "url": "https://www.vietnam.vn/ko/bxh-ngoai-hang-anh-2026-27-vong-16-moi-nhat",
-          "source": "Vietnam.vn"
+          "title": "‘김길리 3000m 우승’ 회장배 쇼트트랙…최민정은 1000m 동메달·계주 은메달",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853398",
+          "source": "제민일보"
         },
         {
-          "title": "쿠팡플레이 락커룸, 크리스마스 PL 박싱데이… 이강인·김민재 출동",
-          "url": "https://www.bntnews.co.kr/article/view/bnt202612170168",
-          "source": "bnt뉴스"
+          "title": "'올림픽 2관왕이 국내 대회서 꼴찌라니' 김길리, 1000m 준결승 충격 탈락...월드투어 金 싹쓸이한 최민정도 우승 실패",
+          "url": "https://www.mt.co.kr/sports/2026/12/19/202612191828776054O",
+          "source": "머니투데이"
         }
       ]
     }
