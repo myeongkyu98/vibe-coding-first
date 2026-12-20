@@ -1,16 +1,12 @@
 {
-  "updatedAt": "2026-12-20T07:44:46.876Z",
+  "updatedAt": "2026-12-20T14:09:53.138Z",
   "summary": [
     {
-      "category": "스포츠",
-      "count": 3
+      "category": "기타",
+      "count": 5
     },
     {
       "category": "정치·사회",
-      "count": 2
-    },
-    {
-      "category": "기타",
       "count": 2
     },
     {
@@ -24,252 +20,252 @@
   ],
   "items": [
     {
-      "keyword": "황우여",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-20T05:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkqb5j0Kc4UmUBIDZUX4VtQ-LgyI_7XBjPMMD11T2jcvVW7bFEdIUy0QgrzQM",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "황우여 “우리 당이 사법부 지켜야”…김무성 “대의 위해 화해-대통합”",
-          "url": "https://www.donga.com/news/Politics/article/all/20261220/135231671/2",
-          "source": "동아일보"
-        },
-        {
-          "title": "정점식 \"초유의 상황에 이재명 대통령은 비겁한 침묵\" [현장영상+]",
-          "url": "https://www.ytn.co.kr/_ln/0101_202612201229416304",
-          "source": "YTN"
-        },
-        {
-          "title": "정점식 만난 前당대표들 \"曺 탄핵 막으려면 분열 말고 화합해야\"(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261220030751001",
-          "source": "연합뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "경북매일신문",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-20T05:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwg5ltEE42mCft2uiLJsNjLj2WJzxWeHRI2zuNXBTco74qA542FuISh38qDS4",
+      "keyword": "상자",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "startedAt": "2026-12-20T11:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdjZGA3UsCTZTaVfxo5K1RVsGGb5cLtP-i3dukkdGd2wCascb0u99PVUUPdwo",
       "category": "기타",
       "news": [
         {
-          "title": "대구경북기자협회 2026년 올해의 기자상 시상식",
-          "url": "https://www.kbmaeil.com/article/20261220500530",
-          "source": "경북매일"
+          "title": "이사 상자 재사용부터 재활용까지…미시간 켄트 카운티 안내",
+          "url": "https://www.vegannews.co.kr/mobile/article.html?no=426325",
+          "source": "비건뉴스"
         },
         {
-          "title": "매일신문 `대구고립보고서`, 대구경북기자협회 올해의 기자상 장려상",
-          "url": "https://www.imaeil.com/page/view/2026121416351817198",
-          "source": "매일신문"
-        },
-        {
-          "title": "대경기자협회 올해의 기자상...TBC 2개 부문 석권",
-          "url": "https://www.tbc.co.kr/news/view?pno=20261217194345AE00338&id=214705&c1=code&c2=",
-          "source": "Tbc.co.kr"
-        }
-      ]
-    },
-    {
-      "keyword": "실업",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-20T06:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBq2fSvN7uvsRcdg8W8ZSApncUByGI7xi2jjPLJHwifp8WAH3nmfYf-MUn4w8",
-      "category": "기타",
-      "news": [
-        {
-          "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
-          "url": "https://www.yna.co.kr/view/AKR20261219052600002",
+          "title": "쿠팡 \"'딸기 전용 트레이'로 온실가스 연간 138.6t 감축 예상\"",
+          "url": "https://www.yna.co.kr/view/AKR20261220017500030",
           "source": "연합뉴스"
         },
         {
-          "title": "실업급여 3명 중 1명이 60세 이상… 정년 연장 논의 변수로",
-          "url": "https://www.kyeonggi.com/article/20261220580159",
-          "source": "경기일보"
-        },
-        {
-          "title": "실업급여 받는 60세 이상 고령자 17년간 3만명→19만5000명",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261220.99099006389",
-          "source": "국제신문"
+          "title": "쿠팡, 딸기 운반상자 바꿨더니…트럭 한 대에 40% 더 싣는다",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008140",
+          "source": "아시아투데이"
         }
       ]
     },
     {
-      "keyword": "파산",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-20T05:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8k7nI_Ex3SbnoF7miLYZs2klFQqQHmECfUoiwufygsfywRExKPfW3Y08lEgA",
+      "keyword": "금정산",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-20T11:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfu22rW50Qf4-qMJ7yERjh2NZonGLGamHZjVgPrI2_vpq30Pco67FV1jE-Ckk",
+      "category": "기타",
+      "news": [
+        {
+          "title": "부산 올겨울 첫눈…금정산 국립공원에는 함박눈 내려",
+          "url": "https://www.yna.co.kr/view/AKR20261220040800051",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "부산에 올겨울 첫눈 내렸다",
+          "url": "https://mobile.busan.com/view/busan/view.php?code=2026122016170508031",
+          "source": "부산일보"
+        },
+        {
+          "title": "부산 금정산에 눈 펑펑…국립공원 지정 후 첫 함박눈",
+          "url": "https://www.news1.kr/local/busan-gyeongnam/6392824",
+          "source": "뉴스1"
+        }
+      ]
+    },
+    {
+      "keyword": "대한민국 청와대",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-20T12:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR25j7gz9mCEcuXeRTUvdNHXPqLuyFUC_zqodllt4QxJGgJMtT34y7fv5XH_ig",
       "category": "정치·사회",
       "news": [
         {
-          "title": "내일(21일)부터 개인회생·파산용 ‘부채증명서’ 통합 발급",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743497",
+          "title": "공항 도착 행사 (마이애미 국제공항) - 사진 | 멀티미디어",
+          "url": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74861",
+          "source": "대한민국 정책브리핑"
+        },
+        {
+          "title": "강경화 대사와 인사 나누는 김혜경 여사",
+          "url": "https://www.news1.kr/photos/8272185",
+          "source": "뉴스1"
+        },
+        {
+          "title": "강경화 주미국대사와 인사하는 이재명 대통령 부부",
+          "url": "https://www.newsis.com/view/NISI20261220_0021574151",
+          "source": "뉴시스"
+        }
+      ]
+    },
+    {
+      "keyword": "에코프로비엠",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-20T12:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0OL841IzNTXv2TuKwRxmAevLspPIo7Hx3OTQPydUi_fMfnpfXQ_hHYWExjg",
+      "category": "경제",
+      "news": [
+        {
+          "title": "에코프로 주가 100원 상승 후 장마감",
+          "url": "https://m.anewsa.com/article_sub3.php?number=3230074&type=&mobile=",
+          "source": "아시아뉴스통신"
+        },
+        {
+          "title": "에코프로비엠, 애프터마켓서 10만원…월요일 거래서 안착 여부 주목",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637898",
+          "source": "CBC뉴스"
+        },
+        {
+          "title": "에코프로 최근 5거래일 주가 등락 현황",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=572287",
+          "source": "중앙이코노미뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "레드 데드 리뎀션 2",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-20T12:50:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQelzD3_hLmzIxJLXYN60gD2tuO_H9jKVW7mj1Y4sLMeu7tTQsbP2XwjmJboDM",
+      "category": "기타",
+      "news": [
+        {
+          "title": "Red Dead Redemption Fan Spends Three Years Remastering Rockstar’s Classic, Adding Volumetric Clouds, Smarter NPCs, Improved Graphics, And More",
+          "url": "https://wccftech.com/red-dead-redemption-fan-spends-three-years-remastering-rockstars-classic-adding-volumetric-clouds-smarter-npcs-improved-graphics-and-more/",
+          "source": "Wccftech"
+        },
+        {
+          "title": "Reality Redemption: A major Red Dead Redemption mod",
+          "url": "https://karlobag.eu/en/technology/reality-redemption-transforms-red-dead-redemption-with-free-graphics-ai-and-game-fmmb1/",
+          "source": "KarloBag.eu"
+        },
+        {
+          "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
+          "source": "PC Gamer"
+        }
+      ]
+    },
+    {
+      "keyword": "사고",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-20T12:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX1komsGwZ08kEgElLNyH3w43N98HBVuckDzzkC6eLdmgpxwd4Ati1R3QG3Tw",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "충청북도, 도로 살얼음 사고 예방 집중 관리",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743414",
           "source": "KBS 뉴스"
         },
         {
-          "title": "발언하는 노경필 법원행정처장",
-          "url": "https://www.newsis.com/view/NISI20261218_0021573282",
+          "title": "경남도, 겨울철 대설·한파 대응 도로안전 확보 총력",
+          "url": "https://www.newsis.com/view/NISX20261218_0003915007",
           "source": "뉴시스"
         },
         {
-          "title": "개인회생·파산 부채증빙 부담 던다…통합 부채증명서 발급 개시",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01521926645680488",
-          "source": "마켓인"
+          "title": "`도로 위 암살자` 블랙아이스 막아라… 합천군, 고갯길부터 경로당까지 점검",
+          "url": "https://www.imaeil.com/page/view/2026121810032295400",
+          "source": "매일신문"
         }
       ]
     },
     {
-      "keyword": "포항시",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-20T06:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaSfmwZZaXjLmUDugE-b1vKUivShniBJA8IoA43G_ys-R5HKiFkZOvtCbpPPg",
+      "keyword": "집",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-20T12:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRir41ta5yr3UnFuA-KxVLPoPo79vcVUPweBZAJ5mGyFe_zgMUsbL8DpL_3XyI",
       "category": "경제",
       "news": [
         {
-          "title": "영주시, 2680억원 투자유치·740명 고용 성과…경북 투자유치대상 3관왕",
-          "url": "https://www.etoday.co.kr/news/view/2663061",
-          "source": "이투데이"
+          "title": "노도강 집주인들 앞다퉈 집 파는데…강남은 '뜻밖의 선택'",
+          "url": "https://www.hankyung.com/article/2026122012921",
+          "source": "한국경제"
         },
         {
-          "title": "포항시, 이차전지·첨단소재·친환경 등 투자 유치 성과",
-          "url": "https://www.newsis.com/view/NISX20261220_0003916391",
-          "source": "뉴시스"
+          "title": "고금리·보유세에 서울 아파트값 주춤…양도세 개편 전 매도 주목",
+          "url": "https://www.sedaily.com/article/20128723",
+          "source": "서울경제"
         },
         {
-          "title": "경상북도 투자유치 12조 9,656억 원…구미는 AI센터 착공, 안동은 공장 재건",
-          "url": "http://www.jemin.com/news/articleView.html?idxno=853062",
-          "source": "제민일보"
-        }
-      ]
-    },
-    {
-      "keyword": "강원 fc",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-20T06:00:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGUKt2yBe6Vd5N7c4_Hk8Lxf33I0051gznPT8Cg3JExij_51djg1YeMBvNGDg",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "K리그1 강원, 2027시즌 코칭스태프 선임 완료…최효진 수석 코치",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901520",
-          "source": "SBS 뉴스"
-        },
-        {
-          "title": "[공식발표] '정경호호 3년 차' 강원FC, 코칭스태프 구성 완료...최효진 수석코치 승격→오범석·김경중 친정팀 복귀",
-          "url": "https://www.chosun.com/sports/football/2026/12/20/G4YGEZBYGRRWMNZSGIYTCMDBHE/",
-          "source": "조선일보"
-        },
-        {
-          "title": "최효진 수석코치 승격, '월드컵 국대' 오범석에 김경중까지 돌아왔다... 강원FC 정경호호 3년차 코치진 구성 완료",
-          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015012820950",
+          "title": "\"드디어 집값 올랐다\"…20년 넘게 버틴 노도강 집주인 매도 2배 폭증",
+          "url": "https://www.mt.co.kr/estate/2026/12/15/2026121415185251800",
           "source": "머니투데이"
         }
       ]
     },
     {
-      "keyword": "규제 완화",
+      "keyword": "브래디 앤더슨",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-20T05:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTk0o1EHb7hnor4ouiURvdLrDMXF9LUQX6uvoaE8Pe9FusuguY_oEM6FgxYkNQ",
-      "category": "경제",
+      "startedAt": "2026-12-20T13:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZgaYYTTMfYmlgl537jlA-i5c7_j0_alPHJoRndiNtbZLH3a2-AE9EegL7Dcg",
+      "category": "기타",
       "news": [
         {
-          "title": "장기렌터카 규제 완화…금융사, 시장 판 흔든다",
-          "url": "https://stock.mk.co.kr/news/view/1220715",
-          "source": "매일경제 마켓"
+          "title": "\"엄마와 4살차\"...스테파니 '23세 연상' 남친 공개",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121811180374506",
+          "source": "머니투데이"
         },
         {
-          "title": "[CAR 브리프] 롯데렌탈ㆍ오토노머스에이투지ㆍ유모스원ㆍ벤츠ㆍBMWㆍ아우디ㆍ캐딜락ㆍ혼다ㆍ한국자동차연구원ㆍ타타대우모빌리티ㆍ타이어뱅크ㆍ빈센",
-          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171929197930881",
-          "source": "대한경제"
+          "title": "미운 우리 새끼 : 천무 스테파니, 23살 연상 남자친구 ‘브래디 앤더슨’의 한국 첫 방문",
+          "url": "https://programs.sbs.co.kr/enter/woori/clip/52019/OC485135809",
+          "source": "programs.sbs.co.kr"
         },
         {
-          "title": "롯데렌터카, 신차 장기렌터카 계약기간 확대… 월 부담 낮춰",
-          "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46478",
-          "source": "S저널"
+          "title": "스테파니, 23세 연상 브래디 앤더슨과 러브스토리 공개…\"첫눈에 호감\"",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6392982",
+          "source": "뉴스1"
         }
       ]
     },
     {
-      "keyword": "jersey vs italy",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-20T05:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmSkBb8xz2jJE2u_M_ptyqb6LSwcSm5VA5cUpZzTlXDlkTGXXR9MqjoYPkthY",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "JSY:0/0 (0.0) | Live Cricket Score | ITA vs JSY | icc cwc qualifiers playoff 2026 | Cricket Scoreboard",
-          "url": "https://sports.ndtv.com/cricket/ita-vs-jsy-scorecard-live-cricket-score-icc-cricket-world-cup-qualifiers-playoff-2026-match-26-itje12202026276114",
-          "source": "NDTV Sports"
-        },
-        {
-          "title": "ICC Cricket World Cup Qualifier Play-off - 2026-27",
-          "url": "https://www.cricketnmore.com/cricket-livescore/scorecard/13072011522/icc-cricket-world-cup-qualifier-play-off-1",
-          "source": "Cricketnmore"
-        },
-        {
-          "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
-          "url": "https://www.indiatoday.in/live-score/cricket/italy-jersey-live-cricket-scorecard-276114",
-          "source": "India Today"
-        }
-      ]
-    },
-    {
-      "keyword": "정호연",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-20T05:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIQYY71usQz86LRIUHIkGx4pWbcO9-lP7hTVTUxitfaEu-SNKPEqvgB5CY6QI",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "한국영화제작가협회상...'암살자(들)' 작품상, '가능한 사랑' 감독상",
-          "url": "https://kstar.kbs.co.kr/list_view.html?idx=417228",
-          "source": "KBS연예"
-        },
-        {
-          "title": "이창동 ’가능한 사랑’, 한국영화제작가협회상 4관왕",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218143312PRx",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "수영, 악역으로 일냈다…연기 19년 만에 첫 수상",
-          "url": "https://mobile.newsis.com/view.html?ar_id=NISX20261218_0003914589",
-          "source": "뉴시스"
-        }
-      ]
-    },
-    {
-      "keyword": "강주은",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-20T05:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvwf4C02GzVO0ANjXZb8Fj4HRQtBoebVvzwWnGcpZjlahYaqsH-i88Oyo37uc",
+      "keyword": "대구 눈",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-20T12:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6Xk9aaK2u6TfeC7dxzBR6CBigjuICehWXAaIIiWFac4ECtd6e_pTGnsgBQE4",
       "category": "생활·날씨",
       "news": [
         {
-          "title": "‘전참시’ 강주은, 갤러리 같은 자택 공개…최민수의 과거 셀프 폭로까지",
-          "url": "http://www.jemin.com/news/articleView.html?idxno=853233",
-          "source": "제민일보"
+          "title": "지붕마다 눈 1m ...잦은 폭설에 산간마을 주민들 '한숨'",
+          "url": "https://www.ytn.co.kr/_cs/_ln_0115_202612201608072154_005.html",
+          "source": "YTN"
         },
         {
-          "title": "'전참시' 강주은, 연 매출 600억 '홈쇼핑계 제니'의 본업 현장 大공개",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121917057252377",
+          "title": "대구·경북 일부 지역 대설주의보···도로 곳곳 통제",
+          "url": "https://www.khan.co.kr/article/202612202252001",
+          "source": "경향신문"
+        },
+        {
+          "title": "전국 올겨울 최강 추위…동해안 곳곳 눈비",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261220181432xu5",
+          "source": "연합뉴스TV"
+        }
+      ]
+    },
+    {
+      "keyword": "박보검",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-20T11:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRo9eapxoOwr4FnQBWaq9gkogb0nj0-p1B1vIsMosqGobPORQJ6zbrtaClBAU",
+      "category": "기타",
+      "news": [
+        {
+          "title": "‘전설의 한예종 10학번’ 안은진, 16년 우정 이상이 위해 출격(‘보검매직컬2’)",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/20/GI2DOMDBG44TKMJUMVSTIYZZHA/",
+          "source": "조선일보"
+        },
+        {
+          "title": "박보검, 이상이와 다정한 거울 셀카 공개…훈훈한 형제케미 [N샷]",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6392951",
+          "source": "뉴스1"
+        },
+        {
+          "title": "'보검 매직컬2' 박보검, 생애 첫 어린이 파마에 진땀...안은진 알바생 출격",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/20/2026122010267273919",
           "source": "머니투데이"
-        },
-        {
-          "title": "강주은, 부모님 합가 나선 ♥최민수에 고마움 “5년 설득..30년 납치한 날 갚는다고”",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/20/GRTDQODEGRQWCMTEGNSDCYJWGA/",
-          "source": "Chosunbiz"
         }
       ]
     }
