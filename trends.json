@@ -1,248 +1,166 @@
 {
-  "updatedAt": "2026-12-20T19:08:10.662Z",
+  "updatedAt": "2026-12-20T23:11:04.674Z",
   "summary": [
     {
       "category": "스포츠",
-      "count": 6
+      "count": 4
+    },
+    {
+      "category": "경제",
+      "count": 2
+    },
+    {
+      "category": "IT·과학",
+      "count": 2
+    },
+    {
+      "category": "연예",
+      "count": 1
     },
     {
       "category": "기타",
-      "count": 3
-    },
-    {
-      "category": "정치·사회",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "arsenal vs man utd",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-20T15:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST15SPhuSOAF9iqgOuPw7xxFvaNr3rx38FJ7Vpz21Km34xFZzu4Yz5D0Fyl1c",
-      "category": "스포츠",
+      "keyword": "배당",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "startedAt": "2026-12-20T21:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR42dLDw2Aj4ew1QP0nbFXV4sIaQFq5ray9da0T_QZwW3nMJ-z6eAXCb9ChQg",
+      "category": "경제",
       "news": [
         {
-          "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
-          "source": "BBC"
+          "title": "증권주 배당수익률 8%시대…역대급 실적에 '잔칫상' 예고",
+          "url": "https://www.mk.co.kr/news/stock/12238646",
+          "source": "매일경제"
         },
         {
-          "title": "Team news: Konsa and Hincapie come into defence",
-          "url": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu",
-          "source": "Arsenal.com"
+          "title": "늘어난 실적에 배당도 커진다...연말 배당투자 기대감 '솔솔'",
+          "url": "https://www.mt.co.kr/stock/2026/12/20/2026122011381416603",
+          "source": "머니투데이"
         },
         {
-          "title": "Arsenal v Manchester United: Premier League – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
-          "source": "The Guardian"
+          "title": "연말엔 배당주?…이젠 배당액 보고 나중에 사도 됩니다",
+          "url": "https://www.hankyung.com/article/2026122011931",
+          "source": "한국경제"
         }
       ]
     },
     {
-      "keyword": "알나스르 대 알콜루드 클럽",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-20T15:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ-yR4bOXs3d-7jYYqPV9ONYWtRafXMe-2LqHsumw_vJVyrr0Vtbmw74JWGyQ",
-      "category": "기타",
-      "news": [
-        {
-          "title": "Licensable picture: Besiktas v Caykur Rizespor - Turkish Super Lig",
-          "url": "https://www.reutersconnect.com/item/besiktas-v-caykur-rizespor-turkish-super-lig/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVVlI",
-          "source": "Reuters Connect"
-        },
-        {
-          "title": "Licensable picture: Sarajevo glows in festive lights ahead of New Year holidays",
-          "url": "https://www.reutersconnect.com/item/sarajevo-glows-in-festive-lights-ahead-of-new-year-holidays/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVURT",
-          "source": "Reuters Connect"
-        },
-        {
-          "title": "Turkish Foreign Minister Hakan Fidan",
-          "url": "https://www.reutersconnect.com/item/turkish-foreign-minister-hakan-fidan/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVEg0",
-          "source": "Reuters Connect"
-        }
-      ]
-    },
-    {
-      "keyword": "숲",
+      "keyword": "치어리더",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-20T16:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVE37NQFbbs6HsrIuwxJjbJSPAgwCI5GxKbw3FQcFLhxWeUkOoT6KcoZ5RjvM",
+      "startedAt": "2026-12-20T22:00:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYdW0-HBzIOiefxiLkAv7m67QmJf8ED95vhKPmjLfK4iqg8f5HcJMrnz1D3_8",
       "category": "스포츠",
       "news": [
         {
-          "title": "숲 틈의 크기, 다음 수종을 혼자 결정하지 않는다",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=426630",
-          "source": "비건뉴스"
+          "title": "야구선수·치어리더 커플 탄생…SSG 정동윤, 강지은과 열애",
+          "url": "https://www.newsis.com/view/NISX20261219_0003916023",
+          "source": "뉴시스"
         },
         {
-          "title": "쓰러진 통나무가 어린 나무의 터전 되는 ‘간호목’",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=420211",
-          "source": "비건뉴스"
+          "title": "SSG 정동윤, 치어리더 강지은과 열애…나란히 '스킨십 사진' 올렸다",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6392757",
+          "source": "뉴스1"
         },
         {
-          "title": "'아듀 2026'...한국숲사랑 경기지역, 정기총회·송년회 개최",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787773",
-          "source": "국제뉴스"
+          "title": "발표 대신 사진 한 장…강지은, SSG 투수 정동윤과 열애",
+          "url": "https://www.mk.co.kr/news/entertain/12238417",
+          "source": "매일경제"
         }
       ]
     },
     {
-      "keyword": "우니온 베를린 대 호펜하임",
+      "keyword": "이자",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-20T16:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ51sGJgfbyF2REXePUkk-2H7uDLe26GAYsY4nvGZ6ZJGZTq9pS4j-Y7u-IDRA",
+      "startedAt": "2026-12-20T22:00:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWjuFxKbJxazHtJTR32YjX7L54X3rTgTm29ozSvcjXcLsBlYrmKe6-rURvTvo",
+      "category": "경제",
+      "news": [
+        {
+          "title": "집값 내리고 성장전망 밝은데…내년 대출규제 어떻게",
+          "url": "https://www.yna.co.kr/view/AKR20261219034500002",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "[목멱칼럼]대출을 묶었더니 이자가 뛰었다",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01105366645680816&mediaCodeNo=257",
+          "source": "이데일리"
+        },
+        {
+          "title": "새해 대출 한도 다시 받는 은행들…대출 숨통 트이나",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916445",
+          "source": "뉴시스"
+        }
+      ]
+    },
+    {
+      "keyword": "유해란",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-20T21:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTIHzo31D6aZg_1pPkn4zC05l7deF4MZ6m9byENwtm6KzkXU6NpW0gMLrJt_Q",
       "category": "스포츠",
       "news": [
         {
-          "title": "우니온 베를린, 호펜하임에 1-5 완패…정우영 선발 출전",
-          "url": "https://news.jkn.co.kr/post/1181671",
-          "source": "재경일보"
+          "title": "희비 교차한 여자골프 윤이나·유해란·고진영 [LPGA]",
+          "url": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022906",
+          "source": "골프한국"
         },
         {
-          "title": "우니온 베를린, 호펜하임에 1-5 대패…리그 6연패",
-          "url": "https://news.jkn.co.kr/post/1181674",
-          "source": "재경일보"
+          "title": "요동친 女골프 ‘세계 톱100’ 일본 24명, 미국 12명 두 배…그래도 20년 지킨 1위 한국 ‘톱100 30명’ [오태식의 골프이야기]",
+          "url": "https://www.golfdigest.co.kr/news/articleView.html?idxno=47100",
+          "source": "골프다이제스트코리아"
+        },
+        {
+          "title": "[롤렉스 랭킹-12월 15일] 여자골프 세계랭킹 톱10",
+          "url": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82455",
+          "source": "골프타임즈"
         }
       ]
     },
     {
-      "keyword": "pl",
+      "keyword": "삼성e&a",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-20T21:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRhv5eSaCKY-AuQD2_0aJFjLuvF4oTYeU6Hm-StIStR3VkaUhi_XF4DKEx03g",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "건설사 다 죽는다는데…'반도체 24조 잭팟' 터질 회사 정체 [분석+]",
+          "url": "https://www.hankyung.com/article/2026122010427",
+          "source": "한국경제"
+        },
+        {
+          "title": "삼성E&A, 삼성전자서 24조원 추가 수주 전망…코스맥스 목표가 올리고 오리온 내려",
+          "url": "https://www.mt.co.kr/stock/2026/12/20/2026122010015021413",
+          "source": "머니투데이"
+        },
+        {
+          "title": "\"삼성E&A, 그룹사 발주에 내년 매출 13조 추정\" 유안타證",
+          "url": "https://www.fnnews.com/news/202612201435109724",
+          "source": "파이낸셜뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "유튜버",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-20T17:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_tzcf0dHqbneLC47zDwBXJMz39enchIYMS8VhNffUZoW-vt0AAbXbm4NNT1E",
-      "category": "기타",
+      "startedAt": "2026-12-20T22:00:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9Oxz5YHw8PNHoXMCIBm93ik35KLQ0iN2EBMoVmT6Rje1tB0_cX7Q5UPANJNQ",
+      "category": "IT·과학",
       "news": [
         {
-          "title": "Zwrot w Kongresie USA. Polska może na tym skorzystać",
-          "url": "https://wiadomosci.onet.pl/swiat/kluczowa-ustawa-w-usa-utknela-polska-czeka-na-ruch-w-styczniu/bwkqm4z",
-          "source": "Wiadomości Onet"
+          "title": "게임 펀딩으로 5,000만 엔 모은 日 유튜버, 개발 중단",
+          "url": "https://www.gamemeca.com/view.php?gid=1786032",
+          "source": "게임메카"
         },
-        {
-          "title": "Porażka Trumpa i Hegsetha. Senat odmówił prac nad kluczową ustawą",
-          "url": "https://defence24.pl/polityka-obronna/porazka-trumpa-i-hegsetha-senat-odmowil-prac-nad-kluczowa-ustawa",
-          "source": "Defence24"
-        },
-        {
-          "title": "Republikanie zwrócili się przeciw Trumpowi. Nie pozwolili na zwiększenie finansowania Pentagonu",
-          "url": "https://biznes.interia.pl/polityka/news-trumpowi-nie-udalo-sie-zwiekszyc-wydatkow-na-wojne-senat-odm,nId,23590827",
-          "source": "Interia Biznes"
-        }
-      ]
-    },
-    {
-      "keyword": "อาร์เซนอล พบ แมนยู",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-20T16:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPjhzqLb6Bbcybtokh7VXoAy8H2zEIHMgtr4w9fIr1MiFpdcR3w0d5yTIuXjA",
-      "category": "기타",
-      "news": [
-        {
-          "title": "LIVE ดูบอลสด อาร์เซนอล พบ แมนยู บอลวันนี้ (20 ธ.ค. 69) 23.30 น. พรีเมียร์ลีก 2026-27",
-          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2976999",
-          "source": "Thairath.co.th"
-        },
-        {
-          "title": "ปืนหืดจับ! ทุบผี3-2ส่งร่วงบ๊วยพรีเมียร์ลีก",
-          "url": "https://www.naewna.com/n/sports/281014/",
-          "source": "แนวหน้า"
-        },
-        {
-          "title": "\"เต้ยเป๋าตุง\" ฟันธง (20 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
-          "url": "https://siamrath.co.th/sports/342828",
-          "source": "สยามรัฐ"
-        }
-      ]
-    },
-    {
-      "keyword": "arsenal đấu với man utd",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-20T16:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ02R91IuzAAB0yn1r7PeEjc4a1lHLhjjEYuFoNZ6YNW0S5oIP6q15YNdewVM",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Pochettino bày tỏ về Rashford và hàng thủ MU trước trận Arsenal",
-          "url": "https://yeuthethao.net.vn/pochettino-bay-to-ve-rashford-va-hang-thu-mu-truoc-tran-arsenal-d907055.html",
-          "source": "yeuthethao.net.vn"
-        },
-        {
-          "title": "Erling Haaland bức xúc lên tiếng về tranh cãi trận Arsenal vs MU",
-          "url": "https://thethao247.vn/461-erling-haaland-buc-xuc-len-tieng-ve-tranh-cai-tran-arsenal-vs-mu-c2-d452477.html",
-          "source": "Thể Thao 247"
-        },
-        {
-          "title": "Trực tiếp Arsenal vs MU, 23h30 ngày 20/12: Hai số phận",
-          "url": "https://www.vietnam.vn/truc-tiep-arsenal-vs-mu-23h30-ngay-20-12-hai-so-phan",
-          "source": "Vietnam.vn"
-        }
-      ]
-    },
-    {
-      "keyword": "al-nassr vs al kholood",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-20T16:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6KxgxTs7nxxhDfJIZ_Oea3buXVbsGjo4kJjk4V_kiJZ-WppakLGhx2lethyw",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Licensable picture: Bundesliga - 1. FC Union Berlin v TSG 1899 Hoffenheim",
-          "url": "https://www.reutersconnect.com/item/bundesliga-1-fc-union-berlin-v-tsg-1899-hoffenheim/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxRlNHNjM",
-          "source": "Reuters Connect"
-        },
-        {
-          "title": "Licensable picture: Ministry of Health issues a sanitary alert for Chile's Santiago Metropolitan Regio",
-          "url": "https://www.reutersconnect.com/item/ministry-of-health-issues-a-sanitary-alert-for-chiles-santiago-metropolitan-regio/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlNCUEE4WlUwUw",
-          "source": "Reuters Connect"
-        },
-        {
-          "title": "Licensable picture: The French Foreign Minister Jean-Noel Barrot visits the Church of Nativity in Bethlehem",
-          "url": "https://www.reutersconnect.com/item/the-french-foreign-minister-jean-noel-barrot-visits-the-church-of-nativity-in-bethlehem/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlNCUEFYWjJNRA",
-          "source": "Reuters Connect"
-        }
-      ]
-    },
-    {
-      "keyword": "celta vs atlético",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-20T16:00:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6tk0UdPjIBhH83E9aPWVwKj4XK2KMyZf9lIQNdq_y5hXXAOrKbO18BL-RqmA",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "La asistencia involuntaria de Cuti Romero hizo reencontrar con el triunfo al Atlético de Madrid, sin Julián Alvarez, contra el Celta",
-          "url": "https://www.clarin.com/deportes/celta-vigo-vs-atletico-madrid-cuti-romero-julian-alvarez-resultado-va-minuto-minuto_0_vaFutVkils.html",
-          "source": "Clarin.com"
-        },
-        {
-          "title": "Marcos Llorente rompe 847 días sin marcar en LaLiga con un golazo",
-          "url": "https://www.tufutbolero.com/novedades/marcos-llorente-rompe-847-dias-sin-marcar-en-laliga-con-un-g-3bceff",
-          "source": "Tu Futbolero"
-        },
-        {
-          "title": "¡EN VIVO! Arsenal y Manchester United juegan un partidazo en la Premier League",
-          "url": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17661804/arsenal-vs-manchester-united-por-la-premier-league-equipo-fecha-hora-y-tv-en-vivo",
-          "source": "ESPN Deportes"
-        }
-      ]
-    },
-    {
-      "keyword": "대진연",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-20T15:50:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkBk3DXefFNndpiORkKDU-MikhO6BHS3FavQzGtv4Fl4dpeZZVCs_zNjuhO4o",
-      "category": "정치·사회",
-      "news": [
         {
           "title": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
           "url": "https://www.yna.co.kr/view/AKR20261219038900004",
@@ -252,11 +170,90 @@
           "title": "조희대 대법원장 탄핵 찬반 집회 대학가 확산…외부 정치세력 개입 우려",
           "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787700",
           "source": "국제뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "klasemen arsenal vs manchester united f.c.",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-20T21:20:00.000Z",
+      "picture": "",
+      "category": "스포츠",
+      "news": []
+    },
+    {
+      "keyword": "사랑이 온다",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-20T21:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-qxMQVSUiAeHGTvF_RQdWNhJNQVBqs58RBSNITDTCkcih4mgHUv1UPAqrzfs",
+      "category": "연예",
+      "news": [
+        {
+          "title": "41화 하이라이트] ＂지켜줄 수 있을까요＂배정남에게 박유나를 부탁하는 권해효 [사랑이 온다] | KBS 261220 방송",
+          "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026215379-01-000_MFSC14&program_code=T2026-0039&program_id=PS-2026215379-01-000&section_code=03&broadcast_complete_yn=N&section_id=27798",
+          "source": "대한민국 대표 공영미디어 KBS"
         },
         {
-          "title": "시국선언 논란의 대진연…혈세 1500만원의 연결고리 [혈세 누수 탐지기]",
-          "url": "https://www.hankyung.com/article/202612189286H",
-          "source": "한국경제"
+          "title": "‘사랑이 온다’ 양대혁, 협박 폭로에 양육권 재판 포기",
+          "url": "https://www.jejutwn.com/news/article.html?no=465773",
+          "source": "제주교통복지신문"
+        },
+        {
+          "title": "‘사랑이 온다’ 하석진, 친부 따른 안희연 子에 무너졌지만…“누구한테도 안 뺏겨” 결심",
+          "url": "https://sports.khan.co.kr/article/202612202143003",
+          "source": "스포츠경향"
+        }
+      ]
+    },
+    {
+      "keyword": "deportivo đấu với real madrid",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-20T22:00:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZKGIvUKMSy9I6S7b9MWFlbHO0lhCGzMV84xSh_Xpm595kZqA-zZVnMU0oi9s",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Video bóng đá Deportivo - Real Madrid: Mbappe, Bellingham bùng nổ (La Liga)",
+          "url": "https://www.24h.com.vn/bong-da/video-bong-da-deportivo-real-madrid-mbappe-bellingham-bung-no-la-liga-c48a1820813.html",
+          "source": "Tin tức 24h"
+        },
+        {
+          "title": "拉科鲁尼亚对阵皇家马德里直播：皇家马德里将比分扩大至0-3",
+          "url": "https://www.vietnam.vn/zh-cn/truc-tieptruc-tiep-deportivo-la-coruna-vs-real-madrid-real-madrid-noi-rong-cach-biet-0-3",
+          "source": "Vietnam.vn"
+        },
+        {
+          "title": "Trực tiếp Deportivo La Coruna vs Real Madrid: Real Madrid dẫn 3-0",
+          "url": "https://baonghean.vn/truc-tiep-deportivo-la-coruna-vs-real-madrid-real-madrid-dan-3-0-10358408.html",
+          "source": "Báo Nghệ An"
+        }
+      ]
+    },
+    {
+      "keyword": "депортиво – реал мадрид",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-20T22:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTs-vk9w7XfViSXGeDQFrZCOV_7xJm_T2rcjjQKrCILqxYYHz_cnOQTYlgau_s",
+      "category": "기타",
+      "news": [
+        {
+          "title": "Депортиво — Реал Мадрид: прогноз (кэф 2.23) и составы команд 20 декабря 2026",
+          "url": "https://stavka.tv/matches/soccer/20-12-2026-rc-deportivo-de-a-coruna-real-madrid",
+          "source": "Ставка ТВ"
+        },
+        {
+          "title": "«Депортиво» — «Реал». Прогноз: вечер ностальгии в Ла-Корунье",
+          "url": "https://www.championat.ru/bets/article-6745214-deportivo-real-madrid-prognoz-na-match-primery-20-dekabrya-2026-goda.html",
+          "source": "https://www.championat.ru/"
+        },
+        {
+          "title": "Ла Лига. Мбаппе дважды наказал Депортиво в свой день рождения: Реал завершил год уверенной победой",
+          "url": "https://www.ua-football.com/foreign/spain/1797803051-la-liga-mbappe-dvazhdy-nakazal-deportivo-v-svoy-den-rozhdeniya-real-zavershil-god-uverennoy-pobedoy.html",
+          "source": "UA-Football"
         }
       ]
     }
