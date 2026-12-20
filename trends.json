@@ -1,271 +1,262 @@
 {
-  "updatedAt": "2026-12-20T14:09:53.138Z",
+  "updatedAt": "2026-12-20T19:08:10.662Z",
   "summary": [
     {
+      "category": "스포츠",
+      "count": 6
+    },
+    {
       "category": "기타",
-      "count": 5
+      "count": 3
     },
     {
       "category": "정치·사회",
-      "count": 2
-    },
-    {
-      "category": "경제",
-      "count": 2
-    },
-    {
-      "category": "생활·날씨",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "상자",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-20T11:50:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdjZGA3UsCTZTaVfxo5K1RVsGGb5cLtP-i3dukkdGd2wCascb0u99PVUUPdwo",
+      "keyword": "arsenal vs man utd",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-20T15:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST15SPhuSOAF9iqgOuPw7xxFvaNr3rx38FJ7Vpz21Km34xFZzu4Yz5D0Fyl1c",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
+          "source": "BBC"
+        },
+        {
+          "title": "Team news: Konsa and Hincapie come into defence",
+          "url": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu",
+          "source": "Arsenal.com"
+        },
+        {
+          "title": "Arsenal v Manchester United: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
+          "source": "The Guardian"
+        }
+      ]
+    },
+    {
+      "keyword": "알나스르 대 알콜루드 클럽",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-20T15:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ-yR4bOXs3d-7jYYqPV9ONYWtRafXMe-2LqHsumw_vJVyrr0Vtbmw74JWGyQ",
       "category": "기타",
       "news": [
         {
-          "title": "이사 상자 재사용부터 재활용까지…미시간 켄트 카운티 안내",
-          "url": "https://www.vegannews.co.kr/mobile/article.html?no=426325",
+          "title": "Licensable picture: Besiktas v Caykur Rizespor - Turkish Super Lig",
+          "url": "https://www.reutersconnect.com/item/besiktas-v-caykur-rizespor-turkish-super-lig/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVVlI",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "Licensable picture: Sarajevo glows in festive lights ahead of New Year holidays",
+          "url": "https://www.reutersconnect.com/item/sarajevo-glows-in-festive-lights-ahead-of-new-year-holidays/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVURT",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "Turkish Foreign Minister Hakan Fidan",
+          "url": "https://www.reutersconnect.com/item/turkish-foreign-minister-hakan-fidan/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVEg0",
+          "source": "Reuters Connect"
+        }
+      ]
+    },
+    {
+      "keyword": "숲",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-20T16:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVE37NQFbbs6HsrIuwxJjbJSPAgwCI5GxKbw3FQcFLhxWeUkOoT6KcoZ5RjvM",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "숲 틈의 크기, 다음 수종을 혼자 결정하지 않는다",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=426630",
           "source": "비건뉴스"
         },
         {
-          "title": "쿠팡 \"'딸기 전용 트레이'로 온실가스 연간 138.6t 감축 예상\"",
-          "url": "https://www.yna.co.kr/view/AKR20261220017500030",
-          "source": "연합뉴스"
+          "title": "쓰러진 통나무가 어린 나무의 터전 되는 ‘간호목’",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=420211",
+          "source": "비건뉴스"
         },
         {
-          "title": "쿠팡, 딸기 운반상자 바꿨더니…트럭 한 대에 40% 더 싣는다",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008140",
-          "source": "아시아투데이"
+          "title": "'아듀 2026'...한국숲사랑 경기지역, 정기총회·송년회 개최",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787773",
+          "source": "국제뉴스"
         }
       ]
     },
     {
-      "keyword": "금정산",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-20T11:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfu22rW50Qf4-qMJ7yERjh2NZonGLGamHZjVgPrI2_vpq30Pco67FV1jE-Ckk",
-      "category": "기타",
-      "news": [
-        {
-          "title": "부산 올겨울 첫눈…금정산 국립공원에는 함박눈 내려",
-          "url": "https://www.yna.co.kr/view/AKR20261220040800051",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "부산에 올겨울 첫눈 내렸다",
-          "url": "https://mobile.busan.com/view/busan/view.php?code=2026122016170508031",
-          "source": "부산일보"
-        },
-        {
-          "title": "부산 금정산에 눈 펑펑…국립공원 지정 후 첫 함박눈",
-          "url": "https://www.news1.kr/local/busan-gyeongnam/6392824",
-          "source": "뉴스1"
-        }
-      ]
-    },
-    {
-      "keyword": "대한민국 청와대",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-20T12:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR25j7gz9mCEcuXeRTUvdNHXPqLuyFUC_zqodllt4QxJGgJMtT34y7fv5XH_ig",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "공항 도착 행사 (마이애미 국제공항) - 사진 | 멀티미디어",
-          "url": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74861",
-          "source": "대한민국 정책브리핑"
-        },
-        {
-          "title": "강경화 대사와 인사 나누는 김혜경 여사",
-          "url": "https://www.news1.kr/photos/8272185",
-          "source": "뉴스1"
-        },
-        {
-          "title": "강경화 주미국대사와 인사하는 이재명 대통령 부부",
-          "url": "https://www.newsis.com/view/NISI20261220_0021574151",
-          "source": "뉴시스"
-        }
-      ]
-    },
-    {
-      "keyword": "에코프로비엠",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-20T12:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0OL841IzNTXv2TuKwRxmAevLspPIo7Hx3OTQPydUi_fMfnpfXQ_hHYWExjg",
-      "category": "경제",
-      "news": [
-        {
-          "title": "에코프로 주가 100원 상승 후 장마감",
-          "url": "https://m.anewsa.com/article_sub3.php?number=3230074&type=&mobile=",
-          "source": "아시아뉴스통신"
-        },
-        {
-          "title": "에코프로비엠, 애프터마켓서 10만원…월요일 거래서 안착 여부 주목",
-          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637898",
-          "source": "CBC뉴스"
-        },
-        {
-          "title": "에코프로 최근 5거래일 주가 등락 현황",
-          "url": "https://www.joongangenews.com/news/articleView.html?idxno=572287",
-          "source": "중앙이코노미뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "레드 데드 리뎀션 2",
+      "keyword": "우니온 베를린 대 호펜하임",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-20T12:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQelzD3_hLmzIxJLXYN60gD2tuO_H9jKVW7mj1Y4sLMeu7tTQsbP2XwjmJboDM",
-      "category": "기타",
+      "startedAt": "2026-12-20T16:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ51sGJgfbyF2REXePUkk-2H7uDLe26GAYsY4nvGZ6ZJGZTq9pS4j-Y7u-IDRA",
+      "category": "스포츠",
       "news": [
         {
-          "title": "Red Dead Redemption Fan Spends Three Years Remastering Rockstar’s Classic, Adding Volumetric Clouds, Smarter NPCs, Improved Graphics, And More",
-          "url": "https://wccftech.com/red-dead-redemption-fan-spends-three-years-remastering-rockstars-classic-adding-volumetric-clouds-smarter-npcs-improved-graphics-and-more/",
-          "source": "Wccftech"
+          "title": "우니온 베를린, 호펜하임에 1-5 완패…정우영 선발 출전",
+          "url": "https://news.jkn.co.kr/post/1181671",
+          "source": "재경일보"
         },
         {
-          "title": "Reality Redemption: A major Red Dead Redemption mod",
-          "url": "https://karlobag.eu/en/technology/reality-redemption-transforms-red-dead-redemption-with-free-graphics-ai-and-game-fmmb1/",
-          "source": "KarloBag.eu"
-        },
-        {
-          "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
-          "source": "PC Gamer"
+          "title": "우니온 베를린, 호펜하임에 1-5 대패…리그 6연패",
+          "url": "https://news.jkn.co.kr/post/1181674",
+          "source": "재경일보"
         }
       ]
     },
     {
-      "keyword": "사고",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-20T12:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX1komsGwZ08kEgElLNyH3w43N98HBVuckDzzkC6eLdmgpxwd4Ati1R3QG3Tw",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "충청북도, 도로 살얼음 사고 예방 집중 관리",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743414",
-          "source": "KBS 뉴스"
-        },
-        {
-          "title": "경남도, 겨울철 대설·한파 대응 도로안전 확보 총력",
-          "url": "https://www.newsis.com/view/NISX20261218_0003915007",
-          "source": "뉴시스"
-        },
-        {
-          "title": "`도로 위 암살자` 블랙아이스 막아라… 합천군, 고갯길부터 경로당까지 점검",
-          "url": "https://www.imaeil.com/page/view/2026121810032295400",
-          "source": "매일신문"
-        }
-      ]
-    },
-    {
-      "keyword": "집",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-20T12:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRir41ta5yr3UnFuA-KxVLPoPo79vcVUPweBZAJ5mGyFe_zgMUsbL8DpL_3XyI",
-      "category": "경제",
-      "news": [
-        {
-          "title": "노도강 집주인들 앞다퉈 집 파는데…강남은 '뜻밖의 선택'",
-          "url": "https://www.hankyung.com/article/2026122012921",
-          "source": "한국경제"
-        },
-        {
-          "title": "고금리·보유세에 서울 아파트값 주춤…양도세 개편 전 매도 주목",
-          "url": "https://www.sedaily.com/article/20128723",
-          "source": "서울경제"
-        },
-        {
-          "title": "\"드디어 집값 올랐다\"…20년 넘게 버틴 노도강 집주인 매도 2배 폭증",
-          "url": "https://www.mt.co.kr/estate/2026/12/15/2026121415185251800",
-          "source": "머니투데이"
-        }
-      ]
-    },
-    {
-      "keyword": "브래디 앤더슨",
+      "keyword": "pl",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-20T13:00:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZgaYYTTMfYmlgl537jlA-i5c7_j0_alPHJoRndiNtbZLH3a2-AE9EegL7Dcg",
+      "startedAt": "2026-12-20T17:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_tzcf0dHqbneLC47zDwBXJMz39enchIYMS8VhNffUZoW-vt0AAbXbm4NNT1E",
       "category": "기타",
       "news": [
         {
-          "title": "\"엄마와 4살차\"...스테파니 '23세 연상' 남친 공개",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121811180374506",
-          "source": "머니투데이"
+          "title": "Zwrot w Kongresie USA. Polska może na tym skorzystać",
+          "url": "https://wiadomosci.onet.pl/swiat/kluczowa-ustawa-w-usa-utknela-polska-czeka-na-ruch-w-styczniu/bwkqm4z",
+          "source": "Wiadomości Onet"
         },
         {
-          "title": "미운 우리 새끼 : 천무 스테파니, 23살 연상 남자친구 ‘브래디 앤더슨’의 한국 첫 방문",
-          "url": "https://programs.sbs.co.kr/enter/woori/clip/52019/OC485135809",
-          "source": "programs.sbs.co.kr"
+          "title": "Porażka Trumpa i Hegsetha. Senat odmówił prac nad kluczową ustawą",
+          "url": "https://defence24.pl/polityka-obronna/porazka-trumpa-i-hegsetha-senat-odmowil-prac-nad-kluczowa-ustawa",
+          "source": "Defence24"
         },
         {
-          "title": "스테파니, 23세 연상 브래디 앤더슨과 러브스토리 공개…\"첫눈에 호감\"",
-          "url": "https://www.news1.kr/entertain/broadcast-tv/6392982",
-          "source": "뉴스1"
+          "title": "Republikanie zwrócili się przeciw Trumpowi. Nie pozwolili na zwiększenie finansowania Pentagonu",
+          "url": "https://biznes.interia.pl/polityka/news-trumpowi-nie-udalo-sie-zwiekszyc-wydatkow-na-wojne-senat-odm,nId,23590827",
+          "source": "Interia Biznes"
         }
       ]
     },
     {
-      "keyword": "대구 눈",
+      "keyword": "อาร์เซนอล พบ แมนยู",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-20T12:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6Xk9aaK2u6TfeC7dxzBR6CBigjuICehWXAaIIiWFac4ECtd6e_pTGnsgBQE4",
-      "category": "생활·날씨",
+      "startedAt": "2026-12-20T16:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPjhzqLb6Bbcybtokh7VXoAy8H2zEIHMgtr4w9fIr1MiFpdcR3w0d5yTIuXjA",
+      "category": "기타",
       "news": [
         {
-          "title": "지붕마다 눈 1m ...잦은 폭설에 산간마을 주민들 '한숨'",
-          "url": "https://www.ytn.co.kr/_cs/_ln_0115_202612201608072154_005.html",
-          "source": "YTN"
+          "title": "LIVE ดูบอลสด อาร์เซนอล พบ แมนยู บอลวันนี้ (20 ธ.ค. 69) 23.30 น. พรีเมียร์ลีก 2026-27",
+          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2976999",
+          "source": "Thairath.co.th"
         },
         {
-          "title": "대구·경북 일부 지역 대설주의보···도로 곳곳 통제",
-          "url": "https://www.khan.co.kr/article/202612202252001",
-          "source": "경향신문"
+          "title": "ปืนหืดจับ! ทุบผี3-2ส่งร่วงบ๊วยพรีเมียร์ลีก",
+          "url": "https://www.naewna.com/n/sports/281014/",
+          "source": "แนวหน้า"
         },
         {
-          "title": "전국 올겨울 최강 추위…동해안 곳곳 눈비",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261220181432xu5",
-          "source": "연합뉴스TV"
+          "title": "\"เต้ยเป๋าตุง\" ฟันธง (20 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
+          "url": "https://siamrath.co.th/sports/342828",
+          "source": "สยามรัฐ"
         }
       ]
     },
     {
-      "keyword": "박보검",
+      "keyword": "arsenal đấu với man utd",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-20T16:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ02R91IuzAAB0yn1r7PeEjc4a1lHLhjjEYuFoNZ6YNW0S5oIP6q15YNdewVM",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Pochettino bày tỏ về Rashford và hàng thủ MU trước trận Arsenal",
+          "url": "https://yeuthethao.net.vn/pochettino-bay-to-ve-rashford-va-hang-thu-mu-truoc-tran-arsenal-d907055.html",
+          "source": "yeuthethao.net.vn"
+        },
+        {
+          "title": "Erling Haaland bức xúc lên tiếng về tranh cãi trận Arsenal vs MU",
+          "url": "https://thethao247.vn/461-erling-haaland-buc-xuc-len-tieng-ve-tranh-cai-tran-arsenal-vs-mu-c2-d452477.html",
+          "source": "Thể Thao 247"
+        },
+        {
+          "title": "Trực tiếp Arsenal vs MU, 23h30 ngày 20/12: Hai số phận",
+          "url": "https://www.vietnam.vn/truc-tiep-arsenal-vs-mu-23h30-ngay-20-12-hai-so-phan",
+          "source": "Vietnam.vn"
+        }
+      ]
+    },
+    {
+      "keyword": "al-nassr vs al kholood",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-20T16:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6KxgxTs7nxxhDfJIZ_Oea3buXVbsGjo4kJjk4V_kiJZ-WppakLGhx2lethyw",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Licensable picture: Bundesliga - 1. FC Union Berlin v TSG 1899 Hoffenheim",
+          "url": "https://www.reutersconnect.com/item/bundesliga-1-fc-union-berlin-v-tsg-1899-hoffenheim/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxRlNHNjM",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "Licensable picture: Ministry of Health issues a sanitary alert for Chile's Santiago Metropolitan Regio",
+          "url": "https://www.reutersconnect.com/item/ministry-of-health-issues-a-sanitary-alert-for-chiles-santiago-metropolitan-regio/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlNCUEE4WlUwUw",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "Licensable picture: The French Foreign Minister Jean-Noel Barrot visits the Church of Nativity in Bethlehem",
+          "url": "https://www.reutersconnect.com/item/the-french-foreign-minister-jean-noel-barrot-visits-the-church-of-nativity-in-bethlehem/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlNCUEFYWjJNRA",
+          "source": "Reuters Connect"
+        }
+      ]
+    },
+    {
+      "keyword": "celta vs atlético",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-20T11:50:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRo9eapxoOwr4FnQBWaq9gkogb0nj0-p1B1vIsMosqGobPORQJ6zbrtaClBAU",
-      "category": "기타",
+      "startedAt": "2026-12-20T16:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6tk0UdPjIBhH83E9aPWVwKj4XK2KMyZf9lIQNdq_y5hXXAOrKbO18BL-RqmA",
+      "category": "스포츠",
       "news": [
         {
-          "title": "‘전설의 한예종 10학번’ 안은진, 16년 우정 이상이 위해 출격(‘보검매직컬2’)",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/20/GI2DOMDBG44TKMJUMVSTIYZZHA/",
-          "source": "조선일보"
+          "title": "La asistencia involuntaria de Cuti Romero hizo reencontrar con el triunfo al Atlético de Madrid, sin Julián Alvarez, contra el Celta",
+          "url": "https://www.clarin.com/deportes/celta-vigo-vs-atletico-madrid-cuti-romero-julian-alvarez-resultado-va-minuto-minuto_0_vaFutVkils.html",
+          "source": "Clarin.com"
         },
         {
-          "title": "박보검, 이상이와 다정한 거울 셀카 공개…훈훈한 형제케미 [N샷]",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6392951",
-          "source": "뉴스1"
+          "title": "Marcos Llorente rompe 847 días sin marcar en LaLiga con un golazo",
+          "url": "https://www.tufutbolero.com/novedades/marcos-llorente-rompe-847-dias-sin-marcar-en-laliga-con-un-g-3bceff",
+          "source": "Tu Futbolero"
         },
         {
-          "title": "'보검 매직컬2' 박보검, 생애 첫 어린이 파마에 진땀...안은진 알바생 출격",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/20/2026122010267273919",
-          "source": "머니투데이"
+          "title": "¡EN VIVO! Arsenal y Manchester United juegan un partidazo en la Premier League",
+          "url": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17661804/arsenal-vs-manchester-united-por-la-premier-league-equipo-fecha-hora-y-tv-en-vivo",
+          "source": "ESPN Deportes"
+        }
+      ]
+    },
+    {
+      "keyword": "대진연",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-20T15:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkBk3DXefFNndpiORkKDU-MikhO6BHS3FavQzGtv4Fl4dpeZZVCs_zNjuhO4o",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
+          "url": "https://www.yna.co.kr/view/AKR20261219038900004",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "조희대 대법원장 탄핵 찬반 집회 대학가 확산…외부 정치세력 개입 우려",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787700",
+          "source": "국제뉴스"
+        },
+        {
+          "title": "시국선언 논란의 대진연…혈세 1500만원의 연결고리 [혈세 누수 탐지기]",
+          "url": "https://www.hankyung.com/article/202612189286H",
+          "source": "한국경제"
         }
       ]
     }
