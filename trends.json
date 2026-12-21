@@ -1,271 +1,279 @@
 {
-  "updatedAt": "2026-12-21T12:44:45.841Z",
+  "updatedAt": "2026-12-21T21:31:26.967Z",
   "summary": [
     {
-      "category": "정치·사회",
-      "count": 4
+      "category": "스포츠",
+      "count": 3
     },
     {
       "category": "기타",
-      "count": 4
+      "count": 3
+    },
+    {
+      "category": "정치·사회",
+      "count": 1
     },
     {
       "category": "IT·과학",
       "count": 1
     },
     {
-      "category": "스포츠",
+      "category": "경제",
+      "count": 1
+    },
+    {
+      "category": "연예",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "앤트로픽",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-21T09:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyF5Tz5t0NK_F8sPrwoCpPZIGOhFlm1uTkKGJtRIvrARymINVkvpJ8Ww6syDU",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "AI 안전인가 경쟁 봉쇄인가…앤트로픽 연구 제한 논란",
-          "url": "https://zdnet.co.kr/view/?no=20261221091546",
-          "source": "지디넷코리아"
-        },
-        {
-          "title": "앤트로픽 사전학습 연구 차단에 '사다리 걷어차기' 비판",
-          "url": "https://www.yna.co.kr/view/AKR20261221113700009",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "\"기술 공유로 성장해놓고 사다리 걷어 차\"…앤스로픽에 뿔난 실리콘밸리",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/21/PUJYTGUFUJG2ZMNB5PWJWBPQW4/",
-          "source": "조선일보"
-        }
-      ]
-    },
-    {
-      "keyword": "부산 kcc 대 창원 lg",
+      "keyword": "첼시 대 애스턴 빌라",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-21T09:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4x5APB7kh5VQbvqNBLhXOF_XM2dlFYv63jERgPYaltbD8GpY3oWGC0DgGbBQ",
+      "startedAt": "2026-12-21T19:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6weGaYvFNeH7FoEWVDMIzU9ZuH2IHkDzowXUNJ7Y8vN8qMuHlODkNML9putM",
       "category": "스포츠",
       "news": [
         {
-          "title": "프로농구 LG, KCC 꺾고 5연승·4위 도약…마레이 트리플더블",
-          "url": "https://www.newsis.com/view/NISX20261221_0003918326",
-          "source": "뉴시스"
+          "title": "‘승점 1점 차’ 첼시·애스턴 빌라, 22일 새벽 스탬퍼드 브리지 격돌",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854081",
+          "source": "제민일보"
         },
         {
-          "title": "[현장인터뷰] 주말 충격 2연패. KT 문경은 감독의 진단 \"다음 주 하윤기 복귀. 조직력 정돈 늦춰지고 있다\"",
-          "url": "https://www.chosun.com/sports/basketball/2026/12/20/GI3WGY3CGI3GIYJQMEZGEODFGU/",
-          "source": "조선일보"
+          "title": "첼시 vs 아스톤 빌라 예측: 골 잔치",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-chelsea-vs-aston-villa-thet-dai-tiec-ban-thang",
+          "source": "Vietnam.vn"
         },
         {
-          "title": "부산 KCC, 5명 두 자릿수 득점에도…LG에 4점 차 석패",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261221.99099007086",
-          "source": "국제신문"
+          "title": "6경기 5골 3도움 찍고 쓰러졌던 골잡이… 첼시가 두 달간 애타게 기다린 주앙 페드루가 돌아온다",
+          "url": "https://www.besteleven.com/news/articleView.html?idxno=315008",
+          "source": "베스트일레븐"
         }
       ]
     },
     {
-      "keyword": "천대엽",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-21T08:50:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3O7r0go5SsjIu5mt7GTFr2avaRpYzO_wcVQ1Jx-0A3MKk0GclPQtmDfsytsc",
-      "category": "정치·사회",
+      "keyword": "레알 마드리드 cf",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-21T19:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8c4yPJffzKzzN10Vcyca4dQfzU8PmrFP6y6vV8CPskQ_v7Txk5tHw6wXwYb0",
+      "category": "스포츠",
       "news": [
         {
-          "title": "[속보]천대엽 대법원장 권한대행, 전원합의체 심리 진행한다…법원장 인사는 보류",
-          "url": "https://www.khan.co.kr/article/202612211654001",
-          "source": "경향신문"
+          "title": "'음바페 생일 멀티골·1도움' 레알 마드리드, 데포르티보 3-0 완파…라리가 2위·바르셀로나와 8점 차",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853826",
+          "source": "제민일보"
         },
         {
-          "title": "\"전합 심리·법관 인사 가능\"...권한대행 업무범위 '현상유지' 초점",
-          "url": "https://www.ytn.co.kr/_ln/0103_202612212036347385",
-          "source": "YTN"
+          "title": "18경기 17골, 그런데 7골 차 득점 2위… 음바페는 하피냐가 밉다",
+          "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218118",
+          "source": "풋볼리스트"
         },
         {
-          "title": "대법 \"전합 심리·선고 사건 결정 예정‥법원장 인사는 보류\"",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10002132_36918.html",
-          "source": "MBC 뉴스"
+          "title": "레알 마드리드 승리에 바르셀로나 전반기 1위 굳혔나",
+          "url": "https://dosyahaber.com/post/ko-b713afbc-17537384617014",
+          "source": "Dosya Haber"
         }
       ]
     },
     {
-      "keyword": "학생총회",
+      "keyword": "chelsea vs aston villa",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-21T11:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROfHpg2FXAUklBgK_LpU5StH6Y9ALTZFkbCp4I5mV5jDxUW_yy7ZaXc9_ZcZ0",
-      "category": "정치·사회",
+      "startedAt": "2026-12-21T20:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7ILTzDGiVDCqRajmdEIhVNgmwIT97MHUXjYtn0Ox3Y075tkb148StHUGMhTU",
+      "category": "스포츠",
       "news": [
         {
-          "title": "중앙대도 \"탄핵규탄\" 총회 소집‥내란 땐 '미달' 이번엔?",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002151_37004.html",
-          "source": "MBC 뉴스"
+          "title": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt",
+          "source": "BBC"
         },
         {
-          "title": "‘李대통령 모교’ 중앙대, 13년 만에 학생총회 개의…정족수 2384명 넘어",
-          "url": "https://biz.chosun.com/topics/topics_social/2026/12/21/RLUZXMBTTZD5DCZPVMW5KZZQ2I/",
-          "source": "Chosunbiz"
+          "title": "Chelsea vs Aston Villa Prediction: Premier League Preview",
+          "url": "https://theanalyst.com/articles/chelsea-vs-aston-villa-prediction-premier-league-preview-12-2026",
+          "source": "Opta Analyst"
         },
         {
-          "title": "은박 담요 덮고 기말 과제하며…중앙대 학생총회 1500명 넘겨",
-          "url": "https://www.hani.co.kr/arti/society/society_general/1293039.html",
-          "source": "한겨레"
+          "title": "Insiders at Stamford Bridge give slightly fishy reason for Cole Palmer’s absence",
+          "url": "https://sports.yahoo.com/soccer/articles/insiders-stamford-bridge-slightly-fishy-195000134.html",
+          "source": "Yahoo Sports"
         }
       ]
     },
     {
-      "keyword": "한국",
+      "keyword": "경마장",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-21T09:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJLrLaRjPyZmsxwaCZ5HIGd1ViA1M9rTIZhzlmz38HslLGcPDadK3JNNvJbFE",
+      "startedAt": "2026-12-21T20:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIUtdZBRayxR2LtDovoRY94Cy9DOUyyEoBtbzyjnz0MtSErijsKwkvSuaBGK0",
       "category": "기타",
       "news": [
         {
-          "title": "외국인 취업자 118만명…임금근로자 절반 월 200만∼300만원",
-          "url": "https://www.yna.co.kr/view/AKR20261221074800004",
+          "title": "[사설] 공공기관 제주 이전, 끝까지 사활 걸어야",
+          "url": "https://app.ihalla.com/article.php?aid=1797865200794247043",
+          "source": "한라일보"
+        },
+        {
+          "title": "[단독] 마사회 이전 법리 검토…2차 공공이전 본격화",
+          "url": "https://www.fnnews.com/news/202612201817021096",
+          "source": "파이낸셜뉴스"
+        },
+        {
+          "title": "[무공침] “진짜 마사회 오나?”",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853598",
+          "source": "제민일보"
+        }
+      ]
+    },
+    {
+      "keyword": "유재석",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-21T19:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpBHM_g5XY75HhlgUvM_r0GLjiQRBb9tKS3PyjsFDCo2cXKjIEQ1ECWbB5Vwk",
+      "category": "기타",
+      "news": [
+        {
+          "title": "폐업 위기 반찬가게서 매주 50만원어치 산 유재석, 그 많은 반찬은 어디로?",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60952",
+          "source": "주간조선"
+        },
+        {
+          "title": "유재석, 반찬가게 '큰손'?...\"매주 50만원 주문\" 미담 퍼졌다",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/21/2026122117085257059",
+          "source": "머니투데이"
+        },
+        {
+          "title": "폐업 직전 반찬가게 살린 유느님…\"매주 50만원어치 사 가\"",
+          "url": "https://mobile.newsis.com/view.html?ar_id=NISX20261221_0003918071",
+          "source": "뉴시스"
+        }
+      ]
+    },
+    {
+      "keyword": "대진연",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-21T15:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQz6LBE7EHk6rbrDvkwJXzx6lCT_7_Zzy7459WeFwsNTFpHxXlrqDkH8Ciia7s",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "대학생 시국선언인데 유튜버 난입에 정치인 방문까지···“외부세력 사절합니다” 선 긋는 대학들",
+          "url": "https://www.khan.co.kr/article/202612211105001",
+          "source": "경향신문"
+        },
+        {
+          "title": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
+          "url": "https://www.yna.co.kr/view/AKR20261219038900004",
           "source": "연합뉴스"
         },
         {
-          "title": "한국 사는 외국인 3명 중 1명 ‘Z세대’…1년 새 6만명 증가",
-          "url": "https://www.khan.co.kr/article/202612212110015",
-          "source": "경향신문"
-        },
-        {
-          "title": "외국인 상주인구 180만 명 돌파…역대 최대",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744113",
-          "source": "KBS 뉴스"
+          "title": "조희대 대법원장 탄핵 찬반 집회 대학가 확산…외부 정치세력 개입 우려",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787700",
+          "source": "국제뉴스"
         }
       ]
     },
     {
-      "keyword": "사형수",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-21T09:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-GB0czROcSMyIEaZOVcOiOsf87KMevm02DTtUZ6-dbrT0vngwvT8DQp28y9c",
+      "keyword": "서장훈",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-21T20:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTja7J-AM2qYZtNxHg9sn58FffWo3jCHWtDyW4nIm7oxIWDkAny_6LSO3aY3ew",
       "category": "기타",
       "news": [
         {
-          "title": "유영철·강호순 등 사형수 52명…한 명당 수용 비용 7억 5000만원꼴",
-          "url": "https://www.twig24.com/news/world/2026/12/21/20261221500010",
-          "source": "TWIG"
+          "title": "서장훈, 양재 이어 홍대 빌딩도 매각 추진…2채 매도 희망가 650억",
+          "url": "https://www.donga.com/news/Economy/article/all/20261221/135242610/1",
+          "source": "동아일보"
         },
         {
-          "title": "유영철·강호순 등 사형수 52명 수감에 세금 '393억'",
-          "url": "http://www.inews24.com/view/9990299",
-          "source": "아이뉴스24"
+          "title": "서장훈, 450억 양재역 빌딩 이어 홍대 건물도 200억에 내놨다",
+          "url": "https://www.mk.co.kr/news/realestate/12239483",
+          "source": "매일경제"
         },
         {
-          "title": "29년째 사형 집행 중단에…사형수 수용 비용만 '393억'",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893545",
+          "title": "서장훈, 건물 두 채 매각 희망가만 650억…이찬원과 함께 풀어갈 ‘상속전야’",
+          "url": "https://www.sportsseoul.com/news/read/1658000",
+          "source": "스포츠서울"
+        }
+      ]
+    },
+    {
+      "keyword": "opus 5.6",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-21T19:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_WZ0Hw9FQNP4KkGc6rWMXlbpu_EGx3rDZfcmzbQVsxbQxgc4gwgY5qq8JurE",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "Anthropic"
+        },
+        {
+          "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+          "source": "Interconnects AI"
+        },
+        {
+          "title": "AI Safety or Tech Monopoly? The Aftermath of Anthropic's Latest Measure",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008903359",
           "source": "SBS 뉴스"
         }
       ]
     },
     {
-      "keyword": "대구 도시철도 1호선",
+      "keyword": "억만장자",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-21T10:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7BELNKBaQrYNR7Js_eghxRbSzmc6yrhBt0P-hMNd_mopK59hiARWlzvwuxVk",
-      "category": "기타",
+      "startedAt": "2026-12-21T18:00:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcOd62W3cVMeIshiRzhEVYd3MUs1NSDzeGqmSdZ9NwhDhkFYIM9R6CVO4nY0A",
+      "category": "경제",
       "news": [
         {
-          "title": "대구도시철도 1호선 영천(금호) 연장 노선, ‘남측 선형 조정’으로 해법 실마리",
-          "url": "https://www.yeongnam.com/web/view.php?key=20261220023477690",
-          "source": "영남일보"
+          "title": "32세에 숨진 ‘1조4700억 자산가’…유언장 한 장 없이 떠나자 벌어진 일",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02168086645680816&mediaCodeNo=257",
+          "source": "이데일리"
         },
         {
-          "title": "\"추가검토로는 안 된다\"…대경선 청도 연장 촉구 목소리 커진다",
-          "url": "https://www.reporternside.com/news/articleView.html?idxno=440923",
-          "source": "http://www.reporternside.com/"
+          "title": "유언장 없이 세상 떠난 32세 '코인 억만장자'…'1.5조 유산' 받아도 문제, 왜?",
+          "url": "https://www.etnews.com/20261221000281",
+          "source": "전자신문"
         },
         {
-          "title": "주민 반발에 다시 그린 도시철도 1호선 영천 연장안…이번에는 동의 얻을까",
-          "url": "https://www.idaegu.com/news/articleView.html?idxno=667829",
-          "source": "대구일보"
+          "title": "델라웨어 법원, 온도파이낸스(ONDO) 창업자 모친 CEO 선임 인정…토큰 15% 급락",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853842",
+          "source": "제민일보"
         }
       ]
     },
     {
-      "keyword": "진중권",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-21T08:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKsDUAJZMI3Nu1M0wLy4-ZabdE2xF46tNMNju_8446rrAqHhQm22qARXcOtWc",
-      "category": "기타",
-      "news": [
-        {
-          "title": "“지금은 너희들이 전두환” 진중권, 고대생 비판 진보 인사 직격",
-          "url": "https://www.munhwa.com/article/11639938",
-          "source": "문화일보"
-        },
-        {
-          "title": "\"고대생 다수 강남 부유층\" 교수가 이런 말…진중권 \"너희는 지방대냐?\"",
-          "url": "https://news.jtbc.co.kr/article/NB12333980",
-          "source": "JTBC"
-        },
-        {
-          "title": "대학가 시국선언 두고 “출신 계급의 결과”?",
-          "url": "https://ichannela.com/program/clip/000000565442.do",
-          "source": "채널A"
-        }
-      ]
-    },
-    {
-      "keyword": "선택적 모병제",
+      "keyword": "광화문 마켓",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-21T11:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP0iDRzxouK3s3CrJUb3u3yITCFUKGxK3DspkhAeEgOd2mhAOGjwPFANyw6gw",
-      "category": "정치·사회",
+      "startedAt": "2026-12-21T17:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHVwJbeMYg93tdyL7PV35EEdpx93VVBxxInoB6GWhBnsSxnwMbEv396al60T0",
+      "category": "연예",
       "news": [
         {
-          "title": "현역 대신 3년 기술부사관 선택 가능…“전역 시 최대 1억 원 마련”",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8744270",
-          "source": "KBS 뉴스"
+          "title": "퇴근했더니 회사 앞이 산타마을…외국인 직장인 둘의 광화문 크리스마스",
+          "url": "https://www.wikitree.co.kr/articles/1185077",
+          "source": "위키트리"
         },
         {
-          "title": "“3년 군복무 하면 1억원 모은다”···선택적 모병제 내년부터 추진",
-          "url": "https://www.khan.co.kr/article/202612211830001",
-          "source": "경향신문"
+          "title": "[거기 가봤어] 연말 분위기 사라진 줄 알았다, 광화문에 가기 전까지는…",
+          "url": "https://bizhankook.com/articles/gwanghwamun-year-end-atmosphere.html",
+          "source": "비즈한국"
         },
         {
-          "title": "국방부, 내년 '선택적 모병제' 추진…'기술집약 부사관' 신설",
-          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978421",
-          "source": "대한민국 정책브리핑"
-        }
-      ]
-    },
-    {
-      "keyword": "삼성역",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-21T10:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi6OONTn6WlwJqh-2ZnRBOuFjCnmrqca0CSFI6sKZC8ESAkd9xlUM4oPnmB7k",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "철근 2개를 ‘점 하나’로 표시…GTX 삼성역 도면 오류, 시공·감리도 놓쳤다",
-          "url": "https://www.donga.com/news/Economy/article/all/20261221/135238917/1",
-          "source": "동아일보"
-        },
-        {
-          "title": "기둥 철근 2,500개 누락…개통 밀려 손실 눈덩이",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903406&plink=PLAY&cooper=RSS&autoplay=Y",
-          "source": "news.sbs.co.kr"
-        },
-        {
-          "title": "영동대로 지하공간 복합개발건설공사 정부합동점검 결과 발표",
-          "url": "https://www.newsis.com/view/NISI20261221_0021575628",
-          "source": "뉴시스"
+          "title": "회전목마는 공짜인데 내 지갑은 왜? – RFA 자유아시아방송",
+          "url": "https://www.rfa.org/korean/listen/2026/12/20/gwanghwamun-christmas-market/",
+          "source": "Radio Free Asia"
         }
       ]
     }
