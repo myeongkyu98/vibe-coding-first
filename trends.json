@@ -1,279 +1,271 @@
 {
-  "updatedAt": "2026-12-21T04:42:30.120Z",
+  "updatedAt": "2026-12-21T12:44:45.841Z",
   "summary": [
     {
-      "category": "스포츠",
-      "count": 3
+      "category": "정치·사회",
+      "count": 4
     },
     {
       "category": "기타",
-      "count": 3
-    },
-    {
-      "category": "연예",
-      "count": 1
-    },
-    {
-      "category": "생활·날씨",
-      "count": 1
+      "count": 4
     },
     {
       "category": "IT·과학",
       "count": 1
     },
     {
-      "category": "경제",
+      "category": "스포츠",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "박동원",
+      "keyword": "앤트로픽",
       "traffic": "5000+",
       "trafficValue": 5000,
-      "startedAt": "2026-12-21T02:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhCk1hCFPuwFhAqbOCg5kUVtnzXaiFExcawFmk5PK-qYoAR2fm4Pl3MO_u4OU",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "프로야구 FA 22명 중 미계약자는 9명…성탄 선물 언제쯤",
-          "url": "https://www.yna.co.kr/view/AKR20261220030400007",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "김상수·배정대 외에 아직 4명 남았다… kt 집토끼 4인방 거취는 언제쯤?",
-          "url": "https://www.kyeongin.com/article/1777217",
-          "source": "경인일보"
-        },
-        {
-          "title": "세 가지 색의 스토브리그...과감하게, 신중하게 혹은 조용하게 [박현진의 클리닝타임]",
-          "url": "https://www.seoul.co.kr/news/sport/baseball/2026/12/20/20261220500050",
-          "source": "서울신문"
-        }
-      ]
-    },
-    {
-      "keyword": "손주",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-21T02:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTDx6k-O--DbRVBlRI6-PSRlMxpfpyKlCOxwz_AdCAXUc5PAgMpGXvTnAeA3A",
-      "category": "기타",
-      "news": [
-        {
-          "title": "“아무것도 안 하는 장남, 안 줍니다”…외손주 용돈 50배 더 준 어머니",
-          "url": "https://www.mk.co.kr/news/economy/12239040",
-          "source": "매일경제"
-        },
-        {
-          "title": "외손주 15만엔, 친손주 3000엔…손주 용돈 차이가 부른 거리두기",
-          "url": "https://news.jkn.co.kr/post/1182675",
-          "source": "재경일보"
-        },
-        {
-          "title": "함안군, 하반기 아이(손주)돌봄교실 성료",
-          "url": "https://www.gndnews1.com/news/article.html?no=1294145",
-          "source": "경남도민뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "nep vs kuw",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-21T02:50:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHPC3CsXmk6GLegymOsFR8czLXTZvwp0epWL5meRTGcNmp5AWxo17b-r8NHm0",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Cricket match predictions: Nepal vs Kuwait and Canada vs Uganda – ICC World Cup Qualifier Playoff 2026",
-          "url": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-27th-28th-match-nepal-vs-kuwait-canada-vs-uganda-21st-december-2026/114918.htm",
-          "source": "Cricket World"
-        },
-        {
-          "title": "NEP vs KUW Live Score, 27th Match | Nepal vs Kuwait 27th Match Live Score & Ball by Ball Commentary Updates",
-          "url": "https://www.crictracker.com/live-scores/nep-vs-kuw-27th-match-odi-icc-cricket-world-cup-qualifier-play-off-21-dec-2026/",
-          "source": "CricTracker"
-        },
-        {
-          "title": "Nepal Vs Kuwait Live Score, ICC Cricket World Cup Qualifier Play-off: Follow Scorecard And Match Action From Kirtipur",
-          "url": "https://www.news18.com/cricket/nepal-vs-kuwait-live-score-icc-cricket-world-cup-qualifier-2026-match-27-commentary-kirtipur-liveblog-10475893.html",
-          "source": "News18"
-        }
-      ]
-    },
-    {
-      "keyword": "김소유",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-21T02:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTACI9bLsTkDkWeVtmxAtJ4qNxkWVnZSWRKmqlHM-NAijvoSEVkPWDEA4F_R9Y",
-      "category": "연예",
-      "news": [
-        {
-          "title": "트로트 가수 김소유 결혼…\"평생 함께하기로 약속\"",
-          "url": "https://www.yna.co.kr/view/AKR20261221039900005",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "’미스트롯’ 출신 김소유 결혼…절친 송가인·박구윤 축가",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261221111128wcU",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "‘미스트롯’ 출신 김소유, 비연예인과 결혼…절친 송가인 축가",
-          "url": "https://www.kyeonggi.com/article/20261221580061",
-          "source": "경기일보"
-        }
-      ]
-    },
-    {
-      "keyword": "배정대",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-21T02:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-2q_QVpZa2dAB0XvOROTRxlj-eOihuUXKQ-SNHWWULZCVi57UNsCljS4eL0c",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "배정대, KT와 3년 최대 14억원 계약 뒤 두산행",
-          "url": "https://www.hani.co.kr/arti/sports/baseball/1292909.html",
-          "source": "한겨레"
-        },
-        {
-          "title": "프로야구 FA 배정대, kt 떠나 사인 앤드 트레이드로 두산행",
-          "url": "https://www.yna.co.kr/view/AKR20261221075800007",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "두산, KT에 김기연·천현재 내주고 외야수 배정대 영입",
-          "url": "https://www.newsis.com/view/NISX20261221_0003917277",
-          "source": "뉴시스"
-        }
-      ]
-    },
-    {
-      "keyword": "중앙일보",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-21T02:00:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwCjZEySvH1i-XihFmPaXJ3JIfZYTSMPWRrXAphVBj_8v59DCDHcFnBlYnyTs",
-      "category": "기타",
-      "news": [
-        {
-          "title": "[알림] 중앙일보의 미래를 함께 개척해 나갈 패기와 열정을 지닌 인재를 찾습니다",
-          "url": "https://www.koreadaily.com/article/20261220120038282",
-          "source": "미주중앙일보"
-        },
-        {
-          "title": "\"팀장님이 이삭 이순채처럼 일하래요\"…50분 혼난 직장인 하소연",
-          "url": "https://news.jtbc.co.kr/article/NB12333973",
-          "source": "JTBC"
-        },
-        {
-          "title": "이삭토스트 ‘이순채’급 화제성, 우리 브랜드도 가능할까? 이주의 일잘한 브랜드 4",
-          "url": "https://www.careet.net/2062",
-          "source": "캐릿 Careet"
-        }
-      ]
-    },
-    {
-      "keyword": "베트남",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-21T02:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3t30Ik4LadSv4aeZ_-QkyZY_bsSdDUkA58KOeIwh-KZLrAsrlArZhqIhgXUc",
-      "category": "생활·날씨",
-      "news": [
-        {
-          "title": "“연차 딱 이틀 썼을 뿐인데 9일 쉰다”…2027년 황금연휴는 바로 ‘이때’",
-          "url": "https://www.sedaily.com/article/20129180",
-          "source": "서울경제"
-        },
-        {
-          "title": "웹투어, 설 연휴 앞두고 '2027 설 연휴 기획전'... 자유여행 눈길",
-          "url": "https://www.lawissue.co.kr/view.php?ud=202612201848347936cf2d78c68_12",
-          "source": "로이슈"
-        },
-        {
-          "title": "연차 이틀 쓰면 9일 쉰다…2027년 '황금 여행' 시기는 이때 [여행 라이브]",
-          "url": "https://www.news1.kr/industry/hotel-tourism/6391807",
-          "source": "뉴스1"
-        }
-      ]
-    },
-    {
-      "keyword": "한지민",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-21T02:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSn_MRAH7a-veUc3NoOH7wm1UCFAStbXxCNm1R8GFFKhGxMPdDflE5IgZXob8s",
-      "category": "기타",
-      "news": [
-        {
-          "title": "한지민, 블랙 드레스로 뽐낸 ‘우아美’..시상식 사로잡은 미모",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/20/GZSDIMRUGQ3DAMBRGUYGCYZTHE/",
-          "source": "조선일보"
-        },
-        {
-          "title": "한지민부터 박보영까지…다들 늙지를 않네",
-          "url": "https://www.newsis.com/view/NISX20261221_0003916995",
-          "source": "뉴시스"
-        },
-        {
-          "title": "한효주·한지민·박보영·정호연·공명, ‘핑계고’ 시상식서 만나 인생네컷",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261221/135235420/1",
-          "source": "동아일보"
-        }
-      ]
-    },
-    {
-      "keyword": "ai 버블",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-21T03:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2SF0IxHsOx3WH2hKsHMT46l0ea3NOoUS97yDgOvvZWsK0QMKSFa-3QKkLUGY",
+      "startedAt": "2026-12-21T09:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyF5Tz5t0NK_F8sPrwoCpPZIGOhFlm1uTkKGJtRIvrARymINVkvpJ8Ww6syDU",
       "category": "IT·과학",
       "news": [
         {
-          "title": "Bubble Trouble, by Andrew Cockburn",
-          "url": "https://harpers.org/archive/2027/01/bubble-trouble-andrew-cockburn-ai-economy/",
-          "source": "Harper's Magazine"
+          "title": "AI 안전인가 경쟁 봉쇄인가…앤트로픽 연구 제한 논란",
+          "url": "https://zdnet.co.kr/view/?no=20261221091546",
+          "source": "지디넷코리아"
         },
         {
-          "title": "AI credit stress could cause economic growth to slow very sharply in 2027: Economist",
-          "url": "https://www.cnbc.com/video/2026/12/18/ai-credit-stress-could-cause-growth-to-slow-very-sharply-in-2027.html",
-          "source": "CNBC"
+          "title": "앤트로픽 사전학습 연구 차단에 '사다리 걷어차기' 비판",
+          "url": "https://www.yna.co.kr/view/AKR20261221113700009",
+          "source": "연합뉴스"
         },
         {
-          "title": "How Will We Know When the AI Bubble Has Burst?",
-          "url": "https://gizmodo.com/how-will-we-know-when-the-ai-bubble-has-burst-2000853017",
-          "source": "Gizmodo"
+          "title": "\"기술 공유로 성장해놓고 사다리 걷어 차\"…앤스로픽에 뿔난 실리콘밸리",
+          "url": "https://www.chosun.com/economy/tech_it/2026/12/21/PUJYTGUFUJG2ZMNB5PWJWBPQW4/",
+          "source": "조선일보"
         }
       ]
     },
     {
-      "keyword": "미국 증권거래위원회",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-21T03:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKFOdGN8f3mdvH8Yr06IeONHGwX2I5C_dopBlcBNpHXTFoXc6xqkqTcnTONxQ",
-      "category": "경제",
+      "keyword": "부산 kcc 대 창원 lg",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-21T09:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4x5APB7kh5VQbvqNBLhXOF_XM2dlFYv63jERgPYaltbD8GpY3oWGC0DgGbBQ",
+      "category": "스포츠",
       "news": [
         {
-          "title": "美 SEC, 21년 묵은 '최우선호가 보호' 폐지…토큰화주식 수혜",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01912246645680160&mediaCodeNo=257",
-          "source": "이데일리"
+          "title": "프로농구 LG, KCC 꺾고 5연승·4위 도약…마레이 트리플더블",
+          "url": "https://www.newsis.com/view/NISX20261221_0003918326",
+          "source": "뉴시스"
         },
         {
-          "title": "美 SEC, 21년 '주문 보호 규칙' 폐지…토큰화 주식·디파이 빗장 풀린다",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853187",
-          "source": "제민일보"
+          "title": "[현장인터뷰] 주말 충격 2연패. KT 문경은 감독의 진단 \"다음 주 하윤기 복귀. 조직력 정돈 늦춰지고 있다\"",
+          "url": "https://www.chosun.com/sports/basketball/2026/12/20/GI3WGY3CGI3GIYJQMEZGEODFGU/",
+          "source": "조선일보"
         },
         {
-          "title": "SEC, 수십 년 된 주식 거래 규정 폐지…미국 시장 구조에 큰 변화",
-          "url": "https://kr.investing.com/news/stock-market-news/article-2214937",
-          "source": "Investing.com 한국어"
+          "title": "부산 KCC, 5명 두 자릿수 득점에도…LG에 4점 차 석패",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261221.99099007086",
+          "source": "국제신문"
+        }
+      ]
+    },
+    {
+      "keyword": "천대엽",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-21T08:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3O7r0go5SsjIu5mt7GTFr2avaRpYzO_wcVQ1Jx-0A3MKk0GclPQtmDfsytsc",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "[속보]천대엽 대법원장 권한대행, 전원합의체 심리 진행한다…법원장 인사는 보류",
+          "url": "https://www.khan.co.kr/article/202612211654001",
+          "source": "경향신문"
+        },
+        {
+          "title": "\"전합 심리·법관 인사 가능\"...권한대행 업무범위 '현상유지' 초점",
+          "url": "https://www.ytn.co.kr/_ln/0103_202612212036347385",
+          "source": "YTN"
+        },
+        {
+          "title": "대법 \"전합 심리·선고 사건 결정 예정‥법원장 인사는 보류\"",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10002132_36918.html",
+          "source": "MBC 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "학생총회",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-21T11:00:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROfHpg2FXAUklBgK_LpU5StH6Y9ALTZFkbCp4I5mV5jDxUW_yy7ZaXc9_ZcZ0",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "중앙대도 \"탄핵규탄\" 총회 소집‥내란 땐 '미달' 이번엔?",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002151_37004.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "‘李대통령 모교’ 중앙대, 13년 만에 학생총회 개의…정족수 2384명 넘어",
+          "url": "https://biz.chosun.com/topics/topics_social/2026/12/21/RLUZXMBTTZD5DCZPVMW5KZZQ2I/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "은박 담요 덮고 기말 과제하며…중앙대 학생총회 1500명 넘겨",
+          "url": "https://www.hani.co.kr/arti/society/society_general/1293039.html",
+          "source": "한겨레"
+        }
+      ]
+    },
+    {
+      "keyword": "한국",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-21T09:50:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJLrLaRjPyZmsxwaCZ5HIGd1ViA1M9rTIZhzlmz38HslLGcPDadK3JNNvJbFE",
+      "category": "기타",
+      "news": [
+        {
+          "title": "외국인 취업자 118만명…임금근로자 절반 월 200만∼300만원",
+          "url": "https://www.yna.co.kr/view/AKR20261221074800004",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "한국 사는 외국인 3명 중 1명 ‘Z세대’…1년 새 6만명 증가",
+          "url": "https://www.khan.co.kr/article/202612212110015",
+          "source": "경향신문"
+        },
+        {
+          "title": "외국인 상주인구 180만 명 돌파…역대 최대",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744113",
+          "source": "KBS 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "사형수",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-21T09:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-GB0czROcSMyIEaZOVcOiOsf87KMevm02DTtUZ6-dbrT0vngwvT8DQp28y9c",
+      "category": "기타",
+      "news": [
+        {
+          "title": "유영철·강호순 등 사형수 52명…한 명당 수용 비용 7억 5000만원꼴",
+          "url": "https://www.twig24.com/news/world/2026/12/21/20261221500010",
+          "source": "TWIG"
+        },
+        {
+          "title": "유영철·강호순 등 사형수 52명 수감에 세금 '393억'",
+          "url": "http://www.inews24.com/view/9990299",
+          "source": "아이뉴스24"
+        },
+        {
+          "title": "29년째 사형 집행 중단에…사형수 수용 비용만 '393억'",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893545",
+          "source": "SBS 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "대구 도시철도 1호선",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-21T10:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7BELNKBaQrYNR7Js_eghxRbSzmc6yrhBt0P-hMNd_mopK59hiARWlzvwuxVk",
+      "category": "기타",
+      "news": [
+        {
+          "title": "대구도시철도 1호선 영천(금호) 연장 노선, ‘남측 선형 조정’으로 해법 실마리",
+          "url": "https://www.yeongnam.com/web/view.php?key=20261220023477690",
+          "source": "영남일보"
+        },
+        {
+          "title": "\"추가검토로는 안 된다\"…대경선 청도 연장 촉구 목소리 커진다",
+          "url": "https://www.reporternside.com/news/articleView.html?idxno=440923",
+          "source": "http://www.reporternside.com/"
+        },
+        {
+          "title": "주민 반발에 다시 그린 도시철도 1호선 영천 연장안…이번에는 동의 얻을까",
+          "url": "https://www.idaegu.com/news/articleView.html?idxno=667829",
+          "source": "대구일보"
+        }
+      ]
+    },
+    {
+      "keyword": "진중권",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-21T08:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKsDUAJZMI3Nu1M0wLy4-ZabdE2xF46tNMNju_8446rrAqHhQm22qARXcOtWc",
+      "category": "기타",
+      "news": [
+        {
+          "title": "“지금은 너희들이 전두환” 진중권, 고대생 비판 진보 인사 직격",
+          "url": "https://www.munhwa.com/article/11639938",
+          "source": "문화일보"
+        },
+        {
+          "title": "\"고대생 다수 강남 부유층\" 교수가 이런 말…진중권 \"너희는 지방대냐?\"",
+          "url": "https://news.jtbc.co.kr/article/NB12333980",
+          "source": "JTBC"
+        },
+        {
+          "title": "대학가 시국선언 두고 “출신 계급의 결과”?",
+          "url": "https://ichannela.com/program/clip/000000565442.do",
+          "source": "채널A"
+        }
+      ]
+    },
+    {
+      "keyword": "선택적 모병제",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-21T11:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP0iDRzxouK3s3CrJUb3u3yITCFUKGxK3DspkhAeEgOd2mhAOGjwPFANyw6gw",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "현역 대신 3년 기술부사관 선택 가능…“전역 시 최대 1억 원 마련”",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8744270",
+          "source": "KBS 뉴스"
+        },
+        {
+          "title": "“3년 군복무 하면 1억원 모은다”···선택적 모병제 내년부터 추진",
+          "url": "https://www.khan.co.kr/article/202612211830001",
+          "source": "경향신문"
+        },
+        {
+          "title": "국방부, 내년 '선택적 모병제' 추진…'기술집약 부사관' 신설",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978421",
+          "source": "대한민국 정책브리핑"
+        }
+      ]
+    },
+    {
+      "keyword": "삼성역",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-21T10:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi6OONTn6WlwJqh-2ZnRBOuFjCnmrqca0CSFI6sKZC8ESAkd9xlUM4oPnmB7k",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "철근 2개를 ‘점 하나’로 표시…GTX 삼성역 도면 오류, 시공·감리도 놓쳤다",
+          "url": "https://www.donga.com/news/Economy/article/all/20261221/135238917/1",
+          "source": "동아일보"
+        },
+        {
+          "title": "기둥 철근 2,500개 누락…개통 밀려 손실 눈덩이",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903406&plink=PLAY&cooper=RSS&autoplay=Y",
+          "source": "news.sbs.co.kr"
+        },
+        {
+          "title": "영동대로 지하공간 복합개발건설공사 정부합동점검 결과 발표",
+          "url": "https://www.newsis.com/view/NISI20261221_0021575628",
+          "source": "뉴시스"
         }
       ]
     }
