@@ -1,239 +1,271 @@
 {
-  "updatedAt": "2026-12-22T11:08:52.907Z",
+  "updatedAt": "2026-12-22T18:56:07.663Z",
   "summary": [
     {
       "category": "기타",
-      "count": 5
+      "count": 4
     },
     {
-      "category": "정치·사회",
+      "category": "생활·날씨",
       "count": 3
     },
     {
-      "category": "경제",
-      "count": 1
+      "category": "스포츠",
+      "count": 2
     },
     {
-      "category": "IT·과학",
+      "category": "경제",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "이화 여대 학생 총회",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-22T09:10:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdlhiHtotOVG7RfPXHv33czQ4joFZZkzcTZEmUBPUrvpApgFd1U9kjx3T3dBg",
-      "category": "정치·사회",
+      "keyword": "서천 지진",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "startedAt": "2026-12-22T14:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKYNYVDLeGkRjG-WWhyE1VenzEbZmC0oXBZJwk9A5nxzzC014aDuDYh5yhTro",
+      "category": "생활·날씨",
       "news": [
         {
-          "title": "2년전 광장서 계엄 맞섰던 20대 … 이번엔 국회 권한남용에 맞섰다",
-          "url": "https://www.mk.co.kr/news/society/12240595",
-          "source": "매일경제"
+          "title": "[속보] 23시 58분, 충남 서천군 규모 3.6 지진",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8745880",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "대법원장 탄핵 반대 시국선언에 4대 과기원 모두 동참",
-          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612221604254768",
-          "source": "YTN 사이언스"
-        },
-        {
-          "title": "내일 대학생 총궐기‥경찰, 연세로 일대 교통 통제",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10002427_36918.html",
+          "title": "충남 서천서 규모 3.6 지진‥중대본 '비상 1단계' 발령",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10002491_36918.html",
           "source": "MBC 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "실종자",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-22T09:00:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3MmsGVqOj08GgHNBYo3a-QlM7XBc2XBUvpfgc1trJ7y5_NlO6IbS-GM6ohDM",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "10대 때 잠옷 차림으로 실종 여성 3년 10개월 만에 부산서 찾아",
-          "url": "https://www.yna.co.kr/view/AKR20261222118400060",
-          "source": "연합뉴스"
         },
         {
-          "title": "의정부 시설서 잠옷 입고 나간 10대, 4년 지나 부산서 찾았다",
-          "url": "https://www.newsis.com/view/NISX20261222_0003919482",
-          "source": "뉴시스"
-        },
-        {
-          "title": "잠옷 차림으로 사라진 10대 소녀…감금 의심했는데 4년 만에 찾고 보니",
-          "url": "https://www.imaeil.com/page/view/2026122216200220394",
+          "title": "충남 서천 규모 3.6 지진, 올해 최대 규모 상주 지진과 타이(종합)",
+          "url": "https://www.imaeil.com/page/view/2026122223585763454",
           "source": "매일신문"
         }
       ]
     },
     {
-      "keyword": "배임죄",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-22T09:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlNT-LYJv6Yg5T-63RpKKDeY9b9qPq1a2_X5302Vjv-JPq5HPseoTd2ACL3mY",
-      "category": "정치·사회",
+      "keyword": "한국 지진",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-22T14:50:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD56Lv8ezMAE_zwuVH9pxLFY7HWLqSO9RXCL0QGmo28q-BFG-8TXctYki4IFo",
+      "category": "생활·날씨",
       "news": [
         {
-          "title": "207만명 이자 부담 덜어준다고? 정부가 50조원 푸는 이유",
-          "url": "https://story.pay.naver.com/content/4293_3_C1",
-          "source": "네이버페이 머니스토리"
+          "title": "[속보] 기상청 \"충남 서천 동쪽서 규모 4.2 지진 발생\"",
+          "url": "https://www.hankyung.com/article/2026122265067",
+          "source": "한국경제"
         },
         {
-          "title": "공공일자리 20만명 늘려 150만명…채용·직업훈련 지원 89만명",
-          "url": "https://www.hani.co.kr/arti/economy/economy_general/1293230.html",
-          "source": "한겨레"
+          "title": "오늘 '전국 최대' 중앙지법 판사회의...'탄핵 규탄' 수위 주목",
+          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612230131342244_005.html",
+          "source": "YTN"
         },
         {
-          "title": "[연합뉴스 이 시각 헤드라인] - 14:30",
-          "url": "https://www.yna.co.kr/view/AKR20261222116200011",
-          "source": "연합뉴스"
+          "title": "'검은 넥타이' 맨 법관들‥\"국민 신뢰\" 첫 언급",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002215_37012.html",
+          "source": "MBC 뉴스"
         }
       ]
     },
     {
-      "keyword": "에이블뉴스",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-22T09:10:00.000Z",
-      "picture": "",
+      "keyword": "국내총생산",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-22T15:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwIHoxj79KHgMSclCvbUAZwysQQocoMHQjcw-EfzYMJ0pitkDYQ-nCetT5B8",
       "category": "기타",
-      "news": []
-    },
-    {
-      "keyword": "썬더스 대 울산 현대모비스",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-22T09:50:00.000Z",
-      "picture": "",
-      "category": "기타",
-      "news": []
-    },
-    {
-      "keyword": "국민은행",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-22T09:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReKxTbAr6rVi6I-6PTaG5mWYjhT3rY_7LE9OCo0o5lYFsL0_2Jp-Niv7Mejxw",
-      "category": "경제",
       "news": [
         {
-          "title": "KB국민은행서 36억원 금융사고…직원 업무상 배임",
-          "url": "https://www.yna.co.kr/view/AKR20261222149200002",
-          "source": "연합뉴스"
+          "title": "일본 “1인당 GDP 한국보다 6달러 많아···3년 만에 재역전”",
+          "url": "https://www.khan.co.kr/article/202612222243001",
+          "source": "경향신문"
         },
         {
-          "title": "국민은행, 직원 업무상 배임으로 36억 금융사고…형사고소 예정",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450869",
-          "source": "연합인포맥스"
+          "title": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=06179526645681144",
+          "source": "마켓인"
         },
         {
-          "title": "KB국민은행, 36억원 금융사고 자체 적발…직원 고소 예정",
-          "url": "https://www.etoday.co.kr/news/view/2664211",
+          "title": "일본, 명목 GDP 세계 4위 유지…세계 GDP 비중은 축소",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919910",
+          "source": "뉴시스"
+        }
+      ]
+    },
+    {
+      "keyword": "재난문자",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-22T14:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSInqEwj8BQH3gUoqGnWOA1gC0qSSaBOA4HaCnj1WEe98PH43530t6Xzk2zeAM",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "경기 포천 의류창고서 불‥헬기 투입해 1시간 만에 초진",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10002405_36918.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "경기 포천 의류창고서 화재…55분 만에 큰 불길 잡아",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905107",
+          "source": "SBS 뉴스"
+        },
+        {
+          "title": "[속보] 경기 포천 동교동 공장 화재 발생",
+          "url": "https://www.etoday.co.kr/news/view/2664130",
           "source": "이투데이"
         }
       ]
     },
     {
-      "keyword": "다산 정약용함",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-22T08:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxC9XJs21aWUaJw_u7d2ZpqBVR96yIa_qWkZrYxvSMbsj1Ge13tLvdBkiQh7k",
+      "keyword": "푸바오",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-22T17:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbmg1xsCiLM2n4eEMl9pPJiPI9iw6EwkxRIFagaRGNzlS_urLmzO7z6wQtX3c",
       "category": "기타",
       "news": [
         {
-          "title": "[쇼츠] 세종대왕함보다 강해졌다…'다산정약용함' 조기 인도",
-          "url": "https://www.yna.co.kr/view/AKR20261222154300704",
+          "title": "中 돌아간 '푸바오' 동생들 영상 공개…경계심 줄고 식욕 늘어",
+          "url": "https://www.yna.co.kr/view/AKR20261222185500083",
           "source": "연합뉴스"
         },
         {
-          "title": "HD현대중공업, 차세대 이지스구축함 ‘다산정약용함’ 해군에 조기 인도",
-          "url": "https://www.donga.com/news/Economy/article/all/20261222/135246585/1",
-          "source": "동아일보"
+          "title": "중국 돌아간 '푸바오' 동생 판다들 영상 공개…\"새로운 환경 적응\"",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905576",
+          "source": "SBS 뉴스"
         },
         {
-          "title": "[르포]첫 국산 전투함 만들던 조선소, 50년 만에 글로벌 해양방산 기지로",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=04851126645681144&mediaCodeNo=257",
-          "source": "이데일리"
+          "title": "중국 간 루이·후이바오 일주일…“식욕 되찾고 적응 중”",
+          "url": "https://www.koreadaily.com/article/20261222070345000",
+          "source": "미주중앙일보"
         }
       ]
     },
     {
-      "keyword": "lig 디펜스 & 에어로 스페이스",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-22T08:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDs8Fi5OBJDgt1ScGi0FvW-hTjOTdg6emPBMQPKqSRkTqHU6m5qMIHWVyPpr8",
+      "keyword": "일본 지진",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-22T15:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2eUWGbs5gppWEuHOn8FKpP2ES86ajvQ9izK1SuHi5RZdKY3jpiCqhsSyLOgc",
+      "category": "생활·날씨",
+      "news": [
+        {
+          "title": "[맵 브리핑] 규모 7.4 지진 후 ‘주의’ 발령",
+          "url": "https://d.kbs.co.kr/news/view?newsCode=8745321&category=D",
+          "source": "KBS 재난포털"
+        },
+        {
+          "title": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+          "url": "https://www.khan.co.kr/article/202612211501011",
+          "source": "경향신문"
+        },
+        {
+          "title": "'한국 관광객 어쩌나'...홋카이도 강진에 '이것' 판매 5배 껑충",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04782246645680816",
+          "source": "마켓인"
+        }
+      ]
+    },
+    {
+      "keyword": "청주",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-22T15:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMzLojFtlqsABhjrYIEBCodJSDY4hvcVYQSWDau7AwkHy8eBwS3FULx9Ca3S0",
       "category": "기타",
       "news": [
         {
-          "title": "LIG D&A 내부 감사조직… 감사위 직속 독립성 강화",
-          "url": "https://www.donga.com/news/Economy/article/all/20261221/135240655/2",
-          "source": "동아일보"
+          "title": "청주공항, 구마모토 하늘길 열렸다…日 노선 확대",
+          "url": "https://www.yna.co.kr/view/RPR20261222004000353",
+          "source": "연합뉴스"
         },
         {
-          "title": "LIG D&A, 준법감사실 신설 이어 내부감사 조직도 개편",
-          "url": "https://www.newsis.com/view/NISX20261221_0003918112",
-          "source": "뉴시스"
-        },
-        {
-          "title": "LIGD&A 내부 감사조직 '감사위원회 직속'으로 개편, 독립성 강화 취지",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454992",
-          "source": "비즈니스포스트"
-        }
-      ]
-    },
-    {
-      "keyword": "디플러스 기아",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-22T09:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWpfSRWSehVTEi9zKdhSFL7y3ozq-jiDact0jQaWtil1Lvtoh9heo9C8_DuI0",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "기아차 이름을 단 프로게임단은 왜 6개월간 임금체불을 했지?",
-          "url": "https://www.ilemonde.com/news/articleView.html?idxno=31262",
-          "source": "르몽드디플로마티크"
-        },
-        {
-          "title": "선수 월급 석 달 밀린 디플러스 기아…국회도 실태 점검 나선다",
-          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095963",
-          "source": "전남일보|진일보"
-        },
-        {
-          "title": "LCK, ‘임금 체불’ 디플러스 기아 슬롯 매각 추진",
-          "url": "https://www.kukinews.com/article/view/kuk202612220199",
-          "source": "쿠키뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "브라질",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-22T08:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFZ3eZEJP2PaoXdUdh-LH-_HSusXQik1Ih4hLxUH_7MJFU55MzN5HZp-6mT7M",
-      "category": "기타",
-      "news": [
-        {
-          "title": "[단독] 기아, 中 공세 맞서 브라질에 첫 생산공장 짓는다",
-          "url": "https://www.hankyung.com/article/202612225633i",
-          "source": "한국경제"
-        },
-        {
-          "title": "[단독] 기아, 中에 선전포고…30년 앓던 이까지 뽑았다",
-          "url": "https://www.hankyung.com/article/2026122262161",
-          "source": "한국경제"
-        },
-        {
-          "title": "브라질 거리서 기자 휴대전화 날치기 순간…범인 얼굴 생중계 [잇슈 SNS]",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8744843",
+          "title": "청주공항 하늘길 더 넓어진다…일본 각지로 운항 확대",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745524",
           "source": "KBS 뉴스"
+        },
+        {
+          "title": "청주∼일본 구마모토 정기노선 취항…주 3회 운항",
+          "url": "https://stock.mk.co.kr/news/view/1221933",
+          "source": "매일경제 마켓"
+        }
+      ]
+    },
+    {
+      "keyword": "돌싱앤모솔2",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-22T14:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBzXVbLL5sn9pInomGeAP63nCiCqclmUFytTPdjktQKEaQ3WDLEHg4Ikk_Cp0",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "'돌싱녀' 까망콩vs사월, 이러다 진짜 싸우겠네…\"불편하게 왜 와\" (돌싱N모솔)",
+          "url": "https://biz.chosun.com/entertainment/tv/2026/12/22/GY4DCN3CMJQTSZTCHBQTIOJYMU/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "최종 선택 난리 “제작진이 시킨 거 아니냐” (돌싱N모솔)",
+          "url": "https://sports.donga.com/ent/article/all/20261222/135245909/1",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "'돌싱N모솔2' 선장, 까망콩 선택 후 포옹…사월, 눈물",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6395653",
+          "source": "뉴스1"
+        }
+      ]
+    },
+    {
+      "keyword": "두번째 시그널",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-22T14:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVSeYTmWHui7QGoM8a0Lr9EGg28YTAe7pQUxqT8oM7GpJiB1mrsWIrnMTQc",
+      "category": "기타",
+      "news": [
+        {
+          "title": "‘두번째 시그널’ 김혜수 흔적 없이 사라졌다",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12240448",
+          "source": "매일경제"
+        },
+        {
+          "title": "이제훈의 가치…'두번째 시그널' 박해영의 '분노와 오열'",
+          "url": "https://www.etnews.com/20261222000140",
+          "source": "전자신문"
+        },
+        {
+          "title": "'두번째 시그널' 김혜수·이제훈, 안재홍과 조우진의 연결고리 포착",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788969",
+          "source": "국제뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "이차 전지",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-22T14:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPjhbXOpy9kNuK3bTwXVTTNl9fb03YRv-dtw3678363wv0yZKPTn8DE4R7NN8",
+      "category": "경제",
+      "news": [
+        {
+          "title": "경북도, 새해 AI 기반 행정·산업 혁신…2조 규모 투자금융 추진",
+          "url": "https://www.yna.co.kr/view/AKR20261222088300053",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "[국립경국대 AX대학원 출범]단순 이론 교육 넘어 '현장 문제 해결형'으로…기업 맞춤형 커리큘럼·R&D 로드맵",
+          "url": "https://www.etnews.com/20261221000347",
+          "source": "전자신문"
+        },
+        {
+          "title": "이철우 지사 \"내년 정책 화두는 AI·민생·세계화\"",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919562",
+          "source": "뉴시스"
         }
       ]
     }
