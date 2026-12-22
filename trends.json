@@ -1,24 +1,16 @@
 {
-  "updatedAt": "2026-12-22T03:07:38.923Z",
+  "updatedAt": "2026-12-22T11:08:52.907Z",
   "summary": [
     {
       "category": "기타",
-      "count": 4
-    },
-    {
-      "category": "스포츠",
-      "count": 2
-    },
-    {
-      "category": "경제",
-      "count": 1
+      "count": 5
     },
     {
       "category": "정치·사회",
-      "count": 1
+      "count": 3
     },
     {
-      "category": "연예",
+      "category": "경제",
       "count": 1
     },
     {
@@ -28,236 +20,220 @@
   ],
   "items": [
     {
-      "keyword": "대구신문",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-22T01:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZrie_8luGUMxUtPoXfFHbqRytQF0ydVa2OHOZDTkH8W-OPfwDAf7LN-nwSUo",
-      "category": "경제",
-      "news": [
-        {
-          "title": "\"한은 지방이전 신중\"… 정부, 한달전 사실상 반대",
-          "url": "https://www.chosun.com/economy/economy_general/2026/12/22/ALIQ7FZQVRGEXL63J4GIJH5YLY/",
-          "source": "조선일보"
-        },
-        {
-          "title": "한은 노조 '지방이전 내로남불' 비판에 반박‥\"말꼬리 잡기\"",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/10002314_36932.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "(보도설명) 재경부는 한국은행 이전 법안 관련정부의 공공기관 이전계획과 연계하여검토가 필요하다는 의견을 낸 바 있습니다.",
-          "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978435",
-          "source": "대한민국 정책브리핑"
-        }
-      ]
-    },
-    {
-      "keyword": "주한 미군",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-22T01:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq22eGP-1f9OC3MGiOqt-S4nzIgXdIRBTFnMcAfCndGSwj8mHM10WJ1OJg2p0",
-      "category": "기타",
-      "news": [
-        {
-          "title": "트럼프 ‘미군 철수’ 말에… 자주파 “전작권 놓고 나가라 하자”",
-          "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/22/KN6XY2VIFNHYTKQQTJVY2IFTBQ/",
-          "source": "조선일보"
-        },
-        {
-          "title": "靑, 트럼프 주한미군 철수 언급 “돈 문제 얘기 과정서 나온 것”",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261222.99099007176",
-          "source": "국제신문"
-        },
-        {
-          "title": "한·미 정상회담 - 사진 | 멀티미디어",
-          "url": "https://www.korea.kr/news/policyPhotoView.do?bbsKey=74895",
-          "source": "대한민국 정책브리핑"
-        }
-      ]
-    },
-    {
-      "keyword": "로렌젠",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-22T01:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLIUikjEFJG0mKMOK-plg9qjtZzZGh5-fqnmYDFxeq7tE8xlUNNeAuZVWGsfk",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "프로야구 kt, MLB 올스타 경력 통산 57승 우완 투수 로렌젠 영입",
-          "url": "https://www.yna.co.kr/view/AKR20261222065900007",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "[공식발표] ‘와 미쳤다’ ML 57승+노히터 괴물 KBO 입성! 단돈 13억에 KT와 계약하다 “구위+제구 모두 우수, 에이스 역할 기대”",
-          "url": "https://biz.chosun.com/sports/baseball/2026/12/22/MJQTENTCMJRTGZRSGVSTQNZZG4/",
-          "source": "Chosunbiz"
-        },
-        {
-          "title": "프로야구 kt, MLB 올스타 출신 우완 투수 로렌젠 영입",
-          "url": "https://imnews.imbc.com/news/2026/sports/article/10002307_36946.html",
-          "source": "MBC 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "박군",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-22T01:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWKZ7bcngPkHMaG-Rbb8o4Xh-PeHOfoOnYNb4NanH6mBar_SEQ3rJ8kGGeDAY",
-      "category": "기타",
-      "news": [
-        {
-          "title": "한영, 시험관 중단…8살 연하 남편 박군 \"도저히 못 보겠더라\"",
-          "url": "https://www.newsis.com/view/NISX20261221_0003918355",
-          "source": "뉴시스"
-        },
-        {
-          "title": "박군 “母, 15살 암투병에 소년 가장…3일 일하고 1만2000원 받아”",
-          "url": "https://www.donga.com/news/Culture/article/all/20261222/135244629/1",
-          "source": "동아일보"
-        },
-        {
-          "title": "박군, 곰팡이 핀 김치 먹던 시절 고백 \"15살에 소년가장 됐다\"",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/22/2026122203222037094",
-          "source": "머니투데이"
-        }
-      ]
-    },
-    {
-      "keyword": "새벽배송",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-22T00:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQieOwDlhZe2QUehUH-AtM4N4bvu0WbgN4rdspJvi4eGiwKI04OJepJ5T3J-Ck",
+      "keyword": "이화 여대 학생 총회",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "startedAt": "2026-12-22T09:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdlhiHtotOVG7RfPXHv33czQ4joFZZkzcTZEmUBPUrvpApgFd1U9kjx3T3dBg",
       "category": "정치·사회",
       "news": [
         {
-          "title": "[사설] 기사도 소비자도 싫다는 새벽 배송 규제, 민노총 때문인가",
-          "url": "https://www.chosun.com/opinion/editorial/2026/12/22/CYL2ZT46ZZCQZIACSN7PH6A4MU/",
-          "source": "조선일보"
+          "title": "2년전 광장서 계엄 맞섰던 20대 … 이번엔 국회 권한남용에 맞섰다",
+          "url": "https://www.mk.co.kr/news/society/12240595",
+          "source": "매일경제"
         },
         {
-          "title": "국힘, 정부 '연속 야간근무 제한' 추진에 \"국민 생계 뒷전\"",
-          "url": "https://www.yna.co.kr/view/AKR20261221115300001",
+          "title": "대법원장 탄핵 반대 시국선언에 4대 과기원 모두 동참",
+          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612221604254768",
+          "source": "YTN 사이언스"
+        },
+        {
+          "title": "내일 대학생 총궐기‥경찰, 연세로 일대 교통 통제",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10002427_36918.html",
+          "source": "MBC 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "실종자",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-22T09:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3MmsGVqOj08GgHNBYo3a-QlM7XBc2XBUvpfgc1trJ7y5_NlO6IbS-GM6ohDM",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "10대 때 잠옷 차림으로 실종 여성 3년 10개월 만에 부산서 찾아",
+          "url": "https://www.yna.co.kr/view/AKR20261222118400060",
           "source": "연합뉴스"
         },
         {
-          "title": "이언주 “배송기사는 새벽배송 원하는데 정부가 규제…‘건강에 이롭다’ 강변 말라”",
-          "url": "https://www.donga.com/news/Politics/article/all/20261220/135232185/1",
-          "source": "동아일보"
+          "title": "의정부 시설서 잠옷 입고 나간 10대, 4년 지나 부산서 찾았다",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919482",
+          "source": "뉴시스"
+        },
+        {
+          "title": "잠옷 차림으로 사라진 10대 소녀…감금 의심했는데 4년 만에 찾고 보니",
+          "url": "https://www.imaeil.com/page/view/2026122216200220394",
+          "source": "매일신문"
         }
       ]
     },
     {
-      "keyword": "박보검",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-22T01:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA47dnQj2j58gzXvz_1q7k0F-ZuEMmAyclFKyb7QpvECZVE2Q3Ah9BlRo1yXk",
-      "category": "연예",
+      "keyword": "배임죄",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-22T09:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlNT-LYJv6Yg5T-63RpKKDeY9b9qPq1a2_X5302Vjv-JPq5HPseoTd2ACL3mY",
+      "category": "정치·사회",
       "news": [
         {
-          "title": "박보검마저 '음주운전' 고경표 손절…단체 사진 속 흔적無",
-          "url": "https://www.chosun.com/entertainments/enter_general/2026/12/21/MFTDEMBUMI2WCMJTGE4GGZDEMQ/",
-          "source": "조선일보"
+          "title": "207만명 이자 부담 덜어준다고? 정부가 50조원 푸는 이유",
+          "url": "https://story.pay.naver.com/content/4293_3_C1",
+          "source": "네이버페이 머니스토리"
         },
         {
-          "title": "박보검 결혼 추천받았다…이상이 절친 안은진 등장 (보검 매직컬2)",
-          "url": "https://sports.donga.com/ent/article/all/20261221/135240936/1",
-          "source": "스포츠동아"
+          "title": "공공일자리 20만명 늘려 150만명…채용·직업훈련 지원 89만명",
+          "url": "https://www.hani.co.kr/arti/economy/economy_general/1293230.html",
+          "source": "한겨레"
         },
         {
-          "title": "‘보검매직컬2’ 박보검 첫 어린이 파마, 이상이 첫 페디큐어…4주 연속 1위",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853868",
-          "source": "제민일보"
+          "title": "[연합뉴스 이 시각 헤드라인] - 14:30",
+          "url": "https://www.yna.co.kr/view/AKR20261222116200011",
+          "source": "연합뉴스"
         }
       ]
     },
     {
-      "keyword": "대상포진백신",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-22T01:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrzKMYxAVTq85DS6aRsdnePDdAaszdS2WF0N_jXEWnGaNxKStvoDPybFYrOcQ",
-      "category": "기타",
-      "news": [
-        {
-          "title": "GSK, 中 지페이와 대상포진 백신 ‘싱그릭스’ 판매계약 조기 종료",
-          "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633002",
-          "source": "메디컬투데이"
-        },
-        {
-          "title": "옆 동네는 무료인데…대상포진 접종도 지역 격차",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8744584",
-          "source": "KBS 뉴스"
-        },
-        {
-          "title": "[기고] 피부 발진보다 먼저 찾아오는 대상포진 신경통… 조기 치료와 통증 관리 중요",
-          "url": "https://www.gokorea.kr/news/articleView.html?idxno=889741",
-          "source": "공감신문"
-        }
-      ]
-    },
-    {
-      "keyword": "청주시",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-22T01:10:00.000Z",
+      "keyword": "에이블뉴스",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-22T09:10:00.000Z",
       "picture": "",
       "category": "기타",
       "news": []
     },
     {
-      "keyword": "강원 fc",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-22T02:00:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0sc6mjmMOhT6FsHK8BNdB5NoBlvvtkpNpolXEdHI0lE9-gveFIpiMjC8hiCM",
-      "category": "스포츠",
+      "keyword": "썬더스 대 울산 현대모비스",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-22T09:50:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
+    },
+    {
+      "keyword": "국민은행",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-22T09:00:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReKxTbAr6rVi6I-6PTaG5mWYjhT3rY_7LE9OCo0o5lYFsL0_2Jp-Niv7Mejxw",
+      "category": "경제",
       "news": [
         {
-          "title": "'도움 해트트릭' 강원 모재현, K리그 11월 '이달의 선수상' 수상",
-          "url": "https://www.yna.co.kr/view/AKR20261221117900007",
+          "title": "KB국민은행서 36억원 금융사고…직원 업무상 배임",
+          "url": "https://www.yna.co.kr/view/AKR20261222149200002",
           "source": "연합뉴스"
         },
         {
-          "title": "올해 마지막 이달의 선수상 받은 모재현, ‘경호볼’ 강원에선 김대원만큼 중요한 에이스였다",
-          "url": "https://www.sportsseoul.com/news/read/1658060",
-          "source": "스포츠서울"
+          "title": "국민은행, 직원 업무상 배임으로 36억 금융사고…형사고소 예정",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450869",
+          "source": "연합인포맥스"
         },
         {
-          "title": "[공식발표] '인천전 도움 해트트릭' 강원 모재현, 생애 첫 K리그 이달의선수상...루빅손 제치고 '11월 최고의 선수' 우뚝",
-          "url": "https://biz.chosun.com/sports/football/2026/12/21/G4ZTIOBWGBSTCYJXHA3TSMBYHA/",
-          "source": "Chosunbiz"
+          "title": "KB국민은행, 36억원 금융사고 자체 적발…직원 고소 예정",
+          "url": "https://www.etoday.co.kr/news/view/2664211",
+          "source": "이투데이"
         }
       ]
     },
     {
-      "keyword": "gpt-ada",
+      "keyword": "다산 정약용함",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-22T08:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxC9XJs21aWUaJw_u7d2ZpqBVR96yIa_qWkZrYxvSMbsj1Ge13tLvdBkiQh7k",
+      "category": "기타",
+      "news": [
+        {
+          "title": "[쇼츠] 세종대왕함보다 강해졌다…'다산정약용함' 조기 인도",
+          "url": "https://www.yna.co.kr/view/AKR20261222154300704",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "HD현대중공업, 차세대 이지스구축함 ‘다산정약용함’ 해군에 조기 인도",
+          "url": "https://www.donga.com/news/Economy/article/all/20261222/135246585/1",
+          "source": "동아일보"
+        },
+        {
+          "title": "[르포]첫 국산 전투함 만들던 조선소, 50년 만에 글로벌 해양방산 기지로",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04851126645681144&mediaCodeNo=257",
+          "source": "이데일리"
+        }
+      ]
+    },
+    {
+      "keyword": "lig 디펜스 & 에어로 스페이스",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-22T08:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDs8Fi5OBJDgt1ScGi0FvW-hTjOTdg6emPBMQPKqSRkTqHU6m5qMIHWVyPpr8",
+      "category": "기타",
+      "news": [
+        {
+          "title": "LIG D&A 내부 감사조직… 감사위 직속 독립성 강화",
+          "url": "https://www.donga.com/news/Economy/article/all/20261221/135240655/2",
+          "source": "동아일보"
+        },
+        {
+          "title": "LIG D&A, 준법감사실 신설 이어 내부감사 조직도 개편",
+          "url": "https://www.newsis.com/view/NISX20261221_0003918112",
+          "source": "뉴시스"
+        },
+        {
+          "title": "LIGD&A 내부 감사조직 '감사위원회 직속'으로 개편, 독립성 강화 취지",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454992",
+          "source": "비즈니스포스트"
+        }
+      ]
+    },
+    {
+      "keyword": "디플러스 기아",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-22T00:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfGMXBoBOX9VJm2JfwH3VJ643s-zAs0pMGpiT55Hek4m1TKDgLxBdbkrMWCQE",
+      "startedAt": "2026-12-22T09:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWpfSRWSehVTEi9zKdhSFL7y3ozq-jiDact0jQaWtil1Lvtoh9heo9C8_DuI0",
       "category": "IT·과학",
       "news": [
         {
-          "title": "Introducing OpenAI Voyager",
-          "url": "https://openai.com/index/voyager/",
-          "source": "OpenAI"
+          "title": "기아차 이름을 단 프로게임단은 왜 6개월간 임금체불을 했지?",
+          "url": "https://www.ilemonde.com/news/articleView.html?idxno=31262",
+          "source": "르몽드디플로마티크"
         },
         {
-          "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
-          "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
-          "source": "Axios"
+          "title": "선수 월급 석 달 밀린 디플러스 기아…국회도 실태 점검 나선다",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095963",
+          "source": "전남일보|진일보"
         },
         {
-          "title": "GPT-Ada is now in private preview for GitHub Copilot - GitHub Changelog",
-          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
-          "source": "The GitHub Blog"
+          "title": "LCK, ‘임금 체불’ 디플러스 기아 슬롯 매각 추진",
+          "url": "https://www.kukinews.com/article/view/kuk202612220199",
+          "source": "쿠키뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "브라질",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-22T08:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFZ3eZEJP2PaoXdUdh-LH-_HSusXQik1Ih4hLxUH_7MJFU55MzN5HZp-6mT7M",
+      "category": "기타",
+      "news": [
+        {
+          "title": "[단독] 기아, 中 공세 맞서 브라질에 첫 생산공장 짓는다",
+          "url": "https://www.hankyung.com/article/202612225633i",
+          "source": "한국경제"
+        },
+        {
+          "title": "[단독] 기아, 中에 선전포고…30년 앓던 이까지 뽑았다",
+          "url": "https://www.hankyung.com/article/2026122262161",
+          "source": "한국경제"
+        },
+        {
+          "title": "브라질 거리서 기자 휴대전화 날치기 순간…범인 얼굴 생중계 [잇슈 SNS]",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8744843",
+          "source": "KBS 뉴스"
         }
       ]
     }
