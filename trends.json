@@ -1,279 +1,263 @@
 {
-  "updatedAt": "2026-12-21T21:31:26.967Z",
+  "updatedAt": "2026-12-22T03:07:38.923Z",
   "summary": [
     {
-      "category": "스포츠",
-      "count": 3
-    },
-    {
       "category": "기타",
-      "count": 3
+      "count": 4
     },
     {
-      "category": "정치·사회",
-      "count": 1
-    },
-    {
-      "category": "IT·과학",
-      "count": 1
+      "category": "스포츠",
+      "count": 2
     },
     {
       "category": "경제",
       "count": 1
     },
     {
+      "category": "정치·사회",
+      "count": 1
+    },
+    {
       "category": "연예",
+      "count": 1
+    },
+    {
+      "category": "IT·과학",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "첼시 대 애스턴 빌라",
+      "keyword": "대구신문",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-21T19:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6weGaYvFNeH7FoEWVDMIzU9ZuH2IHkDzowXUNJ7Y8vN8qMuHlODkNML9putM",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "‘승점 1점 차’ 첼시·애스턴 빌라, 22일 새벽 스탬퍼드 브리지 격돌",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=854081",
-          "source": "제민일보"
-        },
-        {
-          "title": "첼시 vs 아스톤 빌라 예측: 골 잔치",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-chelsea-vs-aston-villa-thet-dai-tiec-ban-thang",
-          "source": "Vietnam.vn"
-        },
-        {
-          "title": "6경기 5골 3도움 찍고 쓰러졌던 골잡이… 첼시가 두 달간 애타게 기다린 주앙 페드루가 돌아온다",
-          "url": "https://www.besteleven.com/news/articleView.html?idxno=315008",
-          "source": "베스트일레븐"
-        }
-      ]
-    },
-    {
-      "keyword": "레알 마드리드 cf",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-21T19:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8c4yPJffzKzzN10Vcyca4dQfzU8PmrFP6y6vV8CPskQ_v7Txk5tHw6wXwYb0",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "'음바페 생일 멀티골·1도움' 레알 마드리드, 데포르티보 3-0 완파…라리가 2위·바르셀로나와 8점 차",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853826",
-          "source": "제민일보"
-        },
-        {
-          "title": "18경기 17골, 그런데 7골 차 득점 2위… 음바페는 하피냐가 밉다",
-          "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218118",
-          "source": "풋볼리스트"
-        },
-        {
-          "title": "레알 마드리드 승리에 바르셀로나 전반기 1위 굳혔나",
-          "url": "https://dosyahaber.com/post/ko-b713afbc-17537384617014",
-          "source": "Dosya Haber"
-        }
-      ]
-    },
-    {
-      "keyword": "chelsea vs aston villa",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-21T20:10:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7ILTzDGiVDCqRajmdEIhVNgmwIT97MHUXjYtn0Ox3Y075tkb148StHUGMhTU",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt",
-          "source": "BBC"
-        },
-        {
-          "title": "Chelsea vs Aston Villa Prediction: Premier League Preview",
-          "url": "https://theanalyst.com/articles/chelsea-vs-aston-villa-prediction-premier-league-preview-12-2026",
-          "source": "Opta Analyst"
-        },
-        {
-          "title": "Insiders at Stamford Bridge give slightly fishy reason for Cole Palmer’s absence",
-          "url": "https://sports.yahoo.com/soccer/articles/insiders-stamford-bridge-slightly-fishy-195000134.html",
-          "source": "Yahoo Sports"
-        }
-      ]
-    },
-    {
-      "keyword": "경마장",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-21T20:00:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIUtdZBRayxR2LtDovoRY94Cy9DOUyyEoBtbzyjnz0MtSErijsKwkvSuaBGK0",
-      "category": "기타",
-      "news": [
-        {
-          "title": "[사설] 공공기관 제주 이전, 끝까지 사활 걸어야",
-          "url": "https://app.ihalla.com/article.php?aid=1797865200794247043",
-          "source": "한라일보"
-        },
-        {
-          "title": "[단독] 마사회 이전 법리 검토…2차 공공이전 본격화",
-          "url": "https://www.fnnews.com/news/202612201817021096",
-          "source": "파이낸셜뉴스"
-        },
-        {
-          "title": "[무공침] “진짜 마사회 오나?”",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853598",
-          "source": "제민일보"
-        }
-      ]
-    },
-    {
-      "keyword": "유재석",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-21T19:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpBHM_g5XY75HhlgUvM_r0GLjiQRBb9tKS3PyjsFDCo2cXKjIEQ1ECWbB5Vwk",
-      "category": "기타",
-      "news": [
-        {
-          "title": "폐업 위기 반찬가게서 매주 50만원어치 산 유재석, 그 많은 반찬은 어디로?",
-          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60952",
-          "source": "주간조선"
-        },
-        {
-          "title": "유재석, 반찬가게 '큰손'?...\"매주 50만원 주문\" 미담 퍼졌다",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/21/2026122117085257059",
-          "source": "머니투데이"
-        },
-        {
-          "title": "폐업 직전 반찬가게 살린 유느님…\"매주 50만원어치 사 가\"",
-          "url": "https://mobile.newsis.com/view.html?ar_id=NISX20261221_0003918071",
-          "source": "뉴시스"
-        }
-      ]
-    },
-    {
-      "keyword": "대진연",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-21T15:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQz6LBE7EHk6rbrDvkwJXzx6lCT_7_Zzy7459WeFwsNTFpHxXlrqDkH8Ciia7s",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "대학생 시국선언인데 유튜버 난입에 정치인 방문까지···“외부세력 사절합니다” 선 긋는 대학들",
-          "url": "https://www.khan.co.kr/article/202612211105001",
-          "source": "경향신문"
-        },
-        {
-          "title": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
-          "url": "https://www.yna.co.kr/view/AKR20261219038900004",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "조희대 대법원장 탄핵 찬반 집회 대학가 확산…외부 정치세력 개입 우려",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787700",
-          "source": "국제뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "서장훈",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-21T20:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTja7J-AM2qYZtNxHg9sn58FffWo3jCHWtDyW4nIm7oxIWDkAny_6LSO3aY3ew",
-      "category": "기타",
-      "news": [
-        {
-          "title": "서장훈, 양재 이어 홍대 빌딩도 매각 추진…2채 매도 희망가 650억",
-          "url": "https://www.donga.com/news/Economy/article/all/20261221/135242610/1",
-          "source": "동아일보"
-        },
-        {
-          "title": "서장훈, 450억 양재역 빌딩 이어 홍대 건물도 200억에 내놨다",
-          "url": "https://www.mk.co.kr/news/realestate/12239483",
-          "source": "매일경제"
-        },
-        {
-          "title": "서장훈, 건물 두 채 매각 희망가만 650억…이찬원과 함께 풀어갈 ‘상속전야’",
-          "url": "https://www.sportsseoul.com/news/read/1658000",
-          "source": "스포츠서울"
-        }
-      ]
-    },
-    {
-      "keyword": "opus 5.6",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-21T19:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_WZ0Hw9FQNP4KkGc6rWMXlbpu_EGx3rDZfcmzbQVsxbQxgc4gwgY5qq8JurE",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "Expanding our safeguards on AI research",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "source": "Anthropic"
-        },
-        {
-          "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-          "source": "Interconnects AI"
-        },
-        {
-          "title": "AI Safety or Tech Monopoly? The Aftermath of Anthropic's Latest Measure",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008903359",
-          "source": "SBS 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "억만장자",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-21T18:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcOd62W3cVMeIshiRzhEVYd3MUs1NSDzeGqmSdZ9NwhDhkFYIM9R6CVO4nY0A",
+      "startedAt": "2026-12-22T01:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZrie_8luGUMxUtPoXfFHbqRytQF0ydVa2OHOZDTkH8W-OPfwDAf7LN-nwSUo",
       "category": "경제",
       "news": [
         {
-          "title": "32세에 숨진 ‘1조4700억 자산가’…유언장 한 장 없이 떠나자 벌어진 일",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02168086645680816&mediaCodeNo=257",
-          "source": "이데일리"
+          "title": "\"한은 지방이전 신중\"… 정부, 한달전 사실상 반대",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/22/ALIQ7FZQVRGEXL63J4GIJH5YLY/",
+          "source": "조선일보"
         },
         {
-          "title": "유언장 없이 세상 떠난 32세 '코인 억만장자'…'1.5조 유산' 받아도 문제, 왜?",
-          "url": "https://www.etnews.com/20261221000281",
-          "source": "전자신문"
+          "title": "한은 노조 '지방이전 내로남불' 비판에 반박‥\"말꼬리 잡기\"",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/10002314_36932.html",
+          "source": "MBC 뉴스"
         },
         {
-          "title": "델라웨어 법원, 온도파이낸스(ONDO) 창업자 모친 CEO 선임 인정…토큰 15% 급락",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853842",
+          "title": "(보도설명) 재경부는 한국은행 이전 법안 관련정부의 공공기관 이전계획과 연계하여검토가 필요하다는 의견을 낸 바 있습니다.",
+          "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978435",
+          "source": "대한민국 정책브리핑"
+        }
+      ]
+    },
+    {
+      "keyword": "주한 미군",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-22T01:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq22eGP-1f9OC3MGiOqt-S4nzIgXdIRBTFnMcAfCndGSwj8mHM10WJ1OJg2p0",
+      "category": "기타",
+      "news": [
+        {
+          "title": "트럼프 ‘미군 철수’ 말에… 자주파 “전작권 놓고 나가라 하자”",
+          "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/22/KN6XY2VIFNHYTKQQTJVY2IFTBQ/",
+          "source": "조선일보"
+        },
+        {
+          "title": "靑, 트럼프 주한미군 철수 언급 “돈 문제 얘기 과정서 나온 것”",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261222.99099007176",
+          "source": "국제신문"
+        },
+        {
+          "title": "한·미 정상회담 - 사진 | 멀티미디어",
+          "url": "https://www.korea.kr/news/policyPhotoView.do?bbsKey=74895",
+          "source": "대한민국 정책브리핑"
+        }
+      ]
+    },
+    {
+      "keyword": "로렌젠",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-22T01:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLIUikjEFJG0mKMOK-plg9qjtZzZGh5-fqnmYDFxeq7tE8xlUNNeAuZVWGsfk",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "프로야구 kt, MLB 올스타 경력 통산 57승 우완 투수 로렌젠 영입",
+          "url": "https://www.yna.co.kr/view/AKR20261222065900007",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "[공식발표] ‘와 미쳤다’ ML 57승+노히터 괴물 KBO 입성! 단돈 13억에 KT와 계약하다 “구위+제구 모두 우수, 에이스 역할 기대”",
+          "url": "https://biz.chosun.com/sports/baseball/2026/12/22/MJQTENTCMJRTGZRSGVSTQNZZG4/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "프로야구 kt, MLB 올스타 출신 우완 투수 로렌젠 영입",
+          "url": "https://imnews.imbc.com/news/2026/sports/article/10002307_36946.html",
+          "source": "MBC 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "박군",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-22T01:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWKZ7bcngPkHMaG-Rbb8o4Xh-PeHOfoOnYNb4NanH6mBar_SEQ3rJ8kGGeDAY",
+      "category": "기타",
+      "news": [
+        {
+          "title": "한영, 시험관 중단…8살 연하 남편 박군 \"도저히 못 보겠더라\"",
+          "url": "https://www.newsis.com/view/NISX20261221_0003918355",
+          "source": "뉴시스"
+        },
+        {
+          "title": "박군 “母, 15살 암투병에 소년 가장…3일 일하고 1만2000원 받아”",
+          "url": "https://www.donga.com/news/Culture/article/all/20261222/135244629/1",
+          "source": "동아일보"
+        },
+        {
+          "title": "박군, 곰팡이 핀 김치 먹던 시절 고백 \"15살에 소년가장 됐다\"",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/22/2026122203222037094",
+          "source": "머니투데이"
+        }
+      ]
+    },
+    {
+      "keyword": "새벽배송",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-22T00:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQieOwDlhZe2QUehUH-AtM4N4bvu0WbgN4rdspJvi4eGiwKI04OJepJ5T3J-Ck",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "[사설] 기사도 소비자도 싫다는 새벽 배송 규제, 민노총 때문인가",
+          "url": "https://www.chosun.com/opinion/editorial/2026/12/22/CYL2ZT46ZZCQZIACSN7PH6A4MU/",
+          "source": "조선일보"
+        },
+        {
+          "title": "국힘, 정부 '연속 야간근무 제한' 추진에 \"국민 생계 뒷전\"",
+          "url": "https://www.yna.co.kr/view/AKR20261221115300001",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "이언주 “배송기사는 새벽배송 원하는데 정부가 규제…‘건강에 이롭다’ 강변 말라”",
+          "url": "https://www.donga.com/news/Politics/article/all/20261220/135232185/1",
+          "source": "동아일보"
+        }
+      ]
+    },
+    {
+      "keyword": "박보검",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-22T01:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA47dnQj2j58gzXvz_1q7k0F-ZuEMmAyclFKyb7QpvECZVE2Q3Ah9BlRo1yXk",
+      "category": "연예",
+      "news": [
+        {
+          "title": "박보검마저 '음주운전' 고경표 손절…단체 사진 속 흔적無",
+          "url": "https://www.chosun.com/entertainments/enter_general/2026/12/21/MFTDEMBUMI2WCMJTGE4GGZDEMQ/",
+          "source": "조선일보"
+        },
+        {
+          "title": "박보검 결혼 추천받았다…이상이 절친 안은진 등장 (보검 매직컬2)",
+          "url": "https://sports.donga.com/ent/article/all/20261221/135240936/1",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "‘보검매직컬2’ 박보검 첫 어린이 파마, 이상이 첫 페디큐어…4주 연속 1위",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853868",
           "source": "제민일보"
         }
       ]
     },
     {
-      "keyword": "광화문 마켓",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-21T17:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHVwJbeMYg93tdyL7PV35EEdpx93VVBxxInoB6GWhBnsSxnwMbEv396al60T0",
-      "category": "연예",
+      "keyword": "대상포진백신",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-22T01:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrzKMYxAVTq85DS6aRsdnePDdAaszdS2WF0N_jXEWnGaNxKStvoDPybFYrOcQ",
+      "category": "기타",
       "news": [
         {
-          "title": "퇴근했더니 회사 앞이 산타마을…외국인 직장인 둘의 광화문 크리스마스",
-          "url": "https://www.wikitree.co.kr/articles/1185077",
-          "source": "위키트리"
+          "title": "GSK, 中 지페이와 대상포진 백신 ‘싱그릭스’ 판매계약 조기 종료",
+          "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633002",
+          "source": "메디컬투데이"
         },
         {
-          "title": "[거기 가봤어] 연말 분위기 사라진 줄 알았다, 광화문에 가기 전까지는…",
-          "url": "https://bizhankook.com/articles/gwanghwamun-year-end-atmosphere.html",
-          "source": "비즈한국"
+          "title": "옆 동네는 무료인데…대상포진 접종도 지역 격차",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8744584",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "회전목마는 공짜인데 내 지갑은 왜? – RFA 자유아시아방송",
-          "url": "https://www.rfa.org/korean/listen/2026/12/20/gwanghwamun-christmas-market/",
-          "source": "Radio Free Asia"
+          "title": "[기고] 피부 발진보다 먼저 찾아오는 대상포진 신경통… 조기 치료와 통증 관리 중요",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=889741",
+          "source": "공감신문"
+        }
+      ]
+    },
+    {
+      "keyword": "청주시",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-22T01:10:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
+    },
+    {
+      "keyword": "강원 fc",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-22T02:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0sc6mjmMOhT6FsHK8BNdB5NoBlvvtkpNpolXEdHI0lE9-gveFIpiMjC8hiCM",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "'도움 해트트릭' 강원 모재현, K리그 11월 '이달의 선수상' 수상",
+          "url": "https://www.yna.co.kr/view/AKR20261221117900007",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "올해 마지막 이달의 선수상 받은 모재현, ‘경호볼’ 강원에선 김대원만큼 중요한 에이스였다",
+          "url": "https://www.sportsseoul.com/news/read/1658060",
+          "source": "스포츠서울"
+        },
+        {
+          "title": "[공식발표] '인천전 도움 해트트릭' 강원 모재현, 생애 첫 K리그 이달의선수상...루빅손 제치고 '11월 최고의 선수' 우뚝",
+          "url": "https://biz.chosun.com/sports/football/2026/12/21/G4ZTIOBWGBSTCYJXHA3TSMBYHA/",
+          "source": "Chosunbiz"
+        }
+      ]
+    },
+    {
+      "keyword": "gpt-ada",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-22T00:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfGMXBoBOX9VJm2JfwH3VJ643s-zAs0pMGpiT55Hek4m1TKDgLxBdbkrMWCQE",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager/",
+          "source": "OpenAI"
+        },
+        {
+          "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
+          "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+          "source": "Axios"
+        },
+        {
+          "title": "GPT-Ada is now in private preview for GitHub Copilot - GitHub Changelog",
+          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+          "source": "The GitHub Blog"
         }
       ]
     }
