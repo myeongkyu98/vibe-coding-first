@@ -1,271 +1,279 @@
 {
-  "updatedAt": "2026-12-22T23:43:48.852Z",
+  "updatedAt": "2026-12-23T05:20:02.453Z",
   "summary": [
     {
+      "category": "정치·사회",
+      "count": 4
+    },
+    {
       "category": "경제",
-      "count": 5
+      "count": 2
     },
     {
       "category": "IT·과학",
-      "count": 2
+      "count": 1
+    },
+    {
+      "category": "스포츠",
+      "count": 1
+    },
+    {
+      "category": "연예",
+      "count": 1
     },
     {
       "category": "기타",
-      "count": 2
-    },
-    {
-      "category": "정치·사회",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "한국은행",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-22T22:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI",
-      "category": "경제",
-      "news": [
-        {
-          "title": "(보도설명) 재경부는 한국은행 이전 법안 관련정부의 공공기관 이전계획과 연계하여검토가 필요하다는 의견을 낸 바 있습니다.",
-          "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978435",
-          "source": "대한민국 정책브리핑"
-        },
-        {
-          "title": "정부, 서민금융 지원 확대에 한은 발권력 활용도 검토",
-          "url": "https://www.yna.co.kr/view/AKR20261222168000002",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "한은 노조 '지방이전 내로남불' 비판에 반박‥\"말꼬리 잡기\"",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/10002314_36932.html",
-          "source": "MBC 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "디지털타임스",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-22T21:50:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo0GDP8qTL6HWs-Bqg8FIKarra0pQk_-sZZgB_P3m_set4cbycraewKjtIq6Y",
+      "keyword": "전남대",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "startedAt": "2026-12-23T03:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQC1dW1LUEBAgx60-bE34SYUicHTIDGhWGb4dd52GTmsx3-HbYQv8EGdG8HwSA",
       "category": "정치·사회",
       "news": [
         {
-          "title": "李 “외교에 갈등-긴장은 언제나 있기 마련… ‘왜 부당요구 당했나’ 공격, 국익 부합 안돼”",
-          "url": "https://www.donga.com/news/Politics/article/all/20261223/135251239/2",
-          "source": "동아일보"
+          "title": "[단독] 개혁신당, 대학생 총궐기 앞두고 경찰에 공문… “행진 대열 보호해달라”",
+          "url": "https://www.segye.com/newsView/20261223504413",
+          "source": "세계일보"
         },
         {
-          "title": "李 “가시밭길 피하지 않아야“…한미 ’빈손’ 지적 반박",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261222191145iuh",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "[사설]민심 돌아서는데 성찰 없는 이 대통령 귀국 일성, 우려스럽다",
-          "url": "https://www.khan.co.kr/article/202612221904001",
-          "source": "경향신문"
-        }
-      ]
-    },
-    {
-      "keyword": "오픈ai",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-22T22:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7UyPqU4cBIv6dbuitN54dUau8Dq9eAn7JELaYd-F_wZw9hWdk71SQqaT-wzE",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽",
-          "url": "https://www.mk.co.kr/news/world/12240736",
-          "source": "매일경제"
-        },
-        {
-          "title": "차세대 게임 개발",
-          "url": "https://openai.com/ko-KR/index/next-generation-game-development/",
-          "source": "OpenAI"
-        },
-        {
-          "title": "수천억 낸 특권층에만 미공개 첨단 AI 서비스… ‘AI 계급 사회’ 열린다",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/23/GAWACRNKYJGA5A7ZVSMB4U3PVI/",
-          "source": "조선일보"
-        }
-      ]
-    },
-    {
-      "keyword": "필라델피아 반도체 지수",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-22T22:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwxuVu1Ppig6a6z5tJj2r8L5peTaJ0Sd65u-6gfBDw6dZZUbQ34e-AcmzJgDU",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "S&P, 엔비디아 신용등급 'AA-'로 한단계 하향…추가 강등 경고(종합)",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450905",
-          "source": "연합인포맥스"
-        },
-        {
-          "title": "뉴욕증시, 반도체통제법·엔비디아 강등에 하락…나스닥 1.1%↓(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261223009851072",
+          "title": "충남대도 29일 '대법원장 탄핵소추' 학생 총회 소집",
+          "url": "https://www.yna.co.kr/view/AKR20261223071500063",
           "source": "연합뉴스"
         },
         {
-          "title": "미 칩통제법에 중국·EU·일본 반발…세계 반도체주 급락",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009441",
+          "title": "‘조희대 탄핵 규탄’ 대학생들 신촌서 국회까지 행진…일반 시민도 참여 가능",
+          "url": "https://news.jtbc.co.kr/article/NB12334424",
+          "source": "JTBC"
+        }
+      ]
+    },
+    {
+      "keyword": "뮤즈",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-23T03:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIRtt8gh3B9-EpxTwya0lZ1pp_Bn74o1k5NhrpjCbUqdMKf8KIHOWmZW_15qY",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218760",
+          "source": "AI타임스"
+        },
+        {
+          "title": "메타, AI 에이전트끼리 대화해 약속 잡는 '뮤즈 네트워크' 출시",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854236",
+          "source": "제민일보"
+        },
+        {
+          "title": "韓 이어 대만서도 메타와 거리 둔 쿠팡…AI 쇼핑 독자노선 걷나",
+          "url": "http://www.inews24.com/view/9990918",
+          "source": "아이뉴스24"
+        }
+      ]
+    },
+    {
+      "keyword": "토트넘 홋스퍼 fc",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-23T03:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7aHkRa0x7KrLTj703ptyUvALZkC8vKIMOSJ_RmPliNoPA_AgX7Fy6Y44DHh8",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "19개월 동안 PK ‘0개’, 그래도 심판 속일 생각 없다… 데 제르비 토트넘 감독의 신념, “차라리 지는 게 낫다”",
+          "url": "https://www.besteleven.com/news/articleView.html?idxno=315136",
+          "source": "베스트일레븐"
+        },
+        {
+          "title": "토트넘, 히샤를리송 트라브존스포르 이적 합의…이적료 170억원",
+          "url": "https://www.yna.co.kr/view/AKR20261222026300007",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "’손흥민 옛 동료’ 히샤를리송, 튀르키예 리그로 이적 합의…이적료 170억원",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261222094101ZXM",
+          "source": "연합뉴스TV"
+        }
+      ]
+    },
+    {
+      "keyword": "문재인",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-23T03:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUiLsMfmHO5hhIuieQ9wpRKRyyfUEa4ysrS7EmiHqMgzX5m1a6yU0XyFPZM6Y",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "[속보]문재인 전 대통령 ‘뇌물 혐의’ 국민참여재판 배제결정 수용…일반 재판 절차 밟기로",
+          "url": "https://www.khan.co.kr/article/202612231114011",
+          "source": "경향신문"
+        },
+        {
+          "title": "文 “국민참여재판 배제 결정 수용”… 항고 포기",
+          "url": "https://www.donga.com/news/Society/article/all/20261223/135253774/1",
+          "source": "동아일보"
+        },
+        {
+          "title": "문재인 측, 국민참여재판 배제결정 수용…\"재판지연 원치 않아\"",
+          "url": "https://www.yna.co.kr/view/AKR20261223078500004",
+          "source": "연합뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "삼전닉스",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-23T03:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTujjmciwFfh0Sxr_K3CGPQmD_v-recIANlFs9rxKcqHHPXbEoVXtAOTCsoQ1k",
+      "category": "경제",
+      "news": [
+        {
+          "title": "미래대응기금 투입? 코스피 1% 안팎 강세…상승탄력은 다소 둔화",
+          "url": "https://www.yna.co.kr/view/AKR20261223085900008",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "코스닥 장 초반 1%대 상승‥5,200선 출발",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/10002567_36932.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변...코스피 2% 반등",
+          "url": "https://www.mt.co.kr/stock/2026/12/23/2026122309350417191",
+          "source": "머니투데이"
+        }
+      ]
+    },
+    {
+      "keyword": "이재용",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-23T02:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8gbc3WIEXKSbAJH4R8B51PgIHKClqJm33GatcqHA0QWmAtFCTemppUXRm9dk",
+      "category": "경제",
+      "news": [
+        {
+          "title": "올해 주식부호 1위 이재용, 얼마길래…상위 10명 중 4명은 삼성가",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223092646wyJ",
+          "source": "연합뉴스TV"
+        },
+        {
+          "title": "13세에 308억, 3세에 145억...국내 최연소 주식 슈퍼리치",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02728966645681472",
+          "source": "마켓인"
+        },
+        {
+          "title": "13세에 주식재산만 308억원, 누구?…국내 최연소 주식부호들 살펴보니",
+          "url": "https://www.kyeonggi.com/article/20261223580006",
+          "source": "경기일보"
+        }
+      ]
+    },
+    {
+      "keyword": "김문수",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-23T03:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7bontSvoF-3qKnNkaJrBmn3hO8ZI1gv3lLlqf_kO1fIQjQApO9YGe0WlkF0o",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "서삼석 의원, 한국수산업경영인중앙연합회 선정 국정감사 우수의원상 수상",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612222034187536f34b3b3f63_12",
+          "source": "로이슈"
+        },
+        {
+          "title": "안도걸 국회의원, 더불어민주당 국정감사 우수의원 3년 연속 선정",
+          "url": "https://gj.newdaily.co.kr/site/data/html/2026/12/20/2026122050047.html",
+          "source": "뉴데일리"
+        },
+        {
+          "title": "복기왕 의원, 아산시민 성원에 힘입어 국감 우수의원 3년 연속 선정…민생·정책 국감 주도",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261220002322225",
           "source": "아시아투데이"
         }
       ]
     },
     {
-      "keyword": "환태평양 조산대",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-22T22:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX8QfHDtvly8VJT5CywcZfUlHZi7GluMlfZPHZokW3lRWJuC9SC-LRwrfOtzA",
-      "category": "경제",
+      "keyword": "트로트",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-23T03:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXp4_abI0FVVoELIPhgWEpNkAf-_RIjT9bTOnLeH-nI5E9bZMPKji_GLDCS0A",
+      "category": "연예",
       "news": [
         {
-          "title": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
-          "url": "https://www.khan.co.kr/article/202612211501011",
+          "title": "2AM 창민, 가수 은퇴 고민에 방문판매까지…트로트로 인생 반전 (라스)",
+          "url": "https://sports.donga.com/ent/article/all/20261223/135254240/1",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "2AM 창민, 트로트 도전한 이유…\"가수 은퇴 고민, 방문 판매까지\" (라스)",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529070",
+          "source": "iMBC 연예"
+        },
+        {
+          "title": "창민, 노래 안 돼 은퇴 고민…트로트 도전해 ‘TOP7’ 진입 (‘라스’)",
+          "url": "https://mhnse.com/news/articleView.html?idxno=1747291",
+          "source": "MHN스포츠"
+        }
+      ]
+    },
+    {
+      "keyword": "범죄",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-23T04:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfrcDSHGBGN-d2GqqGiUNMRAGjKUcrymviSLlDL_dFx1waTCdctnuKgokHw2Y",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "중수청·경찰, 중대범죄 통보·이첩 기준 정했다···수사 진행 상황 등 고려",
+          "url": "https://www.khan.co.kr/article/202612221500001",
           "source": "경향신문"
         },
         {
-          "title": "겨울에 지진나면 이것부터 챙겨야…日 주민들 사재기 나선 휴대용 물품",
-          "url": "https://www.mk.co.kr/news/world/12240835",
-          "source": "매일경제"
+          "title": "중대범죄 사건, 언제 알리고 언제 넘기나…중수청·경찰·해경 기준 마련",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008904818",
+          "source": "SBS 뉴스"
         },
         {
-          "title": "홋카이도 앞바다 규모 7.4 지진…‘후발 지진 주의 정보’ 세 번째 발표 [현장영상]",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8744216",
-          "source": "KBS 뉴스"
+          "title": "고소·고발은 접수일, 112신고는 수사시작일 '인지통보'…이첩 거부 판단 기준도 마련",
+          "url": "https://www.news1.kr/society/court-prosecution/6395229",
+          "source": "뉴스1"
         }
       ]
     },
     {
-      "keyword": "나스닥 100",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-22T22:10:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRQXVEkyb8XB8WnoIoggmwSDQfj13ipdY3pSt4szz4wKLt3EHalqbVtQM2XQw",
-      "category": "경제",
-      "news": [
-        {
-          "title": "나스닥100 들어가며 잘나가던 앤트로픽, 장중 11%대 급락 이유는",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450678",
-          "source": "연합인포맥스"
-        },
-        {
-          "title": "앤트로픽 또 7% 급락… AI 안전성 논란까지",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003984",
-          "source": "IT조선"
-        },
-        {
-          "title": "아시아 증시 혼조세…투자자들 AI 랠리 지속성 저울질",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04136086645681144",
-          "source": "마켓인"
-        }
-      ]
-    },
-    {
-      "keyword": "보험",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-22T22:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTp_Lpui9h5D3MNnjrTody9QwM90nxvxjAXznHPi0-93fzINdEChayfCG73vsk",
+      "keyword": "신상진",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-23T03:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVy6viZu0owj9qIOFsNRwDZzHqBnGhpHbSxbvhaq4Y_gSyA3MOPqTbcV7ZJxw",
       "category": "기타",
       "news": [
         {
-          "title": "내년에도 9% 오른다는데…실손보험료 월 17만→2만원으로 줄이는 방법",
-          "url": "https://www.khan.co.kr/article/202612230600151",
-          "source": "경향신문"
-        },
-        {
-          "title": "내년 실손보험료 8~9%↑…차보험료도 오를 듯",
-          "url": "https://www.yna.co.kr/view/MYH20261221006300038",
+          "title": "성남시, '재산세 감면' 원포인트 임시회 소집 요청",
+          "url": "https://www.yna.co.kr/view/RPR20261223002300353",
           "source": "연합뉴스"
         },
         {
-          "title": "실손 축소에 비급여 가격은 깜깜이...환자만 치료비 독박",
-          "url": "https://www.dailypharm.com/user/news/345422",
-          "source": "데일리팜"
-        }
-      ]
-    },
-    {
-      "keyword": "삼성sdi",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-22T22:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIW4n5lYTLX8m-5X-MxOnJVGqJDjNNyceHtN8zrMhsu-AOxpsk0Rs6WcSpMco",
-      "category": "경제",
-      "news": [
-        {
-          "title": "[단독] 삼성SDI 헝가리 공장 증설 '제동' … 2개 건물 사용승인 절차 정지",
-          "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248783",
-          "source": "세이프타임즈"
+          "title": "성남시, 재산세 감면 조례안 재추진…28일 원포인트 임시회서 처리 주목",
+          "url": "https://www.kyeonggi.com/article/20261223580112",
+          "source": "경기일보"
         },
         {
-          "title": "삼성SDI 주가 6% 급락…헝가리 공장 사용승인 절차 정지·공매도 잔고 반등",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16306979",
-          "source": "톱스타뉴스"
-        },
-        {
-          "title": "삼성SDI, 헝가리 괴드 공장 증설 2028년 가동과 현지 인력 60% 초과 확대",
-          "url": "https://www.g-enews.com/article/World/2026/12/2026121608013063462bd56fbc3c_1",
-          "source": "글로벌이코노믹"
-        }
-      ]
-    },
-    {
-      "keyword": "nvda",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-22T22:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTbNYR2cEjbzOQI599aCMWgy_RSzi6_pIGljjUP4yn4p1C6-wyxyzl_lWTNto",
-      "category": "기타",
-      "news": [
-        {
-          "title": "🔎Nvidia’s Margins Look Remarkably Smooth",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/-nvidia-s-margins-look-remarkably-smooth-CGozLRyNkHc1oJrgLRWL",
-          "source": "WSJ"
-        },
-        {
-          "title": "Is Nvidia Stock A Buy Right Now?",
-          "url": "https://www.trefis.com/stock/nvda/articles/637568/is-nvidia-stock-a-buy-right-now-2/2026-12-22",
-          "source": "Trefis"
-        },
-        {
-          "title": "Chip Operating Margins Are Forecast to Hit 60% Next Year, “Double the Previous Peak,” Podcast Says. Can Nvidia Hold Them?",
-          "url": "https://www.tikr.com/blog/chip-operating-margins-are-forecast-to-hit-60-next-year-double-the-previous-peak-podcast-says-can-nvidia-hold-them",
-          "source": "TIKR.com"
-        }
-      ]
-    },
-    {
-      "keyword": "농협",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-22T21:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5IiUDi1c7BeCSXqmM035yT8vIgddbqsIeTnlKjxzk0cET6R2fiRaNoZYndto",
-      "category": "경제",
-      "news": [
-        {
-          "title": "농협금융 수장 인선 임박…회장은 ‘잡음’·행장은 ‘연임 기류’",
-          "url": "https://edata.ekn.kr/article/view/ekn202612220034",
-          "source": "기후에너지데이터뱅크"
-        },
-        {
-          "title": "거수기 이사회는 왜 생겼나…독립성 회복할 처방은",
-          "url": "https://www.viva100.com/article/20261222500969",
-          "source": "브릿지경제"
-        },
-        {
-          "title": "[길진홍의 See그널] 금융관료와 ‘낙하산을 기다리는 사람들’",
-          "url": "https://v.daum.net/v/H3DqSgNdgE",
-          "source": "Daum"
+          "title": "강상태 성남시의회 의장 “의회 예산권 침해”",
+          "url": "http://incheonilbo.com/news/articleView.html?idxno=1340028",
+          "source": "인천일보"
         }
       ]
     }
