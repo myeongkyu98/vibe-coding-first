@@ -1,279 +1,275 @@
 {
-  "updatedAt": "2026-12-23T05:20:02.453Z",
+  "updatedAt": "2026-12-23T13:21:18.091Z",
   "summary": [
     {
-      "category": "정치·사회",
+      "category": "기타",
       "count": 4
     },
     {
-      "category": "경제",
+      "category": "스포츠",
       "count": 2
     },
     {
-      "category": "IT·과학",
-      "count": 1
-    },
-    {
-      "category": "스포츠",
-      "count": 1
-    },
-    {
       "category": "연예",
+      "count": 2
+    },
+    {
+      "category": "정치·사회",
       "count": 1
     },
     {
-      "category": "기타",
+      "category": "IT·과학",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "전남대",
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "startedAt": "2026-12-23T03:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQC1dW1LUEBAgx60-bE34SYUicHTIDGhWGb4dd52GTmsx3-HbYQv8EGdG8HwSA",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "[단독] 개혁신당, 대학생 총궐기 앞두고 경찰에 공문… “행진 대열 보호해달라”",
-          "url": "https://www.segye.com/newsView/20261223504413",
-          "source": "세계일보"
-        },
-        {
-          "title": "충남대도 29일 '대법원장 탄핵소추' 학생 총회 소집",
-          "url": "https://www.yna.co.kr/view/AKR20261223071500063",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "‘조희대 탄핵 규탄’ 대학생들 신촌서 국회까지 행진…일반 시민도 참여 가능",
-          "url": "https://news.jtbc.co.kr/article/NB12334424",
-          "source": "JTBC"
-        }
-      ]
-    },
-    {
-      "keyword": "뮤즈",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-23T03:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIRtt8gh3B9-EpxTwya0lZ1pp_Bn74o1k5NhrpjCbUqdMKf8KIHOWmZW_15qY",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218760",
-          "source": "AI타임스"
-        },
-        {
-          "title": "메타, AI 에이전트끼리 대화해 약속 잡는 '뮤즈 네트워크' 출시",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=854236",
-          "source": "제민일보"
-        },
-        {
-          "title": "韓 이어 대만서도 메타와 거리 둔 쿠팡…AI 쇼핑 독자노선 걷나",
-          "url": "http://www.inews24.com/view/9990918",
-          "source": "아이뉴스24"
-        }
-      ]
-    },
-    {
-      "keyword": "토트넘 홋스퍼 fc",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-23T03:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7aHkRa0x7KrLTj703ptyUvALZkC8vKIMOSJ_RmPliNoPA_AgX7Fy6Y44DHh8",
+      "keyword": "서현숙",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "startedAt": "2026-12-23T12:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCvNWGuVNN46K6gEYAyE1CSXaelKGJP3vL9wWWFoYJWkeZHacKZ_OfVDD7HWU",
       "category": "스포츠",
       "news": [
         {
-          "title": "19개월 동안 PK ‘0개’, 그래도 심판 속일 생각 없다… 데 제르비 토트넘 감독의 신념, “차라리 지는 게 낫다”",
-          "url": "https://www.besteleven.com/news/articleView.html?idxno=315136",
-          "source": "베스트일레븐"
-        },
-        {
-          "title": "토트넘, 히샤를리송 트라브존스포르 이적 합의…이적료 170억원",
-          "url": "https://www.yna.co.kr/view/AKR20261222026300007",
+          "title": "여자배구 도로공사, GS칼텍스에 시즌 첫 승 거두고 선두 질주(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261222181751007",
           "source": "연합뉴스"
         },
         {
-          "title": "’손흥민 옛 동료’ 히샤를리송, 튀르키예 리그로 이적 합의…이적료 170억원",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261222094101ZXM",
-          "source": "연합뉴스TV"
-        }
-      ]
-    },
-    {
-      "keyword": "문재인",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-23T03:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUiLsMfmHO5hhIuieQ9wpRKRyyfUEa4ysrS7EmiHqMgzX5m1a6yU0XyFPZM6Y",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "[속보]문재인 전 대통령 ‘뇌물 혐의’ 국민참여재판 배제결정 수용…일반 재판 절차 밟기로",
-          "url": "https://www.khan.co.kr/article/202612231114011",
-          "source": "경향신문"
+          "title": "[영상] 연봉 8억 강소휘 맹활약 “최근 부진했던 이유는…”",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746369",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "文 “국민참여재판 배제 결정 수용”… 항고 포기",
-          "url": "https://www.donga.com/news/Society/article/all/20261223/135253774/1",
+          "title": "이보다 힘겨운 완승은 없다…도공, GS에 역대 최소 점수 차 3-0 승[발리볼 비키니]",
+          "url": "https://www.donga.com/news/Sports/article/all/20261223/135251466/1",
           "source": "동아일보"
-        },
-        {
-          "title": "문재인 측, 국민참여재판 배제결정 수용…\"재판지연 원치 않아\"",
-          "url": "https://www.yna.co.kr/view/AKR20261223078500004",
-          "source": "연합뉴스"
         }
       ]
     },
     {
-      "keyword": "삼전닉스",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-23T03:10:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTujjmciwFfh0Sxr_K3CGPQmD_v-recIANlFs9rxKcqHHPXbEoVXtAOTCsoQ1k",
-      "category": "경제",
-      "news": [
-        {
-          "title": "미래대응기금 투입? 코스피 1% 안팎 강세…상승탄력은 다소 둔화",
-          "url": "https://www.yna.co.kr/view/AKR20261223085900008",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "코스닥 장 초반 1%대 상승‥5,200선 출발",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/10002567_36932.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변...코스피 2% 반등",
-          "url": "https://www.mt.co.kr/stock/2026/12/23/2026122309350417191",
-          "source": "머니투데이"
-        }
-      ]
-    },
-    {
-      "keyword": "이재용",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-23T02:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8gbc3WIEXKSbAJH4R8B51PgIHKClqJm33GatcqHA0QWmAtFCTemppUXRm9dk",
-      "category": "경제",
-      "news": [
-        {
-          "title": "올해 주식부호 1위 이재용, 얼마길래…상위 10명 중 4명은 삼성가",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223092646wyJ",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "13세에 308억, 3세에 145억...국내 최연소 주식 슈퍼리치",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02728966645681472",
-          "source": "마켓인"
-        },
-        {
-          "title": "13세에 주식재산만 308억원, 누구?…국내 최연소 주식부호들 살펴보니",
-          "url": "https://www.kyeonggi.com/article/20261223580006",
-          "source": "경기일보"
-        }
-      ]
-    },
-    {
-      "keyword": "김문수",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-23T03:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7bontSvoF-3qKnNkaJrBmn3hO8ZI1gv3lLlqf_kO1fIQjQApO9YGe0WlkF0o",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "서삼석 의원, 한국수산업경영인중앙연합회 선정 국정감사 우수의원상 수상",
-          "url": "https://www.lawissue.co.kr/view.php?ud=202612222034187536f34b3b3f63_12",
-          "source": "로이슈"
-        },
-        {
-          "title": "안도걸 국회의원, 더불어민주당 국정감사 우수의원 3년 연속 선정",
-          "url": "https://gj.newdaily.co.kr/site/data/html/2026/12/20/2026122050047.html",
-          "source": "뉴데일리"
-        },
-        {
-          "title": "복기왕 의원, 아산시민 성원에 힘입어 국감 우수의원 3년 연속 선정…민생·정책 국감 주도",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261220002322225",
-          "source": "아시아투데이"
-        }
-      ]
-    },
-    {
-      "keyword": "트로트",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-23T03:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXp4_abI0FVVoELIPhgWEpNkAf-_RIjT9bTOnLeH-nI5E9bZMPKji_GLDCS0A",
+      "keyword": "kg모빌리티",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "startedAt": "2026-12-23T10:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlQr5yKtDDiX1RoHfcFXwng3DFO_LUAyzKpPTf56Oky_JXYcof18bmEGSgNsE",
       "category": "연예",
       "news": [
         {
-          "title": "2AM 창민, 가수 은퇴 고민에 방문판매까지…트로트로 인생 반전 (라스)",
-          "url": "https://sports.donga.com/ent/article/all/20261223/135254240/1",
-          "source": "스포츠동아"
+          "title": "KGM, 렉스턴 PHEV 4390만원 승부수…\"글로벌 8만대 도전\"",
+          "url": "https://zdnet.co.kr/view/?no=20261223124756",
+          "source": "지디넷코리아"
         },
         {
-          "title": "2AM 창민, 트로트 도전한 이유…\"가수 은퇴 고민, 방문 판매까지\" (라스)",
-          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529070",
-          "source": "iMBC 연예"
+          "title": "곽재선 회장 “기술엔 국경 없다”…KGM, 렉스턴 PHEV로 연 8만대 승부수",
+          "url": "https://www.electimes.com/news/articleView.html?idxno=376551",
+          "source": "전기신문"
         },
         {
-          "title": "창민, 노래 안 돼 은퇴 고민…트로트 도전해 ‘TOP7’ 진입 (‘라스’)",
-          "url": "https://mhnse.com/news/articleView.html?idxno=1747291",
-          "source": "MHN스포츠"
+          "title": "'전기차처럼 달리고 가격은 하이브리드' KGM, 렉스턴 PHEV로 승부수",
+          "url": "https://auto.danawa.com/news/6091387",
+          "source": "다나와 자동차"
         }
       ]
     },
     {
-      "keyword": "범죄",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-23T04:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfrcDSHGBGN-d2GqqGiUNMRAGjKUcrymviSLlDL_dFx1waTCdctnuKgokHw2Y",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "중수청·경찰, 중대범죄 통보·이첩 기준 정했다···수사 진행 상황 등 고려",
-          "url": "https://www.khan.co.kr/article/202612221500001",
-          "source": "경향신문"
-        },
-        {
-          "title": "중대범죄 사건, 언제 알리고 언제 넘기나…중수청·경찰·해경 기준 마련",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008904818",
-          "source": "SBS 뉴스"
-        },
-        {
-          "title": "고소·고발은 접수일, 112신고는 수사시작일 '인지통보'…이첩 거부 판단 기준도 마련",
-          "url": "https://www.news1.kr/society/court-prosecution/6395229",
-          "source": "뉴스1"
-        }
-      ]
-    },
-    {
-      "keyword": "신상진",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-23T03:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVy6viZu0owj9qIOFsNRwDZzHqBnGhpHbSxbvhaq4Y_gSyA3MOPqTbcV7ZJxw",
+      "keyword": "김연경",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-23T11:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ2TMaOaMdFJ6gmfHdx056QBArm43pdyr2UjkuPnDLEGA_Cdrlo6ULvBcYIIE",
       "category": "기타",
       "news": [
         {
-          "title": "성남시, '재산세 감면' 원포인트 임시회 소집 요청",
-          "url": "https://www.yna.co.kr/view/RPR20261223002300353",
+          "title": "원더독스 수퍼스전 승패, 27일 최종회서 공개",
+          "url": "https://www.jejutwn.com/news/article.html?no=465852",
+          "source": "제주교통복지신문"
+        },
+        {
+          "title": "수퍼스와 관중 앞 자존심 대결…'필승 원더독스' 최종전 결과는?",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791529",
+          "source": "국제뉴스"
+        },
+        {
+          "title": "11회",
+          "url": "https://m.imbc.com/VOD/VodView?progCode=1006929100000100000&broadcastID=1006929100052100004&type=Clip",
+          "source": "MBC"
+        }
+      ]
+    },
+    {
+      "keyword": "윤정수",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-23T10:00:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0ssLzxadRj2YN1CDW8TW7DdbkXx-LpynpTG9EKMnHu5d0AZCq_leBTq7gt_I",
+      "category": "연예",
+      "news": [
+        {
+          "title": "원진서 “윤정수 처음 만났을 때 파산 직전…자신감 없었다”",
+          "url": "https://www.donga.com/news/Culture/article/all/20261223/135254027/1",
+          "source": "동아일보"
+        },
+        {
+          "title": "원진서, 파산 직전 ♥윤정수와 데이트…\"결혼 결심한 이유는\"",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/23/2026122307445291893",
+          "source": "머니투데이"
+        },
+        {
+          "title": "원진서 \"♥윤정수, 첫 만남 당시 파산 직전 상태..자신감 부족해 안 돼\"(보라이어티)",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/22/GQ3TKY3EMM4DIZJXMM2GMYZSGE/",
+          "source": "Chosunbiz"
+        }
+      ]
+    },
+    {
+      "keyword": "괴산군수",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-23T11:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOrozPzZl0cJNejd9Yhc7wfl3N_JQnB65Uu-9skJXjMkrCRbvrFXTWxal1ftc",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "\"4인 가족이면 960만원 들어온다\"…내년부터 매달 '1인당 20만원' 주는 지자체",
+          "url": "https://view.asiae.co.kr/article/2026122220553635084",
+          "source": "아시아경제"
+        },
+        {
+          "title": "금산군, 농어촌 기본소득 선정 등 10대 뉴스 선정",
+          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119220",
+          "source": "충청매일"
+        },
+        {
+          "title": "송인헌 괴산군수 \"내년엔 지역경제 자립 기반 마련 정책 집중\"",
+          "url": "https://www.yna.co.kr/view/AKR20261221124100064",
+          "source": "연합뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "목사",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-23T09:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyefKCrnY4LulTzugFR-2UQ0VcdZZaLgoM24MN9BY4XL3xnrXMrs3741Nh-OE",
+      "category": "기타",
+      "news": [
+        {
+          "title": "김하나 목사에게 되묻다",
+          "url": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=401010",
+          "source": "뉴스앤조이"
+        },
+        {
+          "title": "홍철웅 목사, 목회·치유·선교·저술 잇는 통합 사역 펼쳐 : 목회/신학",
+          "url": "https://www.christiantoday.co.kr/news/379532",
+          "source": "크리스천투데이"
+        },
+        {
+          "title": "바울신학원 총동문회 정기총회, 신임 회장에 김병섭 목사 선출",
+          "url": "https://news.goodtv.co.kr/news/articleView.html?idxno=27828",
+          "source": "GOODTV뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "괴산사랑",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-23T12:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_4L0SrPHcbckpbLz_VZCULeFwOzBhb_o3qzjmz4_rUWCHB6UZSefYygW8pgE",
+      "category": "기타",
+      "news": [
+        {
+          "title": "괴산군 \"내년부터 '걷다보니 통장부자' 인센티브 확대\"",
+          "url": "https://www.yna.co.kr/view/AKR20261223058600064",
           "source": "연합뉴스"
         },
         {
-          "title": "성남시, 재산세 감면 조례안 재추진…28일 원포인트 임시회서 처리 주목",
-          "url": "https://www.kyeonggi.com/article/20261223580112",
-          "source": "경기일보"
+          "title": "괴산군, 걷기 보상 ‘두 배’로… 연 최대 24만원으로 상향",
+          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119539",
+          "source": "충청매일"
         },
         {
-          "title": "강상태 성남시의회 의장 “의회 예산권 침해”",
-          "url": "http://incheonilbo.com/news/articleView.html?idxno=1340028",
-          "source": "인천일보"
+          "title": "괴산군, 걷기 챌린지 보상 두 배로…연 최대 24만원",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790498",
+          "source": "국제뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "파운드리",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-23T11:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiC-3RKMd3kHsJTZ0AJ15-eiKnECO2bwZ9awuu_sYelIkqfagR6egr9wU2vAI",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "경북도·구미시·KEC, 5천억원 규모 반도체 파운드리 구축",
+          "url": "https://www.yna.co.kr/view/AKR20261223092700053",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "[패트롤]경북도-경북교육청",
+          "url": "https://edata.ekn.kr/article/view/ekn202612230031",
+          "source": "기후에너지데이터뱅크"
+        },
+        {
+          "title": "시제품부터 양산까지 지원···구미에 5000억원 반도체 공장 추진",
+          "url": "https://www.khan.co.kr/article/202612231045001",
+          "source": "경향신문"
+        }
+      ]
+    },
+    {
+      "keyword": "persib bandung vs bhayangkara fc",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-23T12:00:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ292UtIdrnUw7WpNRcB13C_i52qHCit0R5mc5lsXbsXIx_uF6NbZCRNJSuo5w",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Line Up Persib vs Bhayangkara Malam Ini: Tolic Tak Mainkan Skema Tiga Bek! Barros-Ragnar-Balsa Starter, Duel Seimbang Allano vs Walsh",
+          "url": "https://afu.id/olahraga/line-up-persib-vs-bhayangkara-tolic-tak-mainkan-skema-tiga-bek-barrosragnarbalsa-starter-duel-seimbang-allano-vs-walsh",
+          "source": "AFU.id"
+        },
+        {
+          "title": "Nonton Bola Live Streaming Hari Ini 23 Desember 2026: Jadwal & TV",
+          "url": "https://journalarta.com/news/2026/12/23/nonton-bola-live-streaming-hari-ini/",
+          "source": "JournalArta"
+        },
+        {
+          "title": "Kapten Persib Bandung Pasang Target Tinggi, Marc Klok Ingin Amankan Sembilan Poin di Akhir Tahun",
+          "url": "https://jabar.tribunnews.com/superball/1193373/kapten-persib-bandung-pasang-target-tinggi-marc-klok-ingin-amankan-sembilan-poin-di-akhir-tahun",
+          "source": "Tribunjabar.id"
+        }
+      ]
+    },
+    {
+      "keyword": "대탈출",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-23T11:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz81ZF8remRKRG28bi2AbaDsnVMUUQDnLg372RlBsZByCZi3HOM6noD3hHkqE",
+      "category": "기타",
+      "news": [
+        {
+          "title": "김종민, 의문의 저택서 극한 공포 “그 어느 때보다 무서워” (대탈출)",
+          "url": "https://sports.donga.com/ent/article/all/20261223/135252505/1",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "'대탈출' 시즌6 7화, '저택 도시괴담' 공개일 D-day",
+          "url": "https://enter.etoday.co.kr/news/view/307088",
+          "source": "비즈엔터"
+        },
+        {
+          "title": "무서운데 자꾸 보게 되네…'대탈출', 티빙 구독자 홀린 비결",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/21/GZRTINBYGE3TSNJRG5QTAMLFGU/",
+          "source": "조선일보"
         }
       ]
     }
