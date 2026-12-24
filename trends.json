@@ -1,13 +1,9 @@
 {
-  "updatedAt": "2026-12-24T00:00:36.752Z",
+  "updatedAt": "2026-12-24T05:30:10.787Z",
   "summary": [
     {
-      "category": "경제",
-      "count": 4
-    },
-    {
       "category": "기타",
-      "count": 3
+      "count": 4
     },
     {
       "category": "IT·과학",
@@ -15,257 +11,265 @@
     },
     {
       "category": "정치·사회",
+      "count": 2
+    },
+    {
+      "category": "경제",
+      "count": 1
+    },
+    {
+      "category": "스포츠",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "산타",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-23T22:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRl80_2CMI3Gz02NH1DPj7-DDdz04Zn85vlUGg7lo_LBGKvF49dPGDURiji8Bs",
-      "category": "경제",
+      "keyword": "장기 기증",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "startedAt": "2026-12-24T03:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7XnX9irLZAsRq6c-1KMadybCb-AckPAPs27Tkt3isqCPVpYwiAZaB6e2fMbg",
+      "category": "IT·과학",
       "news": [
         {
-          "title": "[손바닥 경제] 주식시장에도 산타 선물이",
-          "url": "https://www.busan.com/view/busan/view.php?code=2026122318254312962",
-          "source": "부산일보"
+          "title": "10살 아들의 영웅 40대 아빠, 장기기증으로 5명에게 새 삶",
+          "url": "https://www.yna.co.kr/view/AKR20261224047500530",
+          "source": "연합뉴스"
         },
         {
-          "title": "[산타랠리의 실체③] 산타가 찾아온 종목은⋯반도체·바이오 두각",
-          "url": "https://www.viva100.com/article/20261222501171",
-          "source": "브릿지경제"
-        },
-        {
-          "title": "美증시 산타 마법 4년 만에 가능한 이유 '셋'",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451000",
-          "source": "연합인포맥스"
-        }
-      ]
-    },
-    {
-      "keyword": "홍윤화",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-23T22:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWWujSMsaunk3iFZBwM5f2T2EWFr4b26ffgHC5ukbCeh0bv1cBoK2Y8NTrhPo",
-      "category": "기타",
-      "news": [
-        {
-          "title": "‘40㎏ 감량 후 요요’ 홍윤화…“지나가는데 주차차단기 열려”",
-          "url": "https://www.donga.com/news/Culture/article/all/20261224/135259683/1",
+          "title": "“우주 최강만큼 사랑해” 10살 아들 두고 5명에 새 삶 주고 떠난 ‘영웅 아빠’",
+          "url": "https://www.donga.com/news/Society/article/all/20261224/135260522/1",
           "source": "동아일보"
         },
         {
-          "title": "'40kg 감량→요요' 홍윤화, 살 얼마나 쪘으면..\"주차장 지날때 차단기 올라가\" 충격",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/23/G42WCNZUMRRDMYJWHEZWKOBXMU/",
-          "source": "조선일보"
-        },
-        {
-          "title": "홍윤화, 40㎏ 감량 후 요요…주차 차단기 일화에 신기루도 경험자",
-          "url": "https://www.sportsseoul.com/news/read/1658260",
-          "source": "스포츠서울"
+          "title": "“산타 할아버지, 아빠 만나게 해주세요”… 5명 살리고 떠난 46세 아빠",
+          "url": "https://biz.chosun.com/topics/topics_social/2026/12/24/6KAMGJH6NBGBDMLOJLPANMTILY/",
+          "source": "Chosunbiz"
         }
       ]
     },
     {
-      "keyword": "vix",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-23T22:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7zXBUgX2m5P_iofZkZX_T0h2blcfpSp2f4AbFhH8culCEqrB6qvuJDkx1smA",
-      "category": "기타",
-      "news": [
-        {
-          "title": "VIX Closes 9.63% Lower at 15.68 as U.S. Stocks Rise",
-          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-9-63-prozent-lower-at-15-68-as-u-s-stocks-rise/70698245",
-          "source": "AD HOC NEWS"
-        },
-        {
-          "title": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
-          "url": "https://www.theglobeandmail.com/investing/markets/markets-news/motley/9374100/what-7-spikes-in-wall-street-s-fear-gauge-teach-sp-500-investors-in-2027-and-beyond/",
-          "source": "The Globe and Mail"
-        },
-        {
-          "title": "How Far Has Fear Receded as the VIX Settles at 23.77 Following a 6.4% Decline?",
-          "url": "https://kalkine.ca/news/general-news/how-far-has-fear-receded-as-the-vix-settles-at-2377-following-a-64-decline",
-          "source": "kalkine.ca"
-        }
-      ]
-    },
-    {
-      "keyword": "나스닥 100",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-23T22:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPk1LVKzHMVShJk3Kk5yN4sq1-xTU5rUPOTs903fub4-rmTCirqBZyukbA_1g",
-      "category": "경제",
-      "news": [
-        {
-          "title": "제프리스, 앤트로픽 '최선호주' 재확인…주가 10%↑",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451127",
-          "source": "연합인포맥스"
-        },
-        {
-          "title": "앤트로픽, 신형 클로드 효과에 10% 가까이 급등…기업가치 2조 달러 눈앞",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=854705",
-          "source": "제민일보"
-        },
-        {
-          "title": "앤트로픽 또 7% 급락… AI 안전성 논란까지",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003984",
-          "source": "IT조선"
-        }
-      ]
-    },
-    {
-      "keyword": "s&p 500",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-23T22:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtPxMy_NAfBVe1fVuxj-TcWd2nun27-ocDIbqgBqbHKtTSIRCnD-bB07sXbwo",
+      "keyword": "kgm 렉스턴",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-24T03:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlQr5yKtDDiX1RoHfcFXwng3DFO_LUAyzKpPTf56Oky_JXYcof18bmEGSgNsE",
       "category": "IT·과학",
       "news": [
         {
-          "title": "Trump Warns Semiconductor Export Control Law Will Spark Trade War",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008907690",
-          "source": "SBS 뉴스"
+          "title": "KGM, 렉스턴 PHEV 4390만원 승부수…\"글로벌 8만대 도전\"",
+          "url": "https://zdnet.co.kr/view/?no=20261223124756",
+          "source": "지디넷코리아"
         },
         {
-          "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down",
-          "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
-          "source": "WSJ"
+          "title": "'내수 점유율 2%대' KGM이 렉스턴 PHEV에 거는 기대",
+          "url": "https://www.greened.kr/news/articleView.html?idxno=358552",
+          "source": "녹색경제신문"
         },
         {
-          "title": "Trump says US should only curb sales of top AI chips to China",
-          "url": "https://www.koreatimes.co.kr/world/20261223/trump-says-us-should-only-curb-sales-of-top-ai-chips-to-china",
-          "source": "The Korea Times"
+          "title": "위츠, 출시 임박 EV 급속충전기 첫 공개",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726656",
+          "source": "뉴스타운"
         }
       ]
     },
     {
-      "keyword": "암호화폐",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-23T22:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTdv_1BFKJp-bQRdGTDEEtVOr81Hh2fVeX2s7VAHx5AU4RF9u5MG71BjCELW8",
-      "category": "경제",
-      "news": [
-        {
-          "title": "UAE 실세, 트럼프 가상화폐 사업서 철수…美민주 조사 대비 관측",
-          "url": "https://www.yna.co.kr/view/AKR20261224002900072",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "UAE, 트럼프 코인사 지분 49% 털었다…민주당 의회 장악 직전 기부",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01748246645681800",
-          "source": "마켓인"
-        },
-        {
-          "title": "트럼프 일가에 6700억 투자한 UAE 왕실 실세…민주당이 美 의회 장악하자 전액 기부하고 손 뗐다",
-          "url": "https://www.chosun.com/international/international_general/2026/12/24/FZJ7PWAXEVFH3H2WPWSTVBE7LE/",
-          "source": "조선일보"
-        }
-      ]
-    },
-    {
-      "keyword": "nvda",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-23T22:00:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZfnfXDR1B9_9_NBaa2OV7snqxy14F5gkAflGrVFqI5Y1rEETswZ6jC1aysy0",
-      "category": "기타",
-      "news": [
-        {
-          "title": "'I Remain Long-Term Bearish on the Company's Earnings,' Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside",
-          "url": "https://247wallst.com/investing/2026/12/23/i-remain-long-term-bearish-on-the-companys-earnings-says-michael-burry-nvidia-just-rose-3-as-tigress-still-sees-160-upside/",
-          "source": "24/7 Wall St."
-        },
-        {
-          "title": "Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning?",
-          "url": "https://www.fool.com/investing/2026/12/18/should-you-sell-palantir-stock-after-michael-burry-s-latest-bubble-warning/",
-          "source": "The Motley Fool"
-        },
-        {
-          "title": "Michael Burry Finds a 'Contrarian Value Play' in Cheap Nvidia Calls - NVIDIA (NASDAQ:NVDA)",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64226041/michael-burry-finds-a-contrarian-value-play-in-cheap-nvidia-calls",
-          "source": "Benzinga"
-        }
-      ]
-    },
-    {
-      "keyword": "이재근",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-23T22:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXh1UjMtCxqjgQY_LAB1R9vycz5SkJ7Ba1B-048rLEx_gs_PiO0Gwa-rxYCGI",
-      "category": "경제",
-      "news": [
-        {
-          "title": "KB국민은행, 시가 4배에 인니 은행 지분 매입할 판…이재근 행장 시절 계약 부메랑",
-          "url": "https://contents.premium.naver.com/newsfield/newsfieldpremium/contents/261223082748936qm",
-          "source": "네이버 프리미엄콘텐츠"
-        },
-        {
-          "title": "[이코노믹리뷰 제1345호 표지] 이재근號 KB금융, 1등 금융 기준 다시 세운다",
-          "url": "https://www.econovill.com/news/articleView.html?idxno=761511",
-          "source": "ER 이코노믹리뷰"
-        },
-        {
-          "title": "[금융지주 임원 인사 전망] [KB금융] 이재근號 지주 인사 임박…핵심 참모진 재편",
-          "url": "https://dealsite.co.kr/articles/175073",
-          "source": "딜사이트"
-        }
-      ]
-    },
-    {
-      "keyword": "포스코",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-23T22:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPacSHZ9_z-t2g18SvVh8NrELLIl1silIlsd3AyRSfb318Xs4Pr1YHYq5ERyg",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "포스코, 중소기업과 상생 강화…8년간 협력기금 140억원 출연",
-          "url": "https://www.yna.co.kr/view/AKR20261223159500053",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "포스코DX, 피지컬·에이전틱 AI 현장 적용 확대",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/24/WZI4EYOQQVEAXLAKZYB6IFRCBU/",
-          "source": "조선일보"
-        },
-        {
-          "title": "포스코, 철강 공급망 상생 강화… 中企 스마트화에 누적 140억 지원",
-          "url": "https://www.sedaily.com/article/20130347",
-          "source": "서울경제"
-        }
-      ]
-    },
-    {
-      "keyword": "대한민국의 교육부 장관",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-23T22:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkmSM7u7w03V_r2tVmCFzBe4TAhKZYduAhoQjnwnieCPCubk0lxO2SSeMSD_k",
+      "keyword": "경찰관",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-24T03:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVK-KIByTciXi2IQ4wi38hQZ9XNnlE0jMG_HrkK5FeVibqQKW6CgJ8DuWe2ng",
       "category": "정치·사회",
       "news": [
         {
-          "title": "하마평 쏟아지더니 ‘뚝’… “교육부 장관 제3의 인물 검토 가능성”",
-          "url": "https://news.unn.net/news/articleView.html?idxno=603053",
-          "source": "한국대학신문"
+          "title": "[게시판] 스타벅스, 해양경찰관에 무료 커피…5천만원 기부도",
+          "url": "https://www.yna.co.kr/view/AKR20261224025900030",
+          "source": "연합뉴스"
         },
         {
-          "title": "교육부 장관 공백 한달... 본부 고위직 이탈 움직임",
-          "url": "https://www.etoday.co.kr/news/view/2664716",
-          "source": "이투데이"
+          "title": "스타벅스, 해양경찰관에 커피 나눔…유자녀 장학금 등 5000만원 기부",
+          "url": "https://www.etnews.com/20261224000130",
+          "source": "전자신문"
         },
         {
-          "title": "교육부 장관 공백 한 달…새 대입 앞두고 길어지는 '대행 체제'",
-          "url": "https://www.news1.kr/society/education/6394172",
-          "source": "뉴스1"
+          "title": "스타벅스, 해양경찰에 커피 나눔… 순직 해경 자녀 등에 5000만원 기부도",
+          "url": "https://biz.chosun.com/distribution/food/2026/12/24/FVGMGG4ZUJCNVIT7SUYJUHMDUU/",
+          "source": "Chosunbiz"
+        }
+      ]
+    },
+    {
+      "keyword": "장동혁",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-24T04:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRffShCfBMKCx14lTkY-OfW3maoDp4NutmIjLSBi1ug1CKs4AE-WPWlGV9S-7g",
+      "category": "기타",
+      "news": [
+        {
+          "title": "'승소' 배현진 \"장동혁 지도부에 사법적 사망선고‥다 사퇴해야\"",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10002917_36911.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "‘징계 무효’ 승소한 배현진 “장동혁 지도부 총사퇴하고 한동훈 징계 철회하라”",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=61042",
+          "source": "주간조선"
+        },
+        {
+          "title": "배현진, ‘당원권 정지’ 무효…“장동혁 정치적 숙청에 사망선고”",
+          "url": "https://www.donga.com/news/Politics/article/all/20261224/135260607/1",
+          "source": "동아일보"
+        }
+      ]
+    },
+    {
+      "keyword": "박영수",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-24T03:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdicXNlMuA5K8iapqB3PqWjXG4TzoSvlCy030vh_A7Oa3iKkTg_W97WoleuqA",
+      "category": "기타",
+      "news": [
+        {
+          "title": "'가짜 수산업자 금품수수' 박영수 전 특검 벌금 1천만 원 확정",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10002907_36918.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "'가짜 수산업자 금품수수' 박영수 벌금형 확정…특검 사퇴 5년만(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261224062351004",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "박영수 前특검, 포르쉐 무상 이용 벌금형 확정… “특검도 청탁금지법 대상”",
+          "url": "https://biz.chosun.com/topics/law_firm/2026/12/24/WS3D5SZIA5GO7BWVU7WCLZ6GUM/",
+          "source": "Chosunbiz"
+        }
+      ]
+    },
+    {
+      "keyword": "삼성중공업",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-24T03:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLHU1U0-QBbRY_S2AudyVSQ7BEC5uaFMEvLgg8rwelwu_fgQLZFdgMuuOu6DM",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "경기도, ‘글로벌 AI 허브’ 유치 희망 8개 시 맞춤형 정책자문",
+          "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72363",
+          "source": "경기도뉴스포털"
+        },
+        {
+          "title": "고양시 ‘AI 허브’ 유치 위해 한국항공대·딥엑스·삼성중공업과 맞손",
+          "url": "https://www.mk.co.kr/news/society/12241996",
+          "source": "매일경제"
+        },
+        {
+          "title": "충청광역연합의회 고제열 의원 \"충청권 하나로 뭉쳐 글로벌 AI 허브 유치해야\"",
+          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119717",
+          "source": "충청매일"
+        }
+      ]
+    },
+    {
+      "keyword": "광주광역시",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-24T03:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCVsa3gpnvL7j3MWAiOeqkGkF-e2giPoVaWtBCA2FyiddLbdtk4NqIFi38I7M",
+      "category": "기타",
+      "news": [
+        {
+          "title": "강진-광주고속도로 통행료 구간별 1천100~1천400원대",
+          "url": "https://www.yna.co.kr/view/AKR20261224063400054",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "정의경 국토부 차관 인사말",
+          "url": "https://mobile.newsis.com/photo/NISI20261223_0021578249",
+          "source": "뉴시스"
+        },
+        {
+          "title": "강진~광주 고속도로 개통…‘30분대’ 생활권",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8746648",
+          "source": "KBS 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "강성형",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-24T03:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEVsXXpsV3PRmDSceKRv3_kMmMTcllZcOSxA_OM9plbgRRtmxZBQHx2ZPrmfA",
+      "category": "경제",
+      "news": [
+        {
+          "title": "‘조던 30점’ 현대건설, IBK기업은행 3-1 제압…2연패 탈출·4위 도약",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854674",
+          "source": "제민일보"
+        },
+        {
+          "title": "[사진]박성은 치어리더, 상큼 발랄 산타걸",
+          "url": "https://biz.chosun.com/sports/sports_photo/2026/12/24/MM3TIMJWHAYDQYJRMNQTIMBWMQ/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "‘범실 12개’ 빅토리아에 마나베 감독 “사이드 공격수는 본인이 해결해야” [쿠키 현장]",
+          "url": "https://www.kukinews.com/article/view/kuk202612230220",
+          "source": "쿠키뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "풍자",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-24T04:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6633MjtyePI0H-M4GEihmjUpV73ku03Nz-DT7IgoKjqlHO9DZVDRxmjYqQ-w",
+      "category": "기타",
+      "news": [
+        {
+          "title": "‘37kg 감량’ 풍자, 잇몸 치료 끝났다..바로 술 먹방 “혈당스파이크로 쓰러져” (풍자테레비)",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/21/MMYDIMRVGVSTCMLBMQ2TAZBYMU/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "'시술 5천만원' 풍자, '이중턱 삭제' 적나라한 비포·애프터..포토샵 의혹까지",
+          "url": "https://www.sportschosun.com/entertainment/2026-12-22/202612220100125470009451",
+          "source": "스포츠조선"
+        },
+        {
+          "title": "풍자 얼굴 맞아? 중력+피부 처짐 이겨내는 이중턱 관리 “포토샵 의혹 끝” 37kg 감량까지",
+          "url": "https://m.newsen.com/news_view.php?uid=202612220506132110",
+          "source": "뉴스엔"
+        }
+      ]
+    },
+    {
+      "keyword": "대구 fc",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-24T03:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScqCsY20_DzQmvIVZiy6vlY9TjmiQHMvQib6YWPGHXt3AIDiYE-zmEkbvddnc",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "'K리그1 승격' 대구, 센터백 김강산과 2029년까지 재계약",
+          "url": "https://www.yna.co.kr/view/AKR20261223114300007",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "대구FC 김강산, 2029년까지 대구FC와 함께한다",
+          "url": "https://www.imaeil.com/page/view/2026122314071488026",
+          "source": "매일신문"
+        },
+        {
+          "title": "[오피셜] '승격 일등공신 부주장' 김강산, 대구 재계약 체결 \"실력과 결과로 보답할 것\"",
+          "url": "https://www.mt.co.kr/sports/2026/12/23/2026122314105030917",
+          "source": "머니투데이"
         }
       ]
     }
