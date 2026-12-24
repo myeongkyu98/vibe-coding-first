@@ -1,13 +1,9 @@
 {
-  "updatedAt": "2026-12-24T13:29:20.076Z",
+  "updatedAt": "2026-12-24T19:51:00.606Z",
   "summary": [
     {
-      "category": "경제",
-      "count": 3
-    },
-    {
       "category": "기타",
-      "count": 3
+      "count": 6
     },
     {
       "category": "연예",
@@ -18,260 +14,228 @@
       "count": 1
     },
     {
-      "category": "IT·과학",
+      "category": "경제",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "이재용",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-24T11:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8gbc3WIEXKSbAJH4R8B51PgIHKClqJm33GatcqHA0QWmAtFCTemppUXRm9dk",
-      "category": "경제",
-      "news": [
-        {
-          "title": "올해 주식부호 1위 이재용, 얼마길래…상위 10명 중 4명은 삼성가",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223092646wyJ",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "주식부호 100인 재산 18조↑… 삼성 이재용 회장 ‘39조’ 1위 [경제 레이더]",
-          "url": "https://www.segye.com/newsView/20261223516050",
-          "source": "세계일보"
-        },
-        {
-          "title": "13세에 주식재산만 308억원, 누구?…국내 최연소 주식부호들 살펴보니",
-          "url": "https://www.kyeonggi.com/article/20261223580006",
-          "source": "경기일보"
-        }
-      ]
-    },
-    {
-      "keyword": "cuaca besok",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-24T11:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgSJnIBZGSotbEJeTx1MROmtUfSAWYxHfb_KYu79Gu_lGG3UEe4TTj10BeibY",
+      "keyword": "이상민",
+      "traffic": "20000+",
+      "trafficValue": 20000,
+      "startedAt": "2026-12-24T13:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkjcSoncjxYNuIXK2cSZFvesx9waLSeQir2eziI1_rYVcEfH_k4jEG56NcClM",
       "category": "기타",
       "news": [
         {
-          "title": "Potensi hujan saat libur Natal dan Tahun Baru di Jabar",
-          "url": "https://www.antarafoto.com/id/view/2936336/potensi-hujan-saat-libur-natal-dan-tahun-baru-di-jabar",
-          "source": "ANTARA Foto"
+          "title": "이상민 “채권자들에 확인, 7~8년 누군가 묵묵히 저의 채무 대위변제한 사실 없어”",
+          "url": "https://weekly.khan.co.kr/article/202612241944001",
+          "source": "주간경향"
         },
         {
-          "title": "Sambut Nataru, PCNU Jakut Ajak Masyarakat Antisipasi Gangguan Keamanan dan Cuaca Ekstrem",
-          "url": "https://jakarta.nu.or.id/jakarta-utara/sambut-nataru-pcnu-jakut-ajak-masyarakat-antisipasi-gangguan-keamanan-dan-cuaca-ekstrem-CNoSy",
-          "source": "NU Online Jakarta"
+          "title": "이상민, 채권자들 직접 만났다⋯이혜영 40억 대위변제 주장에 \"그런 사실 없다\"",
+          "url": "https://www.etoday.co.kr/news/view/2665300",
+          "source": "이투데이"
         },
         {
-          "title": "Angin Kencang 19 Knot Mengintai Perairan Kaltara, BMKG Minta Pelaut Waspada",
-          "url": "https://headlinews.id/angin-kencang-19-knot-mengintai-perairan-kaltara-bmkg-minta-pelaut-waspada/",
-          "source": "Headlinews.id"
+          "title": "'이상민 빚 대위변제' 이헤영, 외통수 제대로 걸렸다..증명 또는 시청자 기만 '갈림길' [핫피플]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/24/GM3DANDCMRSWKMLGHFSTINJYGA/",
+          "source": "조선일보"
         }
       ]
     },
     {
-      "keyword": "김재환",
+      "keyword": "천천히 강렬하게 파트3",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "startedAt": "2026-12-24T14:50:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkIpSax2t-7K7L0hST65bmSX0RUy7KJIB4JOb2Ew2UXR2FaGIuNqkgeYPbhAc",
+      "category": "연예",
+      "news": [
+        {
+          "title": "‘천천히 강렬하게’, 이 시대는 강한 이야기가 필요한 시대인가",
+          "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339307",
+          "source": "미디어오늘"
+        },
+        {
+          "title": "송혜교♥공유, 첫 키스신 비하인드 직접 보니..박력 포옹 일사천리(넷플릭스 코리아)",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GA2DOYZXMQ4GCYLDGIZWEMBQME/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "'천천히 강렬하게', 공개 2주차에도 2위…시청자 빨아 당기지 못했다",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906668",
+          "source": "SBS 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "서장훈",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-24T14:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEceIO9I3hstZnFkiTE33x3QeBk6ZQd9CUMSPtv9g3-_P-tgy3QNjfFUy_Jkk",
+      "category": "기타",
+      "news": [
+        {
+          "title": "출산 당일에도 외도 상대 찾은 남편…서장훈 분노 (이숙캠)",
+          "url": "https://sports.donga.com/ent/article/all/20261224/135260512/1",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "‘이혼숙려캠프’ 규칙 부부 외도 인정·출산일 만취 장면 예고",
+          "url": "https://www.jejutwn.com/news/article.html?no=465897",
+          "source": "제주교통복지신문"
+        },
+        {
+          "title": "아내 출산일에 외도한 남편 난동 \"너 때문에 그녀랑 연락 안 돼\" ('이혼숙려캠프')",
+          "url": "https://www.koreadaily.com/article/20261223160629022",
+          "source": "미주중앙일보"
+        }
+      ]
+    },
+    {
+      "keyword": "fc온라인",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-24T11:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMCH0P_AEgSw_5_QYS3d6ALJcmTJt8zp3aFEUnMSnRBTxI6XT-muXaFDjchBA",
+      "startedAt": "2026-12-24T15:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjMH3kfSQm7kNYiudtkq_TnfSzNg1uHT952JVb4vvtziqAAZ2NzkB-JymmvOc",
       "category": "스포츠",
       "news": [
         {
-          "title": "[송재우의 야구 직관]떠난 선수 향한 분노, 어디까지가 팬심일까",
-          "url": "https://www.donga.com/news/Opinion/article/all/20261221/135242478/2",
-          "source": "동아일보"
+          "title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200731",
+          "source": "금강일보"
         },
         {
-          "title": "“많이 고마웠다, 늘 평온한 시간 기다리고 있기를”…구자욱에게 건넨 삼성 김헌곤의 마지막 인사",
-          "url": "https://www.mk.co.kr/news/sports/12239711",
-          "source": "매일경제"
-        },
-        {
-          "title": "8년 308억, 4년 195억, 일본보다 더 비싼 KBO 선수 연봉",
-          "url": "https://www.m-joongang.com/news/articleView.html?idxno=403463",
-          "source": "월간중앙"
-        }
-      ]
-    },
-    {
-      "keyword": "농업협동조합",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-24T10:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR863_AYUfMGV560PSket4zERGBnXsCQUIG4raBjJy4At83Vu1FuZ3Ta4_mzu8",
-      "category": "경제",
-      "news": [
-        {
-          "title": "“우린 공공기관 아닌데”…지방 이전 금융권 반발, 왜?",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8747840",
-          "source": "KBS 뉴스"
-        },
-        {
-          "title": "농협·수협 등 4개 협동조합, 본사 지방 이전 공동 저지 돌입 By EBN",
-          "url": "https://kr.investing.com/news/stock-market-news/article-2218844",
-          "source": "Investing.com 한국어"
-        },
-        {
-          "title": "세종 이전 대상 오른 예보 노조, 예보위 찾아 \"철회 촉구\"‥이틀째 결의대회",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/10003024_36932.html",
-          "source": "MBC 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "강남구",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-24T10:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGZxbVtwK0a6ZXR96OR3d9fK46plRaRQ8qr9Qpfj-fef-1BaBel8cH5H6hBD4",
-      "category": "경제",
-      "news": [
-        {
-          "title": "서울 아파트값 4주 연속 하락…0.11% 내려 3년8개월 만에 최대폭",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=854923",
-          "source": "제민일보"
-        },
-        {
-          "title": "강남 따라잡는 줄 알았는데…집주인들 한숨 깊어진 '이곳'",
-          "url": "https://www.hankyung.com/article/2026122404716",
-          "source": "한국경제"
-        },
-        {
-          "title": "송파 집값 3주 새 2% 뚝 … 리센츠 국평 30억 턱걸이",
-          "url": "https://www.mk.co.kr/news/realestate/12242468",
-          "source": "매일경제"
-        }
-      ]
-    },
-    {
-      "keyword": "설현",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-24T12:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT10vbw-f2_mPgCjVRHMACoyx6VBcH4Lscdpo6nBd7xcy3dBY7AqBZedVg12aQ",
-      "category": "연예",
-      "news": [
-        {
-          "title": "설현도 보고 입틀막! 차승원의 [1등 제육볶음]👍 고추장 없이 양념 20겹 입힌 극한의 레이어드 | KBS 261224 방송",
-          "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026232547-01-000_MFSC2&program_code=T2019-0286&program_id=PS-2026232547-01-000&section_code=04&broadcast_complete_yn=N&section_id=10742",
-          "source": "대한민국 대표 공영미디어 KBS"
-        },
-        {
-          "title": "차승원, '발연기 논란' 겪었던 설현 극찬..\"이번 작품 최대 수혜자\" (편스토랑)",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MQYDSM3FMY3DONTCHFRTCYRTGI/",
-          "source": "Chosunbiz"
-        },
-        {
-          "title": "“‘천강’ 최고 수혜자 될 것”…차승원, 김설현 연기력 극찬 (편스토랑)",
-          "url": "https://www.mk.co.kr/news/broadcasting-service/12242108",
-          "source": "매일경제"
-        }
-      ]
-    },
-    {
-      "keyword": "해리포터",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-24T11:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJGuHrhSVsEgiDtBqQzYGLf9S8IxLZfxQ43cqOPvqJXmOlU5Kw2vMnGOPAi6U",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "CJ올리브영, ‘해리포터’와 새해 첫 컬래버 진행",
-          "url": "https://corp.oliveyoung.com/ko/newsroom/press/429",
-          "source": "CJ올리브영"
-        },
-        {
-          "title": "휴젤 웰라쥬, 올리브영 손잡고 해리포터 협업 제품 출시",
-          "url": "https://zdnet.co.kr/view/?no=20261224191232",
-          "source": "지디넷코리아"
-        },
-        {
-          "title": "클리오, 해리포터 협업 화장품 27종 선보여",
-          "url": "https://www.lawissue.co.kr/view.php?ud=202612241404054867204ead0791_12",
-          "source": "로이슈"
-        }
-      ]
-    },
-    {
-      "keyword": "김민",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-24T10:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzyZBGYcDxvLeVzSgY_ivegFCnXtIA9NLDe31WTTz7l3m9vTprTgYTiSi8N60",
-      "category": "연예",
-      "news": [
-        {
-          "title": "산불 뛰어든 배우 김민, 보신각 ‘제야의 종’ 울린다",
-          "url": "https://www.donga.com/news/Society/article/all/20261224/135261679/1",
-          "source": "동아일보"
-        },
-        {
-          "title": "올해 보신각 타종인사는…1만시간 봉사자·배우 김민 씨",
-          "url": "https://www.yna.co.kr/view/AKR20261224042700004",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "1만 2000시간 봉사자·400억 원 기부 의사…새해 알리는 제야의 종 울린다",
-          "url": "https://www.sedaily.com/article/20130726",
-          "source": "서울경제"
-        }
-      ]
-    },
-    {
-      "keyword": "박성광",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-24T10:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSo3nkwxuGFEhvb3_fzmuu5B4Mw7pFV5KAaREuTGCxU43OelIb1jx5oL5AifwA",
-      "category": "기타",
-      "news": [
-        {
-          "title": "박성광♥이솔이, 20억 펜트하우스 떠난다…2년 만에 이사",
-          "url": "https://www.donga.com/news/Culture/article/all/20261224/135259701/1",
-          "source": "동아일보"
-        },
-        {
-          "title": "'박성광♥' 이솔이, 20억 펜트하우스 입주 때 10년은 이사 없다더니…2년 만에 또 짐 싼다 [핫피플]",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/23/MZSTEZJQMM3WMMLBGEYTSYRYMI/",
-          "source": "조선일보"
-        },
-        {
-          "title": "'이혼설 부인' 박성광♥ 이솔이, '이사 소식'에 술렁…\"더 다양한 일 도모\"",
-          "url": "https://www.sportschosun.com/entertainment/2026-12-24/202612240100139900010419",
-          "source": "스포츠조선"
-        }
-      ]
-    },
-    {
-      "keyword": "임혜진",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-24T12:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvOJbT0OO63XhWl__B3fXv50xtB6EfplrA7W3IMR3bNwPszZhHuNhuuWtz_q4",
-      "category": "기타",
-      "news": [
-        {
-          "title": "[사진]신서윤 치어리더 '응원봉 들고 종횡무진'",
-          "url": "https://biz.chosun.com/sports/sports_photo/2026/12/23/MIZGGNZVMJSTQYZWMNQTCNBUME/",
-          "source": "Chosunbiz"
-        },
-        {
-          "title": "[사진]우혜준 '승리를 외쳐'",
-          "url": "https://www.osen.co.kr/article/G1112926641",
+          "title": "넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장… 국가대표팀 라이선스 확보",
+          "url": "https://www.osen.co.kr/article/G1112927098",
           "source": "OSEN"
         },
         {
-          "title": "[사진]임혜진 치어리더 '찰랑찰랑'",
-          "url": "https://www.mt.co.kr/sports/2026/12/23/202612231802771156O",
-          "source": "머니투데이"
+          "title": "넥슨ㆍ대한축구협회 동행 이어간다⋯국가대표팀 IP 2030년까지 활용",
+          "url": "https://www.etoday.co.kr/news/view/2663961",
+          "source": "이투데이"
         }
       ]
+    },
+    {
+      "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-24T14:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRniq4f1OY1AztkGekOqcmLolita4QIp0KD3SQPPrYWwLcJP59BzQTzqgzgVDQ",
+      "category": "연예",
+      "news": [
+        {
+          "title": "[잇슈 컬처] 성시경, 오늘 발라드 신곡 발표…팬들 “크리스마스 선물”",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8747069",
+          "source": "KBS 뉴스"
+        },
+        {
+          "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607",
+          "source": "SBS 뉴스"
+        },
+        {
+          "title": "성시경, 24일 감성 발라드로 컴백…발라드 황태자의 귀환",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261223/135252824/1",
+          "source": "동아일보"
+        }
+      ]
+    },
+    {
+      "keyword": "유럽 중앙은행",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-24T13:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUHFK44CYHF-j7Jbn-jsKLPxI_7Xviitp2kvPd5Nisbdb34U5zlitOuTc_V2c",
+      "category": "경제",
+      "news": [
+        {
+          "title": "“현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립]",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8747594",
+          "source": "KBS 뉴스"
+        },
+        {
+          "title": "해킹에 금융망 마비될라…캐나다 ATM서 소액권 인출 늘어",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02109046645681800",
+          "source": "마켓인"
+        },
+        {
+          "title": "사이버 공격 대비 캐나다 권고... 내가 비상식량 대신 산 것",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297009",
+          "source": "OhmyNews"
+        }
+      ]
+    },
+    {
+      "keyword": "roblox",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-24T16:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnN4oWmlk7trT3POIG6MM1em2bM_cFhKMOBCQgtZWagMz2ZU1LFiFQKiT5cTo",
+      "category": "기타",
+      "news": [
+        {
+          "title": "FTC sues Roblox, alleging it misled parents on child safety",
+          "url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
+          "source": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "Attorney General seeks to route millions in new settlement money to scrutinized nonprofit",
+          "url": "https://montanafreepress.org/2026/12/22/montana-attorney-general-seeks-to-route-millions-in-settlement-money-to-scrutinized-nonprofit/",
+          "source": "Montana Free Press"
+        },
+        {
+          "title": "Federal government joins states for first time in lawsuit against Roblox",
+          "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit",
+          "source": "The Guardian"
+        }
+      ]
+    },
+    {
+      "keyword": "에어버스 a321neo",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-24T14:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKvTC0f5mo5TRE1ipf4BM0LkJ6T6G8hzEnoniA3dvuVGmtAmAT1bRPWUxjbBk",
+      "category": "기타",
+      "news": [
+        {
+          "title": "“디저트도 아닌데 유행인가”…항공업계가 꽂혔다는 비행기 뭐길래",
+          "url": "https://www.mk.co.kr/news/business/12242392",
+          "source": "매일경제"
+        },
+        {
+          "title": "국내 항공사, 좌석당 비용 낮추려 A321neo 도입 확대",
+          "url": "https://tradersunion.com/ko/news/companies/show/4853473-korean-airlines-a321neo-seat-costs/",
+          "source": "Traders Union"
+        },
+        {
+          "title": "대한항공 “인천공항↔히로시마 직항 띄웠다”",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340061",
+          "source": "인천일보"
+        }
+      ]
+    },
+    {
+      "keyword": "소방",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-24T14:30:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
+    },
+    {
+      "keyword": "중소벤처기업진흥공단",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-24T13:20:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
     }
   ]
 }
