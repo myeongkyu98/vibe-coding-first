@@ -1,12 +1,16 @@
 {
-  "updatedAt": "2026-12-25T13:19:07.615Z",
+  "updatedAt": "2026-12-25T19:38:17.191Z",
   "summary": [
     {
       "category": "기타",
-      "count": 8
+      "count": 6
     },
     {
-      "category": "IT·과학",
+      "category": "경제",
+      "count": 2
+    },
+    {
+      "category": "연예",
       "count": 1
     },
     {
@@ -16,236 +20,220 @@
   ],
   "items": [
     {
-      "keyword": "weather tomorrow",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-25T11:50:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZ4WY1UJupXpsUfkuB21kPqmruoSLncSKU9FN9gkP8qWnXbIN9-huMMWVbdqM",
+      "keyword": "리사",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-25T14:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8u-cTZyDgsdNZgjfHQbGGB_QIOhIGUycIphBdmeedy3qiupnE_nP5ogadPW4",
       "category": "기타",
       "news": [
         {
-          "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-          "source": "The Guardian"
+          "title": "[선공개] “카푸치노~ 커피! 못하겠어?” 김광규, 자신감 넘치는 영어로 주문한 ‘my스타’ 리사의 커피 수발!",
+          "url": "https://programs.sbs.co.kr/enter/mygeniesecretary/clip/90105/OC485210660",
+          "source": "programs.sbs.co.kr"
         },
         {
-          "title": "Boxing Day storms could trigger evacuations, further floods after wild Christmas weather",
-          "url": "https://www.smh.com.au/national/nsw/one-shower-after-another-sydney-braces-for-sodden-christmas-as-winds-lash-coastline-20261225-p61or0.html",
-          "source": "SMH.com.au"
+          "title": "블랙핑크 리사, '집 3채' 공개…'비서진'서 밝힌 한국·미국·태국 오가는 일상",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855211",
+          "source": "제민일보"
         },
         {
-          "title": "Christmas Day brings mixed bag of weather across Australia",
-          "url": "https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+          "title": "리사, 美 공연 스태프에 루이비통 선물 플렉스..이서진 “능력 되니까” (‘비서진’)",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MUYTGN3DG5RTSZLCMJTDMOBYGI/",
+          "source": "Chosunbiz"
         }
       ]
     },
     {
-      "keyword": "무안군",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-25T10:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm8lp9lEDmbPm_oCNT4looMlOjc--8-VyF25LM1L4HzWhOBUeZhFf-bKWzq2w",
-      "category": "기타",
+      "keyword": "시가총액",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-25T13:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGM1ts9H0wVWu47dxQcGJzU5fA9eFTOanbVfJEsk-zB4GyoyO5JF0R6dH--pw",
+      "category": "경제",
       "news": [
         {
-          "title": "여당서도 “공공기관 이전, 군사작전하듯 밀어붙여선 안 돼”",
-          "url": "https://www.khan.co.kr/article/202612242122015",
-          "source": "경향신문"
-        },
-        {
-          "title": "[줌in제주] 공공기관 유치 참패…홀대론 넘어 커지는 '책임론'",
-          "url": "https://www.yna.co.kr/view/AKR20261224141300056",
+          "title": "앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격",
+          "url": "https://www.yna.co.kr/view/AKR20261225005300009",
           "source": "연합뉴스"
         },
         {
-          "title": "경북에 마사회 등 공공기관 12곳 이전…농협중앙회는 불발",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8746565",
+          "title": "앤트로픽 상장 후 최고가…21일 나스닥100 지수 편입 뒤 변동성 확대",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8748080",
           "source": "KBS 뉴스"
+        },
+        {
+          "title": "앤스로픽, 개장 전 상승…'재귀적 자기개선'의 역량 확대 '긍정적'",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=05149606645681800",
+          "source": "마켓인"
         }
       ]
     },
     {
-      "keyword": "thời tiết ngày mai",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-25T11:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpSYykc9slr_Ye4ghhI3Lb-fmDzeCip9zw-8K6grG31oWcY4ApCDTbvJbacok",
-      "category": "기타",
-      "news": [
-        {
-          "title": "Miền núi phía Bắc rét chỉ còn 3 độ C, có thể xuất hiện mưa tuyết",
-          "url": "https://congdoanvietnam.vn/thoi-su/mien-nui-phia-bac-ret-chi-con-3-do-c-co-the-xuat-hien-mua-tuyet-50807.tld",
-          "source": "Tổng Liên Đoàn Lao Động Việt Nam"
-        },
-        {
-          "title": "Dự báo Bắc bộ rét nhất vào đêm 26 và ngày 27-12, phổ biến 8-11 độ C",
-          "url": "https://www.sggp.org.vn/du-bao-bac-bo-ret-nhat-vao-dem-26-va-ngay-27-12-pho-bien-8-11-do-c-post888567.html",
-          "source": "BÁO SÀI GÒN GIẢI PHÓNG"
-        },
-        {
-          "title": "Từ đêm 25/12, Bắc Bộ và Bắc Trung Bộ rét đậm, vùng núi rét hại",
-          "url": "https://media.chinhphu.vn/tu-dem-25-12-bac-bo-va-bac-trung-bo-ret-dam-vung-nui-ret-hai-102261224200120208.htm",
-          "source": "baochinhphu.vn"
-        }
-      ]
-    },
-    {
-      "keyword": "해커",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-25T11:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaLCXPD4Qt9VI7LNZKaheR4KExfHJJeNhq9fSyG5a8-Sn_NIerHLJAo4ZJe-s",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상",
-          "url": "https://www.hankyung.com/article/2026122524151",
-          "source": "한국경제"
-        },
-        {
-          "title": "\"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증",
-          "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612241600544502",
-          "source": "YTN 사이언스"
-        },
-        {
-          "title": "AI 모의해킹 도구 확산…거세지는 사이버 공격",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003975",
-          "source": "IT조선"
-        }
-      ]
-    },
-    {
-      "keyword": "cuaca besok",
+      "keyword": "뉴욕 대 샌안토니오",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-25T11:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkcIIJukJqexorg9t7XD_moyG7vh4E0SDSWMYS0RuDAN0s5WzK4eoMebzLKos",
-      "category": "기타",
-      "news": [
-        {
-          "title": "BMKG Rilis Peringatan Dini Cuaca Jabodetabek 26-27 Desember: Bogor Siaga Hujan Lebat",
-          "url": "https://www.kompas.tv/info-publik/709781/bmkg-rilis-peringatan-dini-cuaca-jabodetabek-26-27-desember-bogor-siaga-hujan-lebat",
-          "source": "Kompas.tv"
-        },
-        {
-          "title": "Prakiraan Cuaca Jabodetabek Besok Sabtu, 26 Desember 2026: Bekasi dan Depok Berawan",
-          "url": "https://www.tribunnews.com/metropolitan/7929454/prakiraan-cuaca-jabodetabek-besok-sabtu-26-desember-2026-bekasi-dan-depok-berawan",
-          "source": "Tribunnews.com"
-        },
-        {
-          "title": "Cuaca Besok Sabtu 26 Desember 2026, BMKG Waspadai Hujan Lebat, Cek Prakiraan Kota Besar",
-          "url": "https://aktualita.co/cuaca-bencana/cuaca-besok-26-desember-2026",
-          "source": "Aktualita.co"
-        }
-      ]
-    },
-    {
-      "keyword": "허인서",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-25T12:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgjaecQrPPvsMW94ZcDV3LDnt1Ul5iGaD-ErXU7Tc79MjZG82epGSzf-LtsaQ",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "'한화 연봉 인상률 1위 예약' 3600만원 받는 선수가 GG 포수로 성장했다…허인서 몸값 얼마나 오를까",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/25/MEYDAYZRHFSWKMRZMI4DON3CGU/",
-          "source": "조선일보"
-        },
-        {
-          "title": "안현민은 445.5% 올랐다…'신인상·골든글러브 석권' 허인서의 연봉은 얼마나 뛸까",
-          "url": "https://m.news.nate.com/view/20261225n04054",
-          "source": "네이트"
-        },
-        {
-          "title": "16년 만에 양강 체제 끝… 20대 포수 시대 온다",
-          "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=897743",
-          "source": "한스경제"
-        }
-      ]
-    },
-    {
-      "keyword": "cl",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-25T11:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjli0GihZeqp3lcEtHt9E0mnMXM934MZvW_rR_yKN-NOGOmGZB4Z18el2KULg",
-      "category": "기타",
-      "news": [
-        {
-          "title": "Queda poco para renovar la licencia de conducir: ¿quiénes tienen prórroga y hasta cuándo?",
-          "url": "https://www.elmostrador.cl/datos-utiles/2026/12/21/renovacion-de-licencia-de-conducir-2026-quienes-tienen-prorroga-y-hasta-cuando/",
-          "source": "El Mostrador"
-        },
-        {
-          "title": "Últimos días para renovar la licencia de conducir: quiénes deben hacer el trámite",
-          "url": "https://www.24horas.cl/te-sirve/licencia-conducir-vencida-2025-plazo-renovacion",
-          "source": "24horas"
-        },
-        {
-          "title": "Renuncia en masa de los expertos del Consejo de Sostenibilidad de Anglo American por caso Los Bronces: “No se encuentran dadas las condiciones”",
-          "url": "https://www.theclinic.cl/2026/12/24/renuncia-en-masa-de-los-expertos-del-consejo-de-sostenibilidad-de-anglo-american-por-caso-los-bronces-no-se-encuentran-dadas-las-condiciones/",
-          "source": "The Clinic"
-        }
-      ]
-    },
-    {
-      "keyword": "거점국립대학교",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-25T11:10:00.000Z",
+      "startedAt": "2026-12-25T17:10:00.000Z",
       "picture": "",
       "category": "기타",
       "news": []
     },
     {
-      "keyword": "필릭스",
+      "keyword": "nba",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-25T11:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0n4ZDY4ypYkz2lOva1d1kXpF7Ks9H80YdKTjMGLkHtB75JGFSXtrKtE5kmko",
+      "startedAt": "2026-12-25T18:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl4aDMqpW4zE4LLS5JNPIUHBq5Ym-ADsxcRTmgUi6TarSwYJifgZNGSHPIZBc",
       "category": "기타",
       "news": [
         {
-          "title": "[잇슈 컬처] 스트레이 키즈·에이티즈…독감으로 일정 ‘줄취소’",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748124",
-          "source": "KBS 뉴스"
+          "title": "Spurs bring Christmas Day drip to New York for NBA Finals rematch against Knicks",
+          "url": "https://sports.yahoo.com/nba/articles/spurs-bring-christmas-day-drip-181541339.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "독감 조심! 스키즈 필릭스·에이티즈 종호, 나란히 '가요대전' 불참 [Oh!쎈 이슈]",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/G5RWCZDFGVSDCOJZGU2GGZBYMQ/",
-          "source": "조선일보"
+          "title": "get your Christmas Eve started the right way 👽 #spurs #nba #wemby",
+          "url": "https://bvmsports.com/2026/12/24/get-your-christmas-eve-started-the-right-way-%F0%9F%91%BD-spurs-nba-wemby/",
+          "source": "BVM Sports"
         },
         {
-          "title": "에이티즈 종호, 독감 확진→스케줄 연기..SBS '가요대전' 불참[공식]",
-          "url": "https://www.koreadaily.com/article/20261223233255370",
-          "source": "미주중앙일보"
+          "title": "Victor Wembanyama drops low to join viral street dribble trend in New York",
+          "url": "https://larrybrownsports.com/basketball/victor-wembanyama-viral-street-dribble-trend-new-york/783733",
+          "source": "Larry Brown Sports"
         }
       ]
     },
     {
-      "keyword": "netflix",
+      "keyword": "대한민국",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-25T11:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSEsGQn8WltF_dc1w2FXu63y2Qn4OlwsitDaH_s2ib6_qIka5chO4iow09PZo",
+      "startedAt": "2026-12-25T14:50:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
+    },
+    {
+      "keyword": "임혜인",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-25T14:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6L2Sk12lqjJVD2LiXWaCezA9KGTZzR0ocyj6lco5U5WVirImGmQLG9K73TvI",
+      "category": "연예",
+      "news": [
+        {
+          "title": "임혁필 딸 임혜인, 서울예대 수시 합격..\"재수하며 맘 고생 많았는데\"",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/MFTDENJUMFRDOMLCMVSTOOJWGQ/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "임혁필 둘째도 연예계 가나…임혜인 서울예대 연기전공 합격",
+          "url": "https://www.newsis.com/view/NISX20261225_0003924036",
+          "source": "뉴시스"
+        },
+        {
+          "title": "'내새연3' 출연 임혁필 딸, 서울예대 합격 '눈물'…\"재수 마음고생 많았는데\" [★해시태그]",
+          "url": "https://www.xportsnews.com/article/2232226",
+          "source": "엑스포츠뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "배준호",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-25T13:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLh5bK8u8X965DbgyXAx5MbiYNeFwl6rZfoV02UGw4QPAXRAvA5LA_gTKo8fA",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
+          "url": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1",
+          "source": "동아일보"
+        },
+        {
+          "title": "'성탄절 연휴' 축구 파티…배준호·백승호·엄지성, 英 박싱데이 출격[주목! 이 종목]",
+          "url": "https://www.newsis.com/view/NISX20261224_0003923399",
+          "source": "뉴시스"
+        },
+        {
+          "title": "\"계약 1년 반 남았는데 빨리 붙잡아라\" 英 BBC, 엄지성 재계약 촉구… '126G 경쟁자' 밀어낸 24세의 반란",
+          "url": "https://www.fnnews.com/news/202612240558555611",
+          "source": "파이낸셜뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "천천히 강렬 하게",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-25T13:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDu5u5eJclcfAztIxCPBY9bRAjJ0JUIBbDE8zZ09EHbBFaqhitKcThdPJs5zU",
       "category": "기타",
       "news": [
         {
-          "title": "'Bridgerton' Season 5 Cast Shakeup: Who's Returning, Who's Leaving, & the Star Who Is Only Making a Cameo",
-          "url": "https://www.justjared.com/2026/12/24/bridgerton-season-5-cast-shakeup-returning-leaving-cameo/",
-          "source": "Just Jared"
+          "title": "시대극 싫어해도 빠지게 된다 ‘천천히 강렬하게’, “제목다운 작품”",
+          "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339339",
+          "source": "미디어오늘"
         },
         {
-          "title": "Bridgerton Season 5 Teaser: Watch the Latest Footage of Francesca and Michaela Romance",
-          "url": "https://www.netflix.com/tudum/videos/bridgerton-season-5-teaser",
-          "source": "Netflix"
+          "title": "‘천천히 강렬하게’ 한류 화제성 1위…송혜교·공유 동반 상승에 아역 연기 호평",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308615",
+          "source": "톱스타뉴스"
         },
         {
-          "title": "When does Bridgerton season 5 come out? A May 13 date is circulating, but Netflix has confirmed only 2027",
-          "url": "https://www.nacionale.com/en/articles/when-does-bridgerton-season-5-come-out-release-date-may-13-first-look",
-          "source": "Nacionale"
+          "title": "“갈데까지 가보자”…‘천강’으로 부활한 공유의 힘",
+          "url": "https://www.munhwa.com/article/11641202",
+          "source": "문화일보"
+        }
+      ]
+    },
+    {
+      "keyword": "삼성전기",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-25T15:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz_REBX9l1yan---GADwhcXNKk4bR0gxuVzvgYTwvQArpU_UM0O_gEKhvpXDM",
+      "category": "경제",
+      "news": [
+        {
+          "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
+          "url": "https://www.hankyung.com/article/202612251927i",
+          "source": "한국경제"
+        },
+        {
+          "title": "[마감분석] 삼성전기 1.18% 상승한 94만원에 거래 마감",
+          "url": "https://news.jkn.co.kr/post/1193146",
+          "source": "재경일보"
+        },
+        {
+          "title": "\"삼전 2배·하닉 4배 오를 때 삼성전기는 8~9배\"…대형주 1픽 꼽힌 이유는",
+          "url": "https://www.newsis.com/view/NISX20261216_0003911398",
+          "source": "뉴시스"
+        }
+      ]
+    },
+    {
+      "keyword": "이선민",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-25T15:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV4iPMRvcBhtMkTxr_KvuNUCJ0N9S_gziR7Rb9fHnNH8B3-m1Y7Q5PB41yiZE",
+      "category": "기타",
+      "news": [
+        {
+          "title": "\"모발 이식 5일차\" 이선민, 모자 탈출→구성환도 타투 고백",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "‘나 혼자 산다’ 구성환·김신영·이선민 재회…성탄절에 펼쳐진 역대급 먹방",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=855076",
+          "source": "제민일보"
+        },
+        {
+          "title": "‘나혼산’ 구성환-기안84, 소름 끼치는 오답 도킹 폭소",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529382",
+          "source": "iMBC 연예"
         }
       ]
     }
