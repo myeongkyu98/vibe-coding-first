@@ -1,27 +1,31 @@
 {
-  "updatedAt": "2026-12-26T17:56:47.271Z",
+  "updatedAt": "2026-12-26T21:31:33.465Z",
   "summary": [
     {
       "category": "스포츠",
-      "count": 6
+      "count": 5
     },
     {
       "category": "기타",
       "count": 3
     },
     {
-      "category": "정치·사회",
+      "category": "연예",
+      "count": 1
+    },
+    {
+      "category": "IT·과학",
       "count": 1
     }
   ],
   "items": [
     {
       "keyword": "헐 시티 대 리버풀",
-      "traffic": "2000+",
-      "trafficValue": 2000,
+      "traffic": "5000+",
+      "trafficValue": 5000,
       "startedAt": "2026-12-26T16:40:00.000Z",
       "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdgT_1JGptsEhKhEQ7WHcomA1frxEEpGm-v78WJW5q_WBSklPfLiOe-LC7zVQ",
-      "category": "스포츠",
+      "category": "기타",
       "news": [
         {
           "title": "'출전 장담하기 어려운 상황' 리버풀 날벼락 떨어졌다! '연이은 악재' 버질 반 다이크→빅토르 무뇨스, 헐 시티전 OUT 위기",
@@ -29,199 +33,214 @@
           "source": "스포츠조선"
         },
         {
-          "title": "판 다이크 언제 돌아오는 거야? 복귀 시점 못 잡는 이라올라 감독의 답답함, “최근 거의 훈련하지 못했다”",
-          "url": "https://www.besteleven.com/news/articleView.html?idxno=315160",
-          "source": "베스트일레븐"
-        },
-        {
           "title": "‘초비상’ 리버풀, 박싱데이 앞두고 수비진 전멸? ‘판다이크 복귀 불투명+독감 증세 4명’",
           "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218226",
           "source": "풋볼리스트"
-        }
-      ]
-    },
-    {
-      "keyword": "울브스 대 스완지 시티",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-26T14:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUTRgb4C9NhJbrt3arG_oHRptbNAskS3UKuPbCp9WiF_LUBZ5JmV9zc-7eA7k",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "Wolverhampton Wanderers 2-2 Swansea City: Wolves denied as Swans twice come from behind",
-          "url": "https://www.bbc.com/sport/football/live/cmrrr5l497v4t",
-          "source": "BBC"
         },
         {
-          "title": "Preview: Wolverhampton Wanderers vs Swansea City - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/wolves/preview/wolves-vs-swansea-prediction-team-news-lineups_611685.html",
-          "source": "Sports Mole"
-        },
-        {
-          "title": "Wolves-Swansea, Saturday 26 December: Wolves without R. Jiménez",
-          "url": "https://www.tufutbolero.com/en/news/wolves-swansea-saturday-26-december-wolves-without-r-jimenez-f86181",
-          "source": "Tu Futbolero"
+          "title": "Liverpool, Hull City전 Barcola·Gakpo 동반 결장…Van Dijk도 무릎 부상으로 제외",
+          "url": "https://m.dongqiudi.com/ko/news/526075",
+          "source": "懂球帝"
         }
       ]
     },
     {
       "keyword": "기사",
-      "traffic": "500+",
-      "trafficValue": 500,
+      "traffic": "1000+",
+      "trafficValue": 1000,
       "startedAt": "2026-12-26T16:00:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuB2sEUssfciEtAj6J0BXl-06ylmXbdG0HSo1s_ehzpFWCG946wpPOQx5jUdw",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "가평군, 대한민국 지방재정대상 ‘대통령상’ 수상",
-          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=813106",
-          "source": "일간투데이"
-        },
-        {
-          "title": "16개 시도 중 1위..전북자치도, 제19회 대한민국 지방재정대상 대통령상 영예",
-          "url": "https://kpenews.com/View.aspx?No=4374805",
-          "source": "한국정경신문"
-        },
-        {
-          "title": "국고로 가던 교통과태료 제주 교통안전 재원으로",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=854856",
-          "source": "제민일보"
-        }
-      ]
-    },
-    {
-      "keyword": "셀틱 대 머더웰",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-26T14:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9aHMom3g7KD6qQIfho3ekalXvlqBSUuG0F_P_Ma4OkU2Z1gQjVMQPfjiPLPs",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzkIgPRWb6ihKOvent_j69GffmhJvZbU3fV0qLvzgoYCPCQi9v1FdFLKojflA",
       "category": "기타",
       "news": [
         {
-          "title": "Celtic의 Boxing Day Motherwell전, TV 생중계 없이 치러진다",
-          "url": "https://m.dongqiudi.com/ko/news/523615",
-          "source": "懂球帝"
+          "title": "대전의 역사, 클릭 한 번으로 만난다",
+          "url": "https://www.megaccnews.com/news/articleView.html?idxno=27572",
+          "source": "메가충청뉴스"
+        },
+        {
+          "title": "팔콘파이낸스(FF), 첫 언락 이틀 앞두고 ‘3개월 분할 해제’ 표결…3개 지갑 5,500만 표 찬성",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855382",
+          "source": "제민일보"
+        },
+        {
+          "title": "세종시민 직장 만족도 확 달라졌다…워라밸 중시 경향 뚜렷",
+          "url": "https://www.kcilbo.com/articles/2026122760081",
+          "source": "경충일보"
         }
       ]
     },
     {
-      "keyword": "spurs vs bournemouth",
+      "keyword": "에버튼 대 선덜랜드 순위",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-26T14:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5Xkv4ozCtUs9KJchl2ygfJgCIqmJrF4XZGVHwQQScNwrdTpkJywpu1MtwrYQ",
+      "startedAt": "2026-12-26T17:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9jUc1hLt6vZ2km-xfRcyDuYiTa3WHcpyjNBclJwWheMIvJmEjf_EDPYZGqQI",
       "category": "스포츠",
       "news": [
         {
-          "title": "Maddison seals Spurs win to extend Bournemouth's barren streak",
-          "url": "https://www.bbc.com/sport/football/live/cm3vvkx4l22xt",
+          "title": "'꼴찌' 맨유, 선덜랜드 핵심 없다고 안심할 수 없다...브로비-자카 빠졌는데, 에버턴 상대로 완승! 사령탑 \"공 잘 소유했고, 조직적으로 움직였어\" 칭찬",
+          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701530",
+          "source": "인터풋볼"
+        },
+        {
+          "title": "프리미어리그: 에버튼, 데이비드 모예스 체제 첫 3연패…2011년 이후 처음",
+          "url": "https://m.dongqiudi.com/ko/article/100106637",
+          "source": "懂球帝"
+        },
+        {
+          "title": "데이비드 모예스, 에버턴 최다 경기 감독에게 아직 없는 트로피",
+          "url": "https://ko.martincid.com/people/%EB%8D%B0%EC%9D%B4%EB%B9%84%EB%93%9C-%EB%AA%A8%EC%98%88%EC%8A%A4-%EC%97%90%EB%B2%84%ED%84%B4-%EC%B5%9C%EB%8B%A4-%EA%B2%BD%EA%B8%B0-%EA%B0%90%EB%8F%85%EC%97%90%EA%B2%8C/",
+          "source": "Martin Cid Magazine"
+        }
+      ]
+    },
+    {
+      "keyword": "김종국",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-26T20:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvWAxHXLpvG6yv0JgjiC3303WfoXxbZvaf6jQiDJr3bmtIqG9Ybo8ZGKiQCJE",
+      "category": "연예",
+      "news": [
+        {
+          "title": "김종국, 결혼 1년만에 아내 언급 “사랑하는 아내에게 감사” [2026 KBS 연예대상]",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12243408",
+          "source": "매일경제"
+        },
+        {
+          "title": "이연복·김종국, 베스트 엔터테이너상 남자 부문 수상! | KBS 261226 방송",
+          "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026219287-01-000_MFSC3&program_code=T2026-0720&program_id=PS-2026219287-01-000&section_code=04&broadcast_complete_yn=N&section_id=28882",
+          "source": "대한민국 대표 공영미디어 KBS"
+        },
+        {
+          "title": "[KBS연예대상] '엔터테이너상' 이연복 \"성시경, '편스토랑' 찾아와주길\"",
+          "url": "https://www.joynews24.com/view/9992208",
+          "source": "조이뉴스24"
+        }
+      ]
+    },
+    {
+      "keyword": "newcastle vs man city",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-26T20:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDv7hnxy827wANTN6huompdNh3NbiDyBlkA-AfPDKHcUmdhptedyvyhvKcCiQ",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Newcastle vs Manchester City Confirmed Lineups",
+          "url": "https://www.whoscored.com/news/tfJcieTfPEaSCBzW_HhJKA/show/cng112-20261226-newcastle-vs-manchester-city-confirmed-lineup-1798311324",
+          "source": "WhoScored.com"
+        },
+        {
+          "title": "Preview: Newcastle United vs Manchester City - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Premier League live streams from anywhere",
+          "url": "https://steady.page/en/premier-league-match/posts/a479acfb-39d2-42b5-ae5d-cc4ea06db604",
+          "source": "Steady"
+        }
+      ]
+    },
+    {
+      "keyword": "미오탱",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-26T18:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR021znTq1QQzgu6KfXZQT45igL-ewXElamnzsEAO0Ma3Z-aSj2FY_wZvZsLYY",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "최영우 SOOP 대표 \"내년 스트리머 콘텐츠 지원금 50억원으로\"",
+          "url": "https://www.yna.co.kr/view/AKR20261226048600017",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "[사진]감스트, 여자친구 기래민과 함께",
+          "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/MVSGEZLEG4ZDAZBXGJQTCY3FGE/",
+          "source": "조선일보"
+        },
+        {
+          "title": "별풍선 쏘면 로봇이 춤춘다…SOOP, AI 매니저 ‘수퍼스’ 첫 공개",
+          "url": "https://www.sedaily.com/article/20131187",
+          "source": "서울경제"
+        }
+      ]
+    },
+    {
+      "keyword": "엄지성",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-26T17:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEqTdqWi5jFDQCZkmFlmncDeem-9RCSpq7gc-DPZkeWbQkAvfTl2E_-l2jWX8",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "'백승호 후반 교체' 버밍엄시티, 블랙번 원정 2-0 승리…챔피언십 승점 39·캔트웰 퇴장",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855376",
+          "source": "제민일보"
+        },
+        {
+          "title": "'엄지성 시즌 5호 도움' 스완지시티, 울버햄프턴 원정 2-2 무승부…오포쿠 후반 추가시간 동점골",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855368",
+          "source": "제민일보"
+        },
+        {
+          "title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
+          "url": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1",
+          "source": "동아일보"
+        }
+      ]
+    },
+    {
+      "keyword": "풀럼 대 브라이턴 & 호브 앨비언 fc",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-26T18:50:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBPpTuYDC7KLUfJBZZczFV1P-pEGGTDk5xiLNm916k-sQ5cL1fQGJy2Qh6VY0",
+      "category": "기타",
+      "news": [
+        {
+          "title": "Fulham 0-4 Brighton: Hinshelwood double helps Brighton move second in Premier League",
+          "url": "https://www.bbc.com/sport/football/live/cmx22kxzd1z9t",
           "source": "BBC"
         },
         {
-          "title": "(1) Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
-          "source": "The Guardian"
+          "title": "Álvaro Arbeloa says he feels Fulham owners' backing despite latest defeat",
+          "url": "https://www.espn.com/soccer/story/_/id/50885646/alvaro-arbeloa-fulham-sacking",
+          "source": "ESPN"
         },
         {
-          "title": "How Spurs star has bounced back to become De Zerbi’s talisman",
-          "url": "https://www.standard.co.uk/sport/football/tottenham-bournemouth-maddison-de-zerbi-talisman-b1310279.html",
-          "source": "London Evening Standard"
+          "title": "Spurs 1-0 Bournemouth, Everton 0-2 Sunderland, Fulham 0-4 Brighton: Boxing Day football – as it happened",
+          "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+          "source": "The Guardian"
         }
       ]
     },
     {
-      "keyword": "입스위치 대 브렌트퍼드",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-26T14:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxFdc0D-WseM-6TYGDdtWa7mN2heeHy46n8uezMFO7QhKd9Q1x8AOOinqkF30",
+      "keyword": "hull vs liverpool",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-26T18:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIbXUHGNKDJf5faRQ2mq_6xiu95EvsyNYWrkpEjVMRlF0qgZkdkOGnLDkgmXM",
       "category": "스포츠",
       "news": [
         {
-          "title": "Hull City vs Liverpool: Premier League preview, team news, stats & head-to-head",
+          "title": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
+          "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
+          "source": "BBC"
+        },
+        {
+          "title": "Hull City 1-1 Liverpool: Tigers score controversial equaliser to hold Reds",
           "url": "https://www.bbc.com/sport/football/live/cmqjjrlk0p87t",
           "source": "BBC"
         },
         {
-          "title": "Ipswich 0-0 Brentford (Dec 26, 2026) Game Analysis",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401879196",
-          "source": "ESPN"
-        },
-        {
-          "title": "Ipswich vs Brentford LIVE! Premier League match updates, team news and score",
-          "url": "https://www.skysports.com/football/live-blog/13626718/ipswich-vs-brentford-live-premier-league-match-updates-team-news-and-score",
-          "source": "Sky Sports"
-        }
-      ]
-    },
-    {
-      "keyword": "웨스트 햄 대 노리치 시티",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-26T15:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbanOkI1ls56St2nH8BsIQ5_Z2QUkiwvQeA8FCWJ3qpXnE1i4WQYfcOdDFO7w",
-      "category": "기타",
-      "news": [
-        {
-          "title": "웨스트햄 대 노리치 시티 중계 – 챔피언십 실시간 무료 생중계 | All Football",
-          "url": "https://m.dongqiudi.com/ko/live/4563776",
-          "source": "懂球帝"
-        },
-        {
-          "title": "Scott Parker \"Jarrod Bowen, 이번 주말 잔디 훈련 가능성\"…Norwich전 결장",
-          "url": "https://m.dongqiudi.com/ko/news/522526",
-          "source": "懂球帝"
-        }
-      ]
-    },
-    {
-      "keyword": "군함",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-26T15:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToOzG-tl-HjpN94o6-2URYo_8xQTZ_ANGP8wyETrSSPcA2BDIgJVQbwgqlr3Y",
-      "category": "기타",
-      "news": [
-        {
-          "title": "현재 미국과 쿠바 사이의 긴장이 고조된 이유는?",
-          "url": "https://www.bbc.com/korean/articles/c9p88njjy7dvo",
-          "source": "BBC"
-        },
-        {
-          "title": "주유엔 美대사 \"쿠바 정권 고립돼…존립 기반 붕괴\"",
-          "url": "https://www.yna.co.kr/view/AKR20261227002100071",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "헬기 탑재 미 군함, 쿠바 앞바다 접근‥군사 공격 우려 고조",
-          "url": "https://imnews.imbc.com/news/2026/world/article/10003314_36925.html",
-          "source": "MBC 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "임종훈",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-26T15:10:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-U0AjVYcESh0sKC07qxSzqnDEzx2WidIDyuJ6sSaSzQcKqDG4EKVcClEj7Bk",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진출",
-          "url": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1",
-          "source": "동아일보"
-        },
-        {
-          "title": "'역시 삐약이다!' 혼합복식 세계 1위 임종훈-신유빈, 4강 안착...종합탁구선수권 2연패 순항!",
-          "url": "https://www.chosun.com/sports/sports_general/2026/12/26/GQ4GCZTCGBTDKMLGMEYGMNDFMU/",
-          "source": "조선일보"
-        },
-        {
-          "title": "'세계 1위' 임종훈-신유빈, 탁구 종합선수권 4강 안착…대회 2연패 순항",
-          "url": "https://www.newspim.com/news/view/20261226000141",
-          "source": "뉴스핌"
+          "title": "+$$%EPL Streams: Premier League Soccer Live Stream From Anywhere",
+          "url": "https://steady.page/en/premier-league-match/posts/ae05b33c-9cc4-4b9b-88ce-7f4502d258b9",
+          "source": "Steady"
         }
       ]
     },
@@ -244,8 +263,8 @@
           "source": "Sports Mole"
         },
         {
-          "title": "Leicester city's awful Boxing Day record exposed ahead of AFC Wimbledon clash",
-          "url": "https://www.livescore.com/en/news/football/england-league-one/leicester-citys-awful-boxing-day-record-exposed-ahead-of-afc-wimbledon-clash-foxes-of-leicester/",
+          "title": "The two winners and two losers as Leicester City survive AFC Wimbledon scare",
+          "url": "https://www.livescore.com/en/news/football/england-league-one/the-two-winners-and-two-losers-as-leicester-city-survive-afc-wimbledon-scare-foxes-of-leicester/",
           "source": "LiveScore"
         }
       ]
