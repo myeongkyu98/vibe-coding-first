@@ -1,271 +1,267 @@
 {
-  "updatedAt": "2026-12-27T01:16:37.102Z",
+  "updatedAt": "2026-12-27T08:27:21.085Z",
   "summary": [
     {
-      "category": "경제",
-      "count": 3
+      "category": "스포츠",
+      "count": 5
     },
     {
       "category": "기타",
       "count": 3
     },
     {
-      "category": "스포츠",
-      "count": 2
-    },
-    {
-      "category": "정치·사회",
+      "category": "생활·날씨",
       "count": 2
     }
   ],
   "items": [
     {
-      "keyword": "부동산",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-26T23:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyw7Kjpl1jFKYiw22L9qp1zA1vcqQxIJNHJEfvwnIyq6mMw9eXux9eJb-PQDk",
-      "category": "경제",
+      "keyword": "눈",
+      "traffic": "200000+",
+      "trafficValue": 200000,
+      "startedAt": "2026-12-27T06:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvRfe2IhQreHAkR3u36PLZdUACBQk-TCLEDBUnHtoB9hLcHVVoB2rUsewBVk8",
+      "category": "기타",
       "news": [
         {
-          "title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져",
-          "url": "https://www.yna.co.kr/view/AKR20261225000200002",
-          "source": "연합뉴스"
+          "title": "서울 늦은 오후부터 최대 7㎝ 눈…제설 비상근무 돌입",
+          "url": "https://news.jtbc.co.kr/article/NB12334973",
+          "source": "JTBC"
         },
         {
-          "title": "부동산 자산 34억원은 있어야 `상위 1%`…1년새 4억원 상승",
-          "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261227.99099008646&kid=0240",
-          "source": "국제신문"
+          "title": "내일 아침 수도권 최대 7cm 눈 쌓인다…빙판길·살얼음 주의",
+          "url": "https://www.donga.com/news/Society/article/all/20261227/135271023/1",
+          "source": "동아일보"
         },
         {
-          "title": "\"흙수저는 결혼도 사치?\"… 가난한 청년 10명 중 9명 미혼[통계 리플레이]",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01148006645682456&mediaCodeNo=257",
-          "source": "이데일리"
+          "title": "월요일 출근길 수도권 최대 7㎝ 눈…새벽부터 쏟아진다",
+          "url": "https://www.chosun.com/national/transport-environment/2026/12/27/4XLGWVF5YNHDZLU4ZRW6URPI54/",
+          "source": "조선일보"
         }
       ]
     },
     {
-      "keyword": "kia 타이거즈",
+      "keyword": "최용수",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-26T23:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-eF6efJxaJ020FMvpiMQsIZ7YhM8gdUsc9eQ-hMoWNESZOKb-u-Bq0yrJ70Q",
+      "startedAt": "2026-12-27T05:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U",
       "category": "스포츠",
       "news": [
         {
-          "title": "'전 KIA 거포' 위즈덤, 일본프로야구 한신 입단",
-          "url": "https://www.yna.co.kr/view/AKR20261227011900007",
+          "title": "최용수, 지식욕 대폭발 \"축구만 해봤지 이런 공부는 처음\" (어른왕자)",
+          "url": "https://biz.chosun.com/entertainment/tv/2026/12/27/G44DSNJZMRRGINZUMI2TMNBUGQ/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "최용수, 축구만 하느라 몰랐던 세상…“이런 걸 배워본 적이 없어” (어른왕자)",
+          "url": "https://sports.donga.com/ent/article/all/20261227/135269976/1",
+          "source": "스포츠동아"
+        },
+        {
+          "title": "\"배워본적 없었다\"…최용수, 축구 외길 인생에 뒤늦게 불붙은 학구열",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6399481",
+          "source": "뉴스1"
+        }
+      ]
+    },
+    {
+      "keyword": "박지훈",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-27T05:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6CHUERTqgiD3nkfFFUemXlO-QMTG4zxuNOABzAbkzwQlbzwAqpk9GANHp3fE",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "프로야구 LG, FA 박동원 보상선수로 내야수 박지훈 지명",
+          "url": "https://www.yna.co.kr/view/AKR20261227033800007",
           "source": "연합뉴스"
         },
         {
-          "title": "'또 타이거스행' KBO 35홈런 위즈덤 日 도전, 美도 조명...\"韓에서도 높은 삼진율, 마이너 계약만 제의 받았을 것\"",
-          "url": "https://www.chosun.com/sports/world-baseball/2026/12/27/GQ4DAYRWHFRDAMBSGIZTKNDFME/",
+          "title": "LG, 포수 대신 내야 유틸리티 택했다…박동원 보상선수로 박지훈 지명",
+          "url": "https://www.sedaily.com/article/20131296",
+          "source": "서울경제"
+        },
+        {
+          "title": "투수 아니네? LG 또 내야수, 무슨 속내일까 → 천성호-이영빈-손용준 있는데 박민-박지훈까지",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/27/MM2DCNZVGQ3TINJZGI3DAZJQHA/",
+          "source": "조선일보"
+        }
+      ]
+    },
+    {
+      "keyword": "크리스 페덱",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-27T05:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3SYxTCOzf4s2sxUrZYWP8WIZ5YQtPTMgKUvkB1PPCApUmVG7exzwsImr-cFE",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "삼성에 12년 만의 우승 안긴 페덱, 일본에서도 우승 청부사 꿈꾼다…\"오래전부터 원했던 투수\" 사령탑도 반색",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/27/GUYTSYRUMMZDEMRWMRRWKN3DGM/",
           "source": "조선일보"
         },
         {
-          "title": "’KIA 출신 거포’ 위즈덤, 한신 입단…일본서도 ’타이거스’ 유니폼",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227093544qgs",
-          "source": "연합뉴스TV"
-        }
-      ]
-    },
-    {
-      "keyword": "이재명",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-26T23:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRic1X1jdd-3eNoh_g5Rvl7N58ZJRvK8enE0b9whfPmhnmHzW8XcEnWXpQA8Ew",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "검찰총장 겸 초대 공소청 수장, 내일 후보추천위",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261227092815o62",
-          "source": "연합뉴스TV"
+          "title": "[NPB] '우승청부사' 페덱, 이번에는 日 롯데다…\"삼성 때처럼 우승으로 이끌어주길\"",
+          "url": "https://www.newspim.com/news/view/20261227000057",
+          "source": "뉴스핌"
         },
         {
-          "title": "이재명정부 첫 검찰총장 겸 초대 공소청 수장, 내일 후보추천위",
-          "url": "https://www.yna.co.kr/view/AKR20261225038600004",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "공소청 첫 검찰총장 후보 28일 심사…'17개월 공백' 끝나나",
-          "url": "https://news.tf.co.kr/read/life/2405674.htm",
-          "source": "더팩트"
-        }
-      ]
-    },
-    {
-      "keyword": "증여",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-26T22:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHN_pgA3pqLP9h64ZF8x9eDxOhyn85HSQ6K3TOMKyEVx7n6FBKnGlizZKaakQ",
-      "category": "경제",
-      "news": [
-        {
-          "title": "금융소득·연금 수령 나눠서…세금 줄이는 은행 PB 전략은?[연말 절세 막차③]",
-          "url": "https://www.newsis.com/view/NISX20261224_0003923188",
+          "title": "페덱 합류에 기대 가득…일본 지바 롯데 감독 \"마침내 인연 닿았다\"",
+          "url": "https://www.newsis.com/view/NISX20261227_0003924687",
           "source": "뉴시스"
-        },
-        {
-          "title": "주가보다 높은 매수청구가격…세금 떼고도 유리할까[세무 재테크 Q&A]",
-          "url": "https://www.fnnews.com/news/202612241706418925",
-          "source": "파이낸셜뉴스"
-        },
-        {
-          "title": "이자·배당 2000만원 넘었다가 '낭패'…세금만 문제가 아니었다 [고정삼의 절세GPT]",
-          "url": "https://www.hankyung.com/article/2026122260726",
-          "source": "한국경제"
         }
       ]
     },
     {
-      "keyword": "xrp 레저",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-26T22:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS886k8gS4hhlgIO_V1f6O4-xAbM7VIZ0E-cmtYH0SyyXpd-TVUNPiylYadAPo",
-      "category": "기타",
-      "news": [
-        {
-          "title": "리플, XRP 레저 양자내성 전환 앞당긴다…2027년 3월 표결 목표",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855413",
-          "source": "제민일보"
-        },
-        {
-          "title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
-          "url": "https://www.coinreaders.com/280983",
-          "source": "코인리더스"
-        },
-        {
-          "title": "리플·XRPL 재단, 내년 양자 내성 체계로 전환 추진",
-          "url": "https://bloomingbit.io/feed/news/127224",
-          "source": "블루밍비트"
-        }
-      ]
-    },
-    {
-      "keyword": "한화오션",
+      "keyword": "창원 lg 대 고양 소노",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-27T00:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRne30t3rhd_tnIJ6rhnXWplggQLkKws1vxqQhEK870sV5I83qOAU6FvEGaZ28",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "경남 거제 한화오션서 40대 근로자 추락해 숨져",
-          "url": "https://www.yna.co.kr/view/MYH20261226004100038",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "중장비 사고 예방 TF까지 꾸린 한화오션…성탄절에 또 사망사고",
-          "url": "https://www.greened.kr/news/articleView.html?idxno=358687",
-          "source": "녹색경제신문"
-        },
-        {
-          "title": "성탄절에도 일하던 조선소 작업자 추락사…트레일러·고소차 충돌",
-          "url": "https://www.donga.com/news/Society/article/all/20261226/135268868/1",
-          "source": "동아일보"
-        }
-      ]
-    },
-    {
-      "keyword": "天气",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-26T22:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaCSFdMEnD1lHSGRrHYfju6DWR7qo96dZRLdqsExqhk5mO6mHDQMTBv4wsYk8",
-      "category": "기타",
-      "news": [
-        {
-          "title": "12 度以下的高地寒风，推婴儿车的家长都裹紧了外套|天文台|冬季季候风|香港|结冰_新浪新闻",
-          "url": "https://www.sina.cn/news/detail/5380325317285339.html",
-          "source": "新浪网"
-        },
-        {
-          "title": "寒冷霜冻警告双生效 大帽山最低跌至-0.2度 市民凌晨冒寒追冰",
-          "url": "https://global.hk01.com/%E7%AA%81%E5%8F%91/60426138/%E5%AF%92%E5%86%B7%E9%9C%9C%E5%86%BB%E8%AD%A6%E5%91%8A%E5%8F%8C%E7%94%9F%E6%95%88-%E5%A4%A7%E5%B8%BD%E5%B1%B1%E6%9C%80%E4%BD%8E%E8%B7%8C%E8%87%B3-0-2%E5%BA%A6-%E5%B8%82%E6%B0%91%E5%87%8C%E6%99%A8%E5%86%92%E5%AF%92%E8%BF%BD%E5%86%B0",
-          "source": "HK01"
-        },
-        {
-          "title": "阴雨寒潮“袭击”圣诞假期，汹涌人流“塞爆”深港跨境口岸",
-          "url": "https://www.hkcna.hk/cn/content/s6b2f5a75e4b08868105dbab3.html",
-          "source": "www.hkcna.hk"
-        }
-      ]
-    },
-    {
-      "keyword": "조상우",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-26T23:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQysfzSb2wZr9z8td0s8-gFOS4vCTy4hDEDnQwidUwh57KH0LIXMbVIBAj-QCU",
+      "startedAt": "2026-12-27T07:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgy5QV5_P2bpvNF3gPSRUCAcIN-F6Rhc7EnQ1unoY3GUeS6bLCHozYa7o45ik",
       "category": "스포츠",
       "news": [
         {
-          "title": "150억 나성범 마지막 해에 100억 홍창기가 왔다… 올봄 터지면 KIA '조기 다년계약' 버튼 누를수도",
-          "url": "https://www.fnnews.com/news/202612252237229940",
-          "source": "파이낸셜뉴스"
+          "title": "[AI프리뷰] 27일 KBL 창원 LG-소노전, '부상 이탈' 마레이 공백 메워야 하는 LG",
+          "url": "https://www.newspim.com/news/view/20261226000085",
+          "source": "뉴스핌"
         },
         {
-          "title": "KIA 이래서 15억 투자했나...'리그 1위' 이 선수 가치 더 올라갈까",
-          "url": "https://www.xportsnews.com/article/2232393",
-          "source": "엑스포츠뉴스"
+          "title": "창원 입성한 LG 올루조비, 첫 경기 어땠나[스한 이슈人]",
+          "url": "https://www.hankooki.com/news/articleView.html?idxno=351581",
+          "source": "한국아이닷컴"
         },
         {
-          "title": "[인터뷰] 3할 31홈런, 건강 되찾은 나성범 “자존감 무너졌었다”",
-          "url": "https://www.ilyo.co.kr/?ac=article_view&entry_id=514245",
-          "source": "일요신문"
+          "title": "갈길 바쁜 프로농구, 외인 교체로 반등 노린다",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261223.22015007299",
+          "source": "국제신문"
         }
       ]
     },
     {
-      "keyword": "lg이노텍",
+      "keyword": "기상청",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-26T23:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAOObc3XdMG2pG2GdeZXtXMsTCaqgdMzPVvUnzmN2Eu-0eRrvpRbEhHHQP1mE",
-      "category": "경제",
+      "startedAt": "2026-12-27T07:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRWmcvks9pch4rkKyDcnNt94B_Z0yNUmLy7AHcbVJZXLrMF1LXRLFY1tm2ytY",
+      "category": "생활·날씨",
       "news": [
         {
-          "title": "삼성전기 MLCC 부산 8000억 투입, AI 서버 공급난에 2028년 양산",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855277",
-          "source": "제민일보"
+          "title": "[지진 속보] 울산 동구 동쪽 83km 해역서 2.1 규모 지진 발생",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793753",
+          "source": "국제뉴스"
         },
         {
-          "title": "질주하는 삼성전기, 반등하는 LG이노텍…AI 수요에 전망 `맑음`",
-          "url": "https://m.ddaily.co.kr/page/view/2026122417124306917",
-          "source": "디지털데일리"
+          "title": "울산 동구 동쪽 83㎞ 해역서 규모 2.1 지진",
+          "url": "https://www.newsis.com/view/NISX20261227_0003924899",
+          "source": "뉴시스"
         },
         {
-          "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
-          "url": "https://www.hankyung.com/article/202612251927i",
-          "source": "한국경제"
+          "title": "울산 앞바다 해역 규모 2.1 지진 발생",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311043",
+          "source": "톱스타뉴스"
         }
       ]
     },
     {
-      "keyword": "天気",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-26T22:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAoPtqPtUbbHGPBc7qeR1L_3KwkBZPC74boDHDX_SDpEWELDnShWancQJlqkE",
+      "keyword": "박명수",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-27T07:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRM-70iGmRVU6yVOEagMWys2y0uJkLiXTFs5q4DLePpC9TsEqLHEQXubw2OoUU",
       "category": "기타",
       "news": [
         {
-          "title": "【沖縄の天気】12月27日から28日 沖縄本島地方・宮古島地方・八重山地方・大東島地方",
-          "url": "https://www.okinawatimes.co.jp/articles/-/1997769",
-          "source": "沖縄タイムス社"
+          "title": "“샘난다” 김용빈, 박명수♥최유리 듀엣에 질투 폭발 (‘사당귀’)",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12243694",
+          "source": "매일경제"
         },
         {
-          "title": "【那覇市】12/25 最高23℃、風が気になる、夜はひんやりしそうな予想【朝版】",
-          "url": "https://news.yahoo.co.jp/articles/b8166572c954648997ec31a51c957de4705211b6",
+          "title": "김용빈, 한 달간 행사 29곳 돌고 시상식서 트로피 5개…첫 전국투어까지",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000096283",
+          "source": "전남일보|진일보"
+        },
+        {
+          "title": "김용빈, 탄탄한 복근 공개…박명수 “배에 빨래판이 있어”(‘사당귀’)",
+          "url": "https://www.sportsseoul.com/news/read/1657762",
+          "source": "스포츠서울"
+        }
+      ]
+    },
+    {
+      "keyword": "사발렌카",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-27T05:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf9towvJrT6G5iogQuKqCvRkq6F49AmrxcbAkqOLKglgOSHLO7AN7vI1N3WwY",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "'19세' 안드레예바, 전 세계 1위 사발렌카 꺾고 '더 식스' 우승",
+          "url": "https://www.yna.co.kr/view/AKR20261227042400007",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "[사진]주먹 불끈 쥔 '벨라루스의 호랑이' 아리나 사발렌카",
+          "url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/MZRTSNJUGNQTSOLGMNSGGMBVGM/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "‘더 식스’ 안드레예바, 사발렌카 2-0 제압…우승 상금 50만 달러",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855524",
+          "source": "제민일보"
+        }
+      ]
+    },
+    {
+      "keyword": "일기예보",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-27T07:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShbMPVOwM0_XGjSVVuYe3-TX_AzKbWabYlek2Nm5_SumRwWOnbWFbRXxcgFow",
+      "category": "생활·날씨",
+      "news": [
+        {
+          "title": "12월 27일 날씨 예보: 기온이 섭씨 3도 아래로 떨어지는 지역은 어디일까요?",
+          "url": "https://www.vietnam.vn/ko/du-bao-thoi-tiet-ngay-27-12-noi-nao-ret-duoi-3-do-c",
+          "source": "Vietnam.vn"
+        },
+        {
+          "title": "12월 27일 일기예보: 베트남 북부는 맑은 날씨를 보이겠지만, 기온이 매우 낮겠고, 산간 지역은 특히 심한 추위가 예상됩니다.",
+          "url": "https://www.vietnam.vn/ko/thoi-tiet-ngay-27-12-bac-bo-ngay-nang-troi-ret-dam-vung-nui-ret-hai",
+          "source": "Vietnam.vn"
+        },
+        {
+          "title": "12월 27일 날씨 예보: 하노이와 여러 지방 및 도시 지역은 맑은 낮과 매우 추운 밤을 맞이할 것입니다.",
+          "url": "https://www.vietnam.vn/ko/thoi-tiet-ngay-27-12-ha-noi-va-nhieu-tinh-thanh-ngay-nang-dem-ret-dam",
+          "source": "Vietnam.vn"
+        }
+      ]
+    },
+    {
+      "keyword": "有馬記念",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-27T06:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdCzWuS4X0rfA4dR7eo87yOlRgN0ok0Ri6QF40RsIIwu4nOemCpfzxCINI29Y",
+      "category": "기타",
+      "news": [
+        {
+          "title": "【有馬記念】クロワデュノール復活Ｖで今年G1・３勝目、Ｃデムーロ騎手は連覇達成",
+          "url": "https://news.yahoo.co.jp/pickup/6607795",
           "source": "Yahoo!ニュース"
         },
         {
-          "title": "那覇(沖縄県)の過去の天気(実況天気・2026年12月24日)",
-          "url": "https://tenki.jp/past/2026/12/24/weather/10/50/47936/",
-          "source": "tenki.jp"
+          "title": "【有馬記念】4番人気マスカレードボールは10着に沈む　ルメール「3角から馬場が緩く…」",
+          "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20261227-0266?fm=latestnews",
+          "source": "ｄメニューニュース"
+        },
+        {
+          "title": "ジュン☆彡は👑有馬記念🏆(2026)🖋️三連複BOXでビミョ～に🎯的中🎯(; ´-`)",
+          "url": "https://umanity.jp/home/view_diary.php?id=aa96d66bd0&owner_id=35f92588d5",
+          "source": "競馬予想のウマニティ"
         }
       ]
     }
