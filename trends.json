@@ -1,267 +1,275 @@
 {
-  "updatedAt": "2026-12-29T02:14:22.329Z",
+  "updatedAt": "2026-12-29T10:36:22.645Z",
   "summary": [
     {
       "category": "기타",
-      "count": 8
+      "count": 4
+    },
+    {
+      "category": "정치·사회",
+      "count": 2
+    },
+    {
+      "category": "경제",
+      "count": 2
     },
     {
       "category": "스포츠",
       "count": 1
     },
     {
-      "category": "연예",
+      "category": "IT·과학",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "성빈",
+      "keyword": "탄핵",
       "traffic": "5000+",
       "trafficValue": 5000,
-      "startedAt": "2026-12-29T00:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0Pwyv0NwViqVG-KG_46s0ZsmuIXjcA2SUFFix6htwzBrvNMIB9o1JIf9f300",
-      "category": "기타",
+      "startedAt": "2026-12-29T08:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzFneNRUrFZC3A3rM7aaSkoFPPhSL8G6_OPKcB4lAStFvQUsMpocV8QQdqvZA",
+      "category": "정치·사회",
       "news": [
         {
-          "title": "성동일, 자식 농사 진짜 ‘대박’났다…딸 성빈, 명문대 합격증 ‘싹쓸이’",
-          "url": "https://www.sedaily.com/article/20131738",
-          "source": "서울경제"
+          "title": "[속보] 헌재 \"대법관 격려금, 대법원장의 사실상 관여 여부가 쟁점\"",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003947_36918.html",
+          "source": "MBC 뉴스"
         },
         {
-          "title": "가족 만류에도 예고 편입하더니…무용으로 4개 대학 합격한 성동일 딸",
-          "url": "https://www.mk.co.kr/news/culture/12244283",
-          "source": "매일경제"
+          "title": "헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구",
+          "url": "https://www.chosun.com/national/court_law/2026/12/29/JFAEMFF4N5D5FICYKUDAFGEYTU/",
+          "source": "조선일보"
         },
         {
-          "title": "‘성동일 딸’ 성빈, 대학 줄줄이 합격…일반고→예고 편입 합격신화 [왓IS]",
-          "url": "https://isplus.com/article/view/isp202612280110",
-          "source": "일간스포츠"
+          "title": "[속보] 조 대법원장 탄핵심판 첫 재판 종료…1월 12일 2차 변론준비기일",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750887",
+          "source": "KBS 뉴스"
         }
       ]
     },
     {
-      "keyword": "돔 경기장",
+      "keyword": "코스피",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "startedAt": "2026-12-29T07:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrdrCT5JHutxM5ObeTbR_SO4cvTRCp_k9VZMlQ-Hlzw6QfCs1EZ1JU-8pxVTU",
+      "category": "경제",
+      "news": [
+        {
+          "title": "배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261229134051008",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "미 쿠바 공습, 시장 충격은 제한적…장기화 여부 주목",
+          "url": "https://stock.mk.co.kr/news/view/1225135",
+          "source": "매일경제 마켓"
+        },
+        {
+          "title": "코스피, 2% 가까이 반등해 5,200선 회복‥코스닥 3%대 급등",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/10003940_36932.html",
+          "source": "MBC 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "은행",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-29T08:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrEx2aAIdpsDfcI20M-WqSaWNpMlKmMiwCjyBMrQdq2LtJ79LP4I6B0gFANQw",
+      "category": "경제",
+      "news": [
+        {
+          "title": "신한은행, 퇴직연금·자산관리 독립 조직 신설…미래 성장사업 강화",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04798646645683440",
+          "source": "마켓인"
+        },
+        {
+          "title": "신한은행, 고객 조직 세분화로 전문성 강화…정보보호 역할 확대",
+          "url": "https://www.donga.com/news/Economy/article/all/20261229/135286833/1",
+          "source": "동아일보"
+        },
+        {
+          "title": "신한금융, 다시 ‘1등 금융지주’ 노린다",
+          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318675",
+          "source": "스트레이트뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "대한민국 청와대",
       "traffic": "1000+",
       "trafficValue": 1000,
-      "startedAt": "2026-12-29T00:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh67Id-X838U1NK7QXNxm9JCntIXi_3uW-TJ294v-yQEeUW3e-0mSRgkCMRzY",
+      "startedAt": "2026-12-29T08:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5me1D4hZx5XXPs02l-R2UwsTstoBh_E1Qv0eIX5NqPv9c7bevmTnN4djG7iU",
+      "category": "기타",
+      "news": [
+        {
+          "title": "장차관급 인사 임명장 수여식",
+          "url": "https://www.president.go.kr/photos/president/8je9LYMn",
+          "source": "대한민국 청와대"
+        },
+        {
+          "title": "김혜경 여사, 서울대학교어린이병원 크리스마스 희망나눔 행사 - 사진 | 멀티미디어",
+          "url": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74996&pageIndex=1",
+          "source": "대한민국 정책브리핑"
+        },
+        {
+          "title": "서울대어린이병원, 크리스마스이브 환아 위한 '우리들의 메리 크리스마스' 행사 성료",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612282015191500f34b3b3f63_12",
+          "source": "로이슈"
+        }
+      ]
+    },
+    {
+      "keyword": "김민수",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-29T08:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3kR9ucb_qwGZt21WfW1fmk6aSSOxJ5Dd_JbfnEyflIuoPwOLJynWchnGjm5o",
       "category": "스포츠",
       "news": [
         {
-          "title": "부산 북항 돔구장 발표평가…전재수 시장이 직접 PPT 발표",
-          "url": "https://www.yna.co.kr/view/AKR20261229049100051",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "인천, 접근성·규모 압도…복합 돔 최종 관문 넘는다",
-          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340338",
-          "source": "인천일보"
-        },
-        {
-          "title": "수도권 중복 건설? 북항돔은 남부권 유일 공연·스포츠 거점",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261228.22006005875",
-          "source": "국제신문"
-        }
-      ]
-    },
-    {
-      "keyword": "서울시교육청",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-29T00:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRaFwlznVTgw_RmfQf6shhzuk8kE6vD8OmyksOpV3VHAJBBUQLGia50qaBR-w",
-      "category": "기타",
-      "news": [
-        {
-          "title": "학생에 유용한 3천747곳 정보…서울교육청 '교육자원 지도' 공개",
-          "url": "https://www.yna.co.kr/view/AKR20261228145000530",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "우리 동네 교육시설 어디에?…서울 교육자원 3747곳 지도에 담았다",
-          "url": "https://www.newspim.com/news/view/20261228001095",
-          "source": "뉴스핌"
-        },
-        {
-          "title": "서울시교육청, 교육 자원 3,747곳 한 지도에…「서울 교육 자원 지도」 공개",
-          "url": "https://www.seoultopnews.kr/news/articleView.html?idxno=101106",
-          "source": "톱뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "재산세",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-29T00:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyd7YikkrFePzecSm4_R_-JUu8jsJyeaajFWHC21NdhBQdVQrN5duSzwa0U2k",
-      "category": "기타",
-      "news": [
-        {
-          "title": "동두천시, 군사시설 내 사유지 재산제 혜택 적용",
-          "url": "https://www.yna.co.kr/view/AKR20261228058300060",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "군부대에 묶인 땅, 세금은 덜었다…동두천 74필지 감면",
-          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200774",
-          "source": "주간한국"
-        },
-        {
-          "title": "군사시설에 묶인 사유지 세 부담 던다…동두천시, 74필지 세제 혜택",
-          "url": "https://www.sedaily.com/article/20131452",
-          "source": "서울경제"
-        }
-      ]
-    },
-    {
-      "keyword": "방학",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-29T00:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4p7_6-CldJKN-ejpqEjTfLLz6JRQXVWUr0r-SocByqbGN1i9_O8jf_jrq03c",
-      "category": "기타",
-      "news": [
-        {
-          "title": "평택시, 돌봄서비스 활성화를 위한 소통의 장 마련",
-          "url": "https://www.yna.co.kr/view/RPR20261228004400353",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "평택시, 초등 돌봄 공백 해소를 위한 협력 방안 논의…틈새돌봄 사업 확대",
-          "url": "https://www.newspim.com/news/view/20261228000678",
-          "source": "뉴스핌"
-        },
-        {
-          "title": "대구남부교육청, 겨울방학중 ‘동네틈새안전망’ 운영",
-          "url": "https://www.newsis.com/view/NISX20261228_0003925660",
-          "source": "뉴시스"
-        }
-      ]
-    },
-    {
-      "keyword": "송가인",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-29T00:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtW8naUMoTYD8IYR-orh8O3D7Hrc2QwIC8O2yBW-QaNQ5CCriwZUKCrqkogOA",
-      "category": "기타",
-      "news": [
-        {
-          "title": "진진경·알고보니혼수상태, 송가인 '서울의 달' 리메이크…1월 1일 발매",
-          "url": "https://www.newspim.com/news/view/20261229000057",
-          "source": "뉴스핌"
-        },
-        {
-          "title": "진진경, 송가인 명곡 ‘서울의 달’ 재해석…새해 첫날 발매",
-          "url": "https://www.sportsworldi.com/newsView/20261229503302",
-          "source": "스포츠월드"
-        },
-        {
-          "title": "진진경, 송가인 ‘서울의 달’ 리메이크 음원 발매",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312449",
-          "source": "톱스타뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "южная корея",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-29T00:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpipbznBU3o09T8oBwRvxnYn1QK50zgwwfU4oSf3Nncha9qXavHE1PWbjCm50",
-      "category": "기타",
-      "news": [
-        {
-          "title": "Выстрел за полтора доллара: Южная Корея наращивает выпуск лазерных комплексов против дронов",
-          "url": "https://military.pravda.ru/news/2468529-south-korea-laser-defense/",
-          "source": "Правда.Ру"
-        },
-        {
-          "title": "Южная Корея планирует урегулировать трансграничные расчеты в стейблкоинах в 2027 году",
-          "url": "https://finance.mail.ru/article/yuzhnaya-koreya-razrabotaet-pravila-raschetov-v-stejblkoinah-69244798/",
-          "source": "Финансы Mail"
-        },
-        {
-          "title": "Kakao Pay договорилась с Coinbase о сотрудничестве по стейблкоину с привязкой к воне",
-          "url": "https://forklog.com/kakao-pay-dogovorilas-s-coinbase-o-sotrudnichestve-po-stejblkoinu-s-privyazkoj-k-vone",
-          "source": "ForkLog"
-        }
-      ]
-    },
-    {
-      "keyword": "cj제일제당",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-29T00:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT269Cvx3pqI-iRmZElYeJ6FaY4SrpctYTFV5zdSNLE86EjBjQYbMaEZqfXnqw",
-      "category": "기타",
-      "news": [
-        {
-          "title": "한샘, '흑백요리사' 시즌3 공식 파트너사 참여…2년 연속",
-          "url": "https://www.yna.co.kr/view/AKR20261228039100030",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "'흑백요리사' 시즌3, 이번엔 '식당 계급 전쟁'이다…미리 보는 관전 포인트 '셋'",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913918",
-          "source": "SBS 뉴스"
-        },
-        {
-          "title": "백종원·안성재, 나란히 논란 겪고 다시 심사위원석에",
-          "url": "https://www.newsis.com/view/NISX20261229_0003927215",
-          "source": "뉴시스"
-        }
-      ]
-    },
-    {
-      "keyword": "고향사랑기부",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-29T00:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDXLeL9SMgSuCV2funfaROd9MsDqR5uimoVHB0qdUy2j6bRKeNhbJntCvBWtw",
-      "category": "기타",
-      "news": [
-        {
-          "title": "올해가 가기 전에 꼭 챙겨야 할 세제 혜택",
-          "url": "https://story.pay.naver.com/content/4252",
-          "source": "네이버페이 머니스토리"
-        },
-        {
-          "title": "고향사랑기부제 연말정산 마감 임박…12월 31일 밤 11시 30분까지, 20만원 기부 땐 최대 20만4천원 혜택",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855943",
+          "title": "'15경기 무득점→5경기 4골' 김민수, 레인저스서 \"아직 배가 고프다\"",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856083",
           "source": "제민일보"
         },
         {
-          "title": "롯데멤버스, 고향기부 강화…\"10만원 기부 시 15만원 상당 혜택\"",
-          "url": "https://stock.mk.co.kr/news/view/1224597",
-          "source": "매일경제 마켓"
+          "title": "'거액의 이적료 합류' 韓 축구 '차세대 에이스' 김민수 초대박 각오! \"더 많은 골 넣고 싶다는 갈증…축구에만 집중\"",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/29/GIZGCNJSMNRDIODCMIZDSYTCGQ/",
+          "source": "조선일보"
+        },
+        {
+          "title": "5경기 4골 폭발‥'스코틀랜드는 좁다'",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003445_37004.html",
+          "source": "MBC 뉴스"
         }
       ]
     },
     {
-      "keyword": "추미애",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-29T00:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsXrcccY-QaSUApcFeOgkSDF6EpWDk2ryJcYIBmx5Ob5Un1VpPyjPA4jxvSao",
-      "category": "연예",
+      "keyword": "여군",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-29T07:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRnfpPOB7YsJIJapKryRiItVhT5kADNf8uCquGNPtzdLpR2zsc3NDE6KfI_Mg",
+      "category": "기타",
       "news": [
         {
-          "title": "[신년인터뷰] ⑨ 남종섭 경기도의장 \"지방재정 개선 시급\"",
-          "url": "https://www.yna.co.kr/view/AKR20261223145000061",
+          "title": "北 여군, 생리대 없어 천으로 대체…행군 중 민가에 도움 요청",
+          "url": "https://www.dailynk.com/20261229-2/",
+          "source": "데일리NK"
+        },
+        {
+          "title": "대한민국 육군 사상 첫 여군 특공연대장 탄생…5군단 이지영 대령 23일 취임",
+          "url": "https://www.munhwa.com/article/11641412",
+          "source": "문화일보"
+        },
+        {
+          "title": "‘최초’의 자부심 이어 미래로…이지영 제705특공연대장 취임",
+          "url": "https://www.kyeonggi.com/article/20261223580462",
+          "source": "경기일보"
+        }
+      ]
+    },
+    {
+      "keyword": "마이클 버리",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-29T08:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrhk3YEYD7gucAkjElW_spTZKcJJuYOFL6czoyBeFn-oE1GF1zKbIyzgYayBI",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "\"AI 거품 이미 터졌다, 하지만…\" 마이클 버리의 경고",
+          "url": "https://www.hankyung.com/article/202612297809i",
+          "source": "한국경제"
+        },
+        {
+          "title": "엔비디아 던지고 이것 샀다…'빅쇼트' 마이클 버리 승부수",
+          "url": "https://www.mt.co.kr/world/2026/12/28/2026122815034928170",
+          "source": "머니투데이"
+        },
+        {
+          "title": "또 돈 냄새 맡았나…'빅쇼트' 주인공이 작정하고 사들이는 종목",
+          "url": "https://view.asiae.co.kr/article/2026122418305820202",
+          "source": "아시아경제"
+        }
+      ]
+    },
+    {
+      "keyword": "국민건강보험공단",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-29T07:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuaQ9yk6Xdos4DatAovMXIFVGwVWSCJvLUa14nFd-imGfjxyrigUvrNK8d4dE",
+      "category": "기타",
+      "news": [
+        {
+          "title": "건보공단 직급 부풀려... 8년간 5192억 빼먹었다",
+          "url": "https://www.chosun.com/national/welfare-medical/2026/12/29/3UY4GUSLY5F3LBWMK6FHLYEHPY/",
+          "source": "조선일보"
+        },
+        {
+          "title": "\"건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행\"",
+          "url": "https://www.yna.co.kr/view/AKR20261229077800001",
           "source": "연합뉴스"
         },
         {
-          "title": "집값 4분의 1로 내 집 마련…도민의 일상 바꾸는 경기도",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02204166645683440&mediaCodeNo=257",
-          "source": "이데일리"
+          "title": "“내 건보료로 월급 올렸나”…5·6급을 4급으로 계산해 인건비 5192억 더 쓴 건보공단",
+          "url": "https://www.mk.co.kr/news/economy/12245155",
+          "source": "매일경제"
+        }
+      ]
+    },
+    {
+      "keyword": "북대서양 조약 기구",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-29T09:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT55zkuy77LFCoe73gDXYOl69TRMovvoDMEzJU9kJfH4w9vac7FsCVWKlrTohI",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "러 외무 \"나토 추가 확장 중단·동유럽 전력 축소 요구 여전히 유효\"",
+          "url": "https://www.news1.kr/world/europe/6402098",
+          "source": "뉴스1"
         },
         {
-          "title": "[기획] 2027년 고양시민의 삶, 무엇이 달라지나… ‘돌아온 청년기본소득’과 ‘장항동 독립영화관’, 그리고 남은 숙제",
-          "url": "https://www.greened.kr/news/articleView.html?idxno=358781",
-          "source": "녹색경제신문"
+          "title": "라브로프 외무장관, 러시아의 서방 접근 전망에 대해 언급",
+          "url": "https://ko.laodong.vn/the-gioi/ngoai-truong-lavrov-noi-ve-trien-vong-nga-xich-lai-gan-phuong-tay-1823723.ldo",
+          "source": "Laodong.vn"
+        },
+        {
+          "title": "[세계현안] 우리는 NATO와의 군사적 충돌이 아니라 갈등의 종결을 향해 나아가고 있다",
+          "url": "https://www.tongiltimes.com/news/articleView.html?idxno=4425",
+          "source": "통일시대"
+        }
+      ]
+    },
+    {
+      "keyword": "장봉도",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-29T08:50:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": [
+        {
+          "title": "인천 장봉도∼모도 연도교 건설사업, 예비타당성조사 통과",
+          "url": "https://www.yna.co.kr/view/AKR20261229081600065",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "인천 장봉~모도 연도교 예타 통과…옹진군 북도면, 영종도와 이어진다",
+          "url": "https://www.kyeongin.com/article/1777873",
+          "source": "경인일보"
+        },
+        {
+          "title": "인천 장봉~모도 연도교 예타 분과위 통과…민주당 인천시당, 섬 주민 이동권 보장” 환영",
+          "url": "https://www.kyeonggi.com/article/20261229580077",
+          "source": "경기일보"
         }
       ]
     }
