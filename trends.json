@@ -1,275 +1,279 @@
 {
-  "updatedAt": "2026-12-29T10:36:22.645Z",
+  "updatedAt": "2026-12-29T18:38:14.319Z",
   "summary": [
     {
-      "category": "기타",
-      "count": 4
-    },
-    {
-      "category": "정치·사회",
-      "count": 2
-    },
-    {
       "category": "경제",
+      "count": 3
+    },
+    {
+      "category": "기타",
       "count": 2
+    },
+    {
+      "category": "연예",
+      "count": 2
+    },
+    {
+      "category": "IT·과학",
+      "count": 1
     },
     {
       "category": "스포츠",
       "count": 1
     },
     {
-      "category": "IT·과학",
+      "category": "정치·사회",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "탄핵",
+      "keyword": "저축은행",
       "traffic": "5000+",
       "trafficValue": 5000,
-      "startedAt": "2026-12-29T08:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzFneNRUrFZC3A3rM7aaSkoFPPhSL8G6_OPKcB4lAStFvQUsMpocV8QQdqvZA",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "[속보] 헌재 \"대법관 격려금, 대법원장의 사실상 관여 여부가 쟁점\"",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10003947_36918.html",
-          "source": "MBC 뉴스"
-        },
-        {
-          "title": "헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구",
-          "url": "https://www.chosun.com/national/court_law/2026/12/29/JFAEMFF4N5D5FICYKUDAFGEYTU/",
-          "source": "조선일보"
-        },
-        {
-          "title": "[속보] 조 대법원장 탄핵심판 첫 재판 종료…1월 12일 2차 변론준비기일",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750887",
-          "source": "KBS 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "코스피",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-29T07:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrdrCT5JHutxM5ObeTbR_SO4cvTRCp_k9VZMlQ-Hlzw6QfCs1EZ1JU-8pxVTU",
+      "startedAt": "2026-12-29T13:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0xyk8YHTZ6tgVBfUJp7AwHUxjwi1v6FUdKadQjJ53EhcTraHLlF-UjGjxplI",
       "category": "경제",
       "news": [
         {
-          "title": "배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261229134051008",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "미 쿠바 공습, 시장 충격은 제한적…장기화 여부 주목",
-          "url": "https://stock.mk.co.kr/news/view/1225135",
-          "source": "매일경제 마켓"
-        },
-        {
-          "title": "코스피, 2% 가까이 반등해 5,200선 회복‥코스닥 3%대 급등",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/10003940_36932.html",
+          "title": "\"해체 협박\" vs \"사실 왜곡\"‥배구연맹·OK저축은행 '정면 충돌'",
+          "url": "https://imnews.imbc.com/news/2026/sports/article/10003944_36946.html",
           "source": "MBC 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "은행",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-29T08:00:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrEx2aAIdpsDfcI20M-WqSaWNpMlKmMiwCjyBMrQdq2LtJ79LP4I6B0gFANQw",
-      "category": "경제",
-      "news": [
-        {
-          "title": "신한은행, 퇴직연금·자산관리 독립 조직 신설…미래 성장사업 강화",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04798646645683440",
-          "source": "마켓인"
         },
         {
-          "title": "신한은행, 고객 조직 세분화로 전문성 강화…정보보호 역할 확대",
-          "url": "https://www.donga.com/news/Economy/article/all/20261229/135286833/1",
+          "title": "KOVO·OK저축은행의 감정싸움…리그 흥행은 어디로[IN & OUT]",
+          "url": "https://www.donga.com/news/Sports/article/all/20261229/135283873/1",
           "source": "동아일보"
         },
         {
-          "title": "신한금융, 다시 ‘1등 금융지주’ 노린다",
-          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318675",
-          "source": "스트레이트뉴스"
+          "title": "\"총재 부적절 언행 사과 요구, 공문 공식 회신\"...OK배구단 정면 반박, \"'구단 해체' 발언 왜곡과 회원사 길들이기 즉각 중단하라\" [공식발표]",
+          "url": "https://www.chosun.com/sports/volleyball/2026/12/29/MIYTSN3FMIZDKNJYG42DSYRRMM/",
+          "source": "조선일보"
         }
       ]
     },
     {
-      "keyword": "대한민국 청와대",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-29T08:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5me1D4hZx5XXPs02l-R2UwsTstoBh_E1Qv0eIX5NqPv9c7bevmTnN4djG7iU",
+      "keyword": "감염",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-29T13:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6VWYP3ahpH35PguYEGC2rxqif__DF-3Hp_a5Wo4Tjq_Igrkx46g_r2lWaANQ",
       "category": "기타",
       "news": [
         {
-          "title": "장차관급 인사 임명장 수여식",
-          "url": "https://www.president.go.kr/photos/president/8je9LYMn",
-          "source": "대한민국 청와대"
+          "title": "[단독] 초등학교 집단 감염‥노로바이러스 급속 확산",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003723_37004.html",
+          "source": "MBC 뉴스"
         },
         {
-          "title": "김혜경 여사, 서울대학교어린이병원 크리스마스 희망나눔 행사 - 사진 | 멀티미디어",
-          "url": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74996&pageIndex=1",
-          "source": "대한민국 정책브리핑"
+          "title": "노로바이러스 감염 7주 연속 증가세…경남 양산에서 집단 감염",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8750043",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "서울대어린이병원, 크리스마스이브 환아 위한 '우리들의 메리 크리스마스' 행사 성료",
-          "url": "https://www.lawissue.co.kr/view.php?ud=202612282015191500f34b3b3f63_12",
-          "source": "로이슈"
+          "title": "노로바이러스 환자 7주째 증가세...봄까지 유행 전망",
+          "url": "https://m.science.ytn.co.kr/program/view.php?s_mcd=0082&key=202612281104126852",
+          "source": "YTN 사이언스"
         }
       ]
     },
     {
-      "keyword": "김민수",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-29T08:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3kR9ucb_qwGZt21WfW1fmk6aSSOxJ5Dd_JbfnEyflIuoPwOLJynWchnGjm5o",
-      "category": "스포츠",
+      "keyword": "설현",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-29T15:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5Ykbwkf_VIfmjwiPiDIOuccNGp7Np4b1jrkfSRBR7sq6aIzU9YJtSp3OO_Qc",
+      "category": "연예",
       "news": [
         {
-          "title": "'15경기 무득점→5경기 4골' 김민수, 레인저스서 \"아직 배가 고프다\"",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=856083",
+          "title": "‘천천히 강렬하게’ 김설현, 화제성 1위…‘민희’로 음원 차트까지 점령",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261229/135287886/1",
+          "source": "동아일보"
+        },
+        {
+          "title": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856149",
           "source": "제민일보"
         },
         {
-          "title": "'거액의 이적료 합류' 韓 축구 '차세대 에이스' 김민수 초대박 각오! \"더 많은 골 넣고 싶다는 갈증…축구에만 집중\"",
-          "url": "https://www.chosun.com/sports/world-football/2026/12/29/GIZGCNJSMNRDIODCMIZDSYTCGQ/",
+          "title": "'AOA 출신' 설현, '천천히 강렬하게' 가수로도 다시 터졌다…이름 바꾸고 음원 차트 42계단 급등 [핫피플]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/HBSDKMBWGMZGCNDCMZSWGZDGMM/",
           "source": "조선일보"
-        },
-        {
-          "title": "5경기 4골 폭발‥'스코틀랜드는 좁다'",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003445_37004.html",
-          "source": "MBC 뉴스"
         }
       ]
     },
     {
-      "keyword": "여군",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-29T07:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRnfpPOB7YsJIJapKryRiItVhT5kADNf8uCquGNPtzdLpR2zsc3NDE6KfI_Mg",
-      "category": "기타",
-      "news": [
-        {
-          "title": "北 여군, 생리대 없어 천으로 대체…행군 중 민가에 도움 요청",
-          "url": "https://www.dailynk.com/20261229-2/",
-          "source": "데일리NK"
-        },
-        {
-          "title": "대한민국 육군 사상 첫 여군 특공연대장 탄생…5군단 이지영 대령 23일 취임",
-          "url": "https://www.munhwa.com/article/11641412",
-          "source": "문화일보"
-        },
-        {
-          "title": "‘최초’의 자부심 이어 미래로…이지영 제705특공연대장 취임",
-          "url": "https://www.kyeonggi.com/article/20261223580462",
-          "source": "경기일보"
-        }
-      ]
-    },
-    {
-      "keyword": "마이클 버리",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-29T08:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrhk3YEYD7gucAkjElW_spTZKcJJuYOFL6czoyBeFn-oE1GF1zKbIyzgYayBI",
+      "keyword": "ai",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-29T15:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdejirTblVj8mv2V2py9WIT0tu0MZnLQ-Br79eHvPqB9aLMt83b0J1YcaOd-U",
       "category": "IT·과학",
       "news": [
         {
-          "title": "\"AI 거품 이미 터졌다, 하지만…\" 마이클 버리의 경고",
-          "url": "https://www.hankyung.com/article/202612297809i",
-          "source": "한국경제"
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "source": "CNBC"
         },
         {
-          "title": "엔비디아 던지고 이것 샀다…'빅쇼트' 마이클 버리 승부수",
-          "url": "https://www.mt.co.kr/world/2026/12/28/2026122815034928170",
-          "source": "머니투데이"
+          "title": "Google Says Hackers Stole Code From Two Gemini Models",
+          "url": "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e",
+          "source": "WSJ"
         },
         {
-          "title": "또 돈 냄새 맡았나…'빅쇼트' 주인공이 작정하고 사들이는 종목",
-          "url": "https://view.asiae.co.kr/article/2026122418305820202",
-          "source": "아시아경제"
+          "title": "Google says hacker stole code of two Gemini AI models in data breach",
+          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+          "source": "Reuters"
         }
       ]
     },
     {
-      "keyword": "국민건강보험공단",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-29T07:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuaQ9yk6Xdos4DatAovMXIFVGwVWSCJvLUa14nFd-imGfjxyrigUvrNK8d4dE",
-      "category": "기타",
+      "keyword": "종합 부동산 세",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-29T14:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLFKeHt7yt-xEdTeUsoovn9U_bYp8kPA_f8xnHDQwrcgUG_oG0p_WA7iD1ifw",
+      "category": "경제",
       "news": [
         {
-          "title": "건보공단 직급 부풀려... 8년간 5192억 빼먹었다",
-          "url": "https://www.chosun.com/national/welfare-medical/2026/12/29/3UY4GUSLY5F3LBWMK6FHLYEHPY/",
-          "source": "조선일보"
+          "title": "2027년 넘기면 양도세 수억원 '껑충'…현직 세무사의 조언",
+          "url": "https://www.hankyung.com/article/202612086790i",
+          "source": "한국경제"
         },
         {
-          "title": "\"건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행\"",
-          "url": "https://www.yna.co.kr/view/AKR20261229077800001",
-          "source": "연합뉴스"
+          "title": "[춘추세평] 집, 이제는 '얼마나 오래 살았나'로 세금 매겨진다",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340423",
+          "source": "인천일보"
         },
         {
-          "title": "“내 건보료로 월급 올렸나”…5·6급을 4급으로 계산해 인건비 5192억 더 쓴 건보공단",
-          "url": "https://www.mk.co.kr/news/economy/12245155",
+          "title": "“갭투자 차단, 실거주 유리”…내년 바뀌는 부동산 룰 ‘내 집 마련’ 전략은",
+          "url": "https://www.mk.co.kr/news/realestate/12245167",
           "source": "매일경제"
         }
       ]
     },
     {
-      "keyword": "북대서양 조약 기구",
+      "keyword": "김진수",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-29T09:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT55zkuy77LFCoe73gDXYOl69TRMovvoDMEzJU9kJfH4w9vac7FsCVWKlrTohI",
-      "category": "정치·사회",
+      "startedAt": "2026-12-29T14:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQLZRJauXHx_b_E9werifDJNQbaxZHR8OQz_PebUERumyYL_Tz46-OQHMAzgA",
+      "category": "스포츠",
       "news": [
         {
-          "title": "러 외무 \"나토 추가 확장 중단·동유럽 전력 축소 요구 여전히 유효\"",
-          "url": "https://www.news1.kr/world/europe/6402098",
-          "source": "뉴스1"
+          "title": "동상이몽2_너는 내 운명 : 김진수, 해외 원정에도 6년간 이어 온 부성애 가득한 육아일기",
+          "url": "https://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC485438012",
+          "source": "programs.sbs.co.kr"
         },
         {
-          "title": "라브로프 외무장관, 러시아의 서방 접근 전망에 대해 언급",
-          "url": "https://ko.laodong.vn/the-gioi/ngoai-truong-lavrov-noi-ve-trien-vong-nga-xich-lai-gan-phuong-tay-1823723.ldo",
-          "source": "Laodong.vn"
+          "title": "K리그 우승 이끌고도 아내 앞에 무릎 꿇을 뻔…김진수·김정아 3년 만에 ‘너는 내 운명’ 폭발",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856130",
+          "source": "제민일보"
         },
         {
-          "title": "[세계현안] 우리는 NATO와의 군사적 충돌이 아니라 갈등의 종결을 향해 나아가고 있다",
-          "url": "https://www.tongiltimes.com/news/articleView.html?idxno=4425",
-          "source": "통일시대"
+          "title": "김진수♥김정아, 집 안 ‘키즈카페’ 자랑..“감자탕집 정글짐 신경 많이 써” (‘동상이몽2’)",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/GU4DINJSMI4DSZDBMM3TCZDBGQ/",
+          "source": "Chosunbiz"
         }
       ]
     },
     {
-      "keyword": "장봉도",
+      "keyword": "피싱",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-29T13:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_ysH8XP-aNaXV_inkbfsFPNgxBNndV8X_Z0bI5U_HD3mjQw88DZ76ucFkaCc",
+      "category": "경제",
+      "news": [
+        {
+          "title": "\"의심 전화는 일단 끊으세요\"…익산경찰서, 전통시장서 피싱 예방 교육",
+          "url": "https://www.news1.kr/local/jeonbuk/6402001",
+          "source": "뉴스1"
+        },
+        {
+          "title": "“사장님, 군청인데요” 그 전화에 속지 마세요",
+          "url": "http://www.dmilbo.com/news/articleView.html?idxno=577841",
+          "source": "전국도민일보"
+        },
+        {
+          "title": "방준호 성연파출소장 \"저금리 대환대출의 달콤한 유혹, 보이스피싱 의심해야\"",
+          "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2323745",
+          "source": "대전일보"
+        }
+      ]
+    },
+    {
+      "keyword": "우물",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-29T08:50:00.000Z",
-      "picture": "",
+      "startedAt": "2026-12-29T13:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-ACTZwybH39nzMPtHECoeuUAQ9RXMW-pI4y5LPLAyODU5QIHKo7VaoSfSOnE",
       "category": "기타",
       "news": [
         {
-          "title": "인천 장봉도∼모도 연도교 건설사업, 예비타당성조사 통과",
-          "url": "https://www.yna.co.kr/view/AKR20261229081600065",
+          "title": "김포서 주택 내 우물에 빠진 70대 남성 숨져",
+          "url": "https://www.yna.co.kr/view/AKR20261228016600065",
           "source": "연합뉴스"
         },
         {
-          "title": "인천 장봉~모도 연도교 예타 통과…옹진군 북도면, 영종도와 이어진다",
-          "url": "https://www.kyeongin.com/article/1777873",
-          "source": "경인일보"
+          "title": "김포서 70대 남성, 우물에 빠져 숨져…국과수 부검 의뢰",
+          "url": "https://www.kyeonggi.com/article/20261228580015",
+          "source": "경기일보"
         },
         {
-          "title": "인천 장봉~모도 연도교 예타 분과위 통과…민주당 인천시당, 섬 주민 이동권 보장” 환영",
-          "url": "https://www.kyeonggi.com/article/20261229580077",
-          "source": "경기일보"
+          "title": "\"집 우물에 사람 빠졌다\"…70대 거주자 숨진 채 발견",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911902",
+          "source": "SBS 뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "영덕군청",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-29T13:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1ubWQH1kBZOeiywg7hVpl28_iyEfbIcTwqXJujweFveBGIxjiwaW73YojB5s",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "경찰, 영덕군청 압수수색…‘산불 위험목 제거 사업’ 비리 의혹 수사",
+          "url": "https://www.khan.co.kr/article/202612292037001",
+          "source": "경향신문"
+        },
+        {
+          "title": "경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색",
+          "url": "https://www.fnnews.com/news/202612292352195193",
+          "source": "파이낸셜뉴스"
+        },
+        {
+          "title": "소나무 재선충병 사업 뇌물 수수 혐의… 경찰, 영덕군청 압수수색",
+          "url": "https://www.chosun.com/national/regional/2026/12/29/52LKZWTN6BC2VAC4YWPCYFFVDY/",
+          "source": "조선일보"
+        }
+      ]
+    },
+    {
+      "keyword": "장동민",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-29T13:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzFS1muCJXXyCZEwBrYu80wfDz2SpPVefa8Kia65s6uZUSlGv0qE1638tjDbo",
+      "category": "연예",
+      "news": [
+        {
+          "title": "장동민, 멀티플레이어상 수상에 \"도전하는 MBC의 정신 감사\"",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529838",
+          "source": "iMBC 연예"
+        },
+        {
+          "title": "\"여보 사랑해\" 장동민, 멀티플레이어상 수상 [MBC방송연예대상]",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6402254",
+          "source": "뉴스1"
+        },
+        {
+          "title": "장동민, '2026 MBC 방송연예대상' 멀티플레이어상 수상",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3796081",
+          "source": "국제뉴스"
         }
       ]
     }
