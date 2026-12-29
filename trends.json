@@ -1,271 +1,267 @@
 {
-  "updatedAt": "2026-12-28T18:45:02.331Z",
+  "updatedAt": "2026-12-29T02:14:22.329Z",
   "summary": [
     {
       "category": "기타",
-      "count": 4
-    },
-    {
-      "category": "연예",
-      "count": 3
-    },
-    {
-      "category": "IT·과학",
-      "count": 2
+      "count": 8
     },
     {
       "category": "스포츠",
+      "count": 1
+    },
+    {
+      "category": "연예",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "삼성",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-28T14:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR77gQdzdVA4CUnaKxoSUXKGMRTjJO80M6mkGuZHufH3E8IDw4Gp_m2jS4W0fU",
-      "category": "IT·과학",
+      "keyword": "성빈",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "startedAt": "2026-12-29T00:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0Pwyv0NwViqVG-KG_46s0ZsmuIXjcA2SUFFix6htwzBrvNMIB9o1JIf9f300",
+      "category": "기타",
       "news": [
         {
-          "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
-          "url": "https://www.yna.co.kr/view/AKR20261228024500003",
-          "source": "연합뉴스"
+          "title": "성동일, 자식 농사 진짜 ‘대박’났다…딸 성빈, 명문대 합격증 ‘싹쓸이’",
+          "url": "https://www.sedaily.com/article/20131738",
+          "source": "서울경제"
         },
         {
-          "title": "삼성전자, 스마트폰 더하고 소상공인 혜택 넓힌 ‘2027 삼성전자 세일 페스타’ 진행 - 삼성전자 뉴스룸",
-          "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0-%EB%8D%94%ED%95%98%EA%B3%A0-%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%ED%98%9C%ED%83%9D-%EB%84%93%ED%9E%8C-2027-%EC%82%BC",
-          "source": "samsung.com"
-        },
-        {
-          "title": "'삼세페'서 갤럭시Z폴드8도 세일한다...스마트폰 첫 포함",
-          "url": "https://www.fnnews.com/news/202612280931281636",
-          "source": "파이낸셜뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "옥주현",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-28T14:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ44wxMo4E9UE90RhXpQitK70v09v_GcQoJX8A7xXTmUMxobJ688XVmm_2kDH8",
-      "category": "연예",
-      "news": [
-        {
-          "title": "핑클, 22년 만에 완전체 활동 재개…KBS, 설 특집 ‘나우핑클’ 편성",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8749736",
-          "source": "KBS 뉴스"
-        },
-        {
-          "title": "이효리→성유리, 22년 만 '핑클' 컴백에 진심..멤버들 나란히 '열혈' 홍보",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MM4GIMBSG5TGCYZZMEZTGMDBG4/",
-          "source": "Chosunbiz"
-        },
-        {
-          "title": "핑클, KBS 설 특집 컴백쇼 ‘나우핑클’ 내년 2월 7일 공개 [공식]",
-          "url": "https://www.mk.co.kr/news/broadcasting-service/12244098",
+          "title": "가족 만류에도 예고 편입하더니…무용으로 4개 대학 합격한 성동일 딸",
+          "url": "https://www.mk.co.kr/news/culture/12244283",
           "source": "매일경제"
+        },
+        {
+          "title": "‘성동일 딸’ 성빈, 대학 줄줄이 합격…일반고→예고 편입 합격신화 [왓IS]",
+          "url": "https://isplus.com/article/view/isp202612280110",
+          "source": "일간스포츠"
         }
       ]
     },
     {
-      "keyword": "서울 이랜드 fc",
+      "keyword": "돔 경기장",
       "traffic": "1000+",
       "trafficValue": 1000,
-      "startedAt": "2026-12-28T13:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnFOebyaByz-msiJa0iUug2AbuNahDwiqb6F_AfpZvCvhj6gI1s9K0llnvQQ4",
+      "startedAt": "2026-12-29T00:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh67Id-X838U1NK7QXNxm9JCntIXi_3uW-TJ294v-yQEeUW3e-0mSRgkCMRzY",
       "category": "스포츠",
       "news": [
         {
-          "title": "[공식발표] \"목표는 오직 승격뿐!\" 서울E, 양발 풀백 김주성 품었다...'K리그2 베스트 11급' 수비수로 측면 보강 성공",
-          "url": "https://www.chosun.com/sports/football/2026/12/28/HFRWCM3FMRRWKZTDGJRTONRWGM/",
-          "source": "조선일보"
+          "title": "부산 북항 돔구장 발표평가…전재수 시장이 직접 PPT 발표",
+          "url": "https://www.yna.co.kr/view/AKR20261229049100051",
+          "source": "연합뉴스"
         },
         {
-          "title": "K리그2 서울이랜드, 측면 수비수 김주성 영입",
-          "url": "https://www.newsis.com/view/NISX20261228_0003926662",
-          "source": "뉴시스"
+          "title": "인천, 접근성·규모 압도…복합 돔 최종 관문 넘는다",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340338",
+          "source": "인천일보"
         },
         {
-          "title": "서울 이랜드, ‘공격형 풀백’ 김주성 영입 “목표는 오직 승격뿐”",
-          "url": "https://www.sportsworldi.com/newsView/20261228511765",
-          "source": "스포츠월드"
+          "title": "수도권 중복 건설? 북항돔은 남부권 유일 공연·스포츠 거점",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261228.22006005875",
+          "source": "국제신문"
         }
       ]
     },
     {
-      "keyword": "달 착륙",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-28T14:00:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc2y9tfMT2QyBcCY8hvg9BauDNIbTcgr-CRfdHsimYROszO18STGGylJlpJGY",
-      "category": "IT·과학",
-      "news": [
-        {
-          "title": "달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거",
-          "url": "https://weekly.khan.co.kr/article/202612281611001",
-          "source": "주간경향"
-        },
-        {
-          "title": "달 착륙 조작설, AI가 54년 전 영상을 분석했더니…중력가속도 1.75의 의미는? > 뉴스",
-          "url": "https://www.xn--z92b13lg5f73m.com/bbs/board.php?bo_table=news&wr_id=3625",
-          "source": "진해신문"
-        },
-        {
-          "title": "달 착륙 조작설 반박할 새 단서…AI가 계산한 중력가속도",
-          "url": "https://dosyahaber.com/post/ko-c054af3a-17537384628869",
-          "source": "Dosya Haber"
-        }
-      ]
-    },
-    {
-      "keyword": "카카오",
+      "keyword": "서울시교육청",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-28T14:00:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOpwXHFOWAKQcEEJBRsRrIx9bOc4bPBM1ZK-pN4HqwjylkRYLQcguMnFZPxKc",
+      "startedAt": "2026-12-29T00:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRaFwlznVTgw_RmfQf6shhzuk8kE6vD8OmyksOpV3VHAJBBUQLGia50qaBR-w",
       "category": "기타",
       "news": [
         {
-          "title": "카카오모빌리티, 서울시 자율주행 사업 연장…안전 기능 강화",
-          "url": "https://www.yna.co.kr/view/AKR20261228037900017",
+          "title": "학생에 유용한 3천747곳 정보…서울교육청 '교육자원 지도' 공개",
+          "url": "https://www.yna.co.kr/view/AKR20261228145000530",
           "source": "연합뉴스"
         },
         {
-          "title": "카카오T 텃밭 흔드는 티머니GO·셔클…강남 심야 자율주행택시 '3파전'",
-          "url": "https://www.bloter.net/news/articleView.html?idxno=682539",
-          "source": "블로터"
+          "title": "우리 동네 교육시설 어디에?…서울 교육자원 3747곳 지도에 담았다",
+          "url": "https://www.newspim.com/news/view/20261228001095",
+          "source": "뉴스핌"
         },
         {
-          "title": "티머니모빌리티, 티머니GO서 서울 자율주행택시 호출 서비스 개시",
-          "url": "https://www.lawissue.co.kr/view.php?ud=202612281146597809204ead0791_12",
-          "source": "로이슈"
+          "title": "서울시교육청, 교육 자원 3,747곳 한 지도에…「서울 교육 자원 지도」 공개",
+          "url": "https://www.seoultopnews.kr/news/articleView.html?idxno=101106",
+          "source": "톱뉴스"
         }
       ]
     },
     {
-      "keyword": "전라남도",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-28T15:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJW7ZEa4PtcNEi7e_Gp5p0J2VzEICs9aIiAglkVA--4YBVzfB1Lc14GG05fWE",
+      "keyword": "재산세",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-29T00:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyd7YikkrFePzecSm4_R_-JUu8jsJyeaajFWHC21NdhBQdVQrN5duSzwa0U2k",
       "category": "기타",
       "news": [
         {
-          "title": "대한전문건설협회 전라남도회, 5년 연속 미래인재 육성 힘 보태",
-          "url": "https://www.nocutnews.co.kr/news/6628040",
-          "source": "노컷뉴스"
+          "title": "동두천시, 군사시설 내 사유지 재산제 혜택 적용",
+          "url": "https://www.yna.co.kr/view/AKR20261228058300060",
+          "source": "연합뉴스"
         },
         {
-          "title": "전남전문건설협, 꿈실현금1000만 원 기탁",
-          "url": "https://www.newsis.com/view/NISX20261228_0003925815",
+          "title": "군부대에 묶인 땅, 세금은 덜었다…동두천 74필지 감면",
+          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200774",
+          "source": "주간한국"
+        },
+        {
+          "title": "군사시설에 묶인 사유지 세 부담 던다…동두천시, 74필지 세제 혜택",
+          "url": "https://www.sedaily.com/article/20131452",
+          "source": "서울경제"
+        }
+      ]
+    },
+    {
+      "keyword": "방학",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-29T00:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4p7_6-CldJKN-ejpqEjTfLLz6JRQXVWUr0r-SocByqbGN1i9_O8jf_jrq03c",
+      "category": "기타",
+      "news": [
+        {
+          "title": "평택시, 돌봄서비스 활성화를 위한 소통의 장 마련",
+          "url": "https://www.yna.co.kr/view/RPR20261228004400353",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "평택시, 초등 돌봄 공백 해소를 위한 협력 방안 논의…틈새돌봄 사업 확대",
+          "url": "https://www.newspim.com/news/view/20261228000678",
+          "source": "뉴스핌"
+        },
+        {
+          "title": "대구남부교육청, 겨울방학중 ‘동네틈새안전망’ 운영",
+          "url": "https://www.newsis.com/view/NISX20261228_0003925660",
           "source": "뉴시스"
-        },
-        {
-          "title": "강원도회 철원군협의회, 철원군에 지역인재 육성 장학금 4100만원 전달",
-          "url": "https://www.koscaj.com/news/articleView.html?idxno=328228",
-          "source": "대한전문건설신문"
         }
       ]
     },
     {
-      "keyword": "롯데그룹",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-28T15:00:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzVulRbxdH-pnBgjd7y5a6iMLdO-92AVYwNRsHNiDVHqH2PLMY5HIJlEHKWzQ",
+      "keyword": "송가인",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-29T00:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtW8naUMoTYD8IYR-orh8O3D7Hrc2QwIC8O2yBW-QaNQ5CCriwZUKCrqkogOA",
       "category": "기타",
       "news": [
         {
-          "title": "2027년 새해 카운트다운, 광화문·명동 전광판 16곳서 동시에",
-          "url": "https://www.yna.co.kr/view/AKR20261228050700004",
-          "source": "연합뉴스"
+          "title": "진진경·알고보니혼수상태, 송가인 '서울의 달' 리메이크…1월 1일 발매",
+          "url": "https://www.newspim.com/news/view/20261229000057",
+          "source": "뉴스핌"
         },
         {
-          "title": "새해 창립 60주년 롯데…‘롯데월드타워’ 카운트다운 빛으로 물든다",
-          "url": "https://www.khan.co.kr/article/202612281438001",
-          "source": "경향신문"
+          "title": "진진경, 송가인 명곡 ‘서울의 달’ 재해석…새해 첫날 발매",
+          "url": "https://www.sportsworldi.com/newsView/20261229503302",
+          "source": "스포츠월드"
         },
         {
-          "title": "[포토타임] 롯데월드타워서 2만8000발 불꽃쇼…‘붉은 양의 해’ 밝힌다",
-          "url": "https://www.koreadaily.com/article/20261227232318471",
-          "source": "미주중앙일보"
+          "title": "진진경, 송가인 ‘서울의 달’ 리메이크 음원 발매",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312449",
+          "source": "톱스타뉴스"
         }
       ]
     },
     {
-      "keyword": "화사",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-28T14:00:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzDzPbBPwFAODyjV8y_FGXAgeLmcBD68DyvOO3w3e6BLNqtcb_YLUE381zq98",
-      "category": "연예",
-      "news": [
-        {
-          "title": "젠슨 황이 좋아해서?…화사 30분 공연에 4억 원 썼다는 기업",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228145411Oi7",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "‘젠슨 황 픽’ 화사, 대만 행사 4억 출연료설에…프로모터 측 “전혀 사실 아냐”",
-          "url": "https://www.mk.co.kr/news/hot-issues/12244593",
-          "source": "매일경제"
-        },
-        {
-          "title": "화사 공연료 4억원설…젠슨 황이 좋아하는 가수 부른 대만 기업",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02574806645683112",
-          "source": "마켓인"
-        }
-      ]
-    },
-    {
-      "keyword": "2028",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-28T14:00:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqMETXeQWMRPouxlodBnVCg2slmXYCr6wt0E3v_bHMWV9Vqlwjxm-ME3MEog8",
+      "keyword": "южная корея",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-29T00:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpipbznBU3o09T8oBwRvxnYn1QK50zgwwfU4oSf3Nncha9qXavHE1PWbjCm50",
       "category": "기타",
       "news": [
         {
-          "title": "The 2028 Democratic presidential primary tiers",
-          "url": "https://www.slowboring.com/p/the-2028-democratic-presidential",
-          "source": "Slow Boring"
+          "title": "Выстрел за полтора доллара: Южная Корея наращивает выпуск лазерных комплексов против дронов",
+          "url": "https://military.pravda.ru/news/2468529-south-korea-laser-defense/",
+          "source": "Правда.Ру"
         },
         {
-          "title": "Poll: Americans are all over the place on who should run in 2028",
-          "url": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066",
-          "source": "Politico"
+          "title": "Южная Корея планирует урегулировать трансграничные расчеты в стейблкоинах в 2027 году",
+          "url": "https://finance.mail.ru/article/yuzhnaya-koreya-razrabotaet-pravila-raschetov-v-stejblkoinah-69244798/",
+          "source": "Финансы Mail"
         },
         {
-          "title": "What It’ll Take to Be Trump’s Heir Apparent",
-          "url": "https://nymag.com/intelligencer/article/gop-path-to-2028-presidential-nomination.html",
-          "source": "New York Magazine"
+          "title": "Kakao Pay договорилась с Coinbase о сотрудничестве по стейблкоину с привязкой к воне",
+          "url": "https://forklog.com/kakao-pay-dogovorilas-s-coinbase-o-sotrudnichestve-po-stejblkoinu-s-privyazkoj-k-vone",
+          "source": "ForkLog"
         }
       ]
     },
     {
-      "keyword": "에이티즈",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-28T14:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSp7MsWa3Xnm6RWD1j-OT6KNCAU9630yGy7zCnkhsnyiXxBJ3zQ5Q_H37S-LRs",
-      "category": "연예",
+      "keyword": "cj제일제당",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-29T00:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT269Cvx3pqI-iRmZElYeJ6FaY4SrpctYTFV5zdSNLE86EjBjQYbMaEZqfXnqw",
+      "category": "기타",
       "news": [
         {
-          "title": "에이티즈 소속사, 멤버 열애설에 \"허위 사실 유포 법적 대응\"",
-          "url": "https://www.yna.co.kr/view/AKR20261228080400005",
+          "title": "한샘, '흑백요리사' 시즌3 공식 파트너사 참여…2년 연속",
+          "url": "https://www.yna.co.kr/view/AKR20261228039100030",
           "source": "연합뉴스"
         },
         {
-          "title": "인천 투어 앞둔 에이티즈, 악플 전쟁 돌입...소속사 \"악성게시물·루머에 선처 없다\"",
-          "url": "https://www.kyeonggi.com/article/20261228580524",
-          "source": "경기일보"
+          "title": "'흑백요리사' 시즌3, 이번엔 '식당 계급 전쟁'이다…미리 보는 관전 포인트 '셋'",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913918",
+          "source": "SBS 뉴스"
         },
         {
-          "title": "“에이티즈 산, 연인과 성탄절 식사” 의혹에…소속사 “법적 대응”",
-          "url": "https://www.koreadaily.com/article/20261228061611457",
-          "source": "미주중앙일보"
+          "title": "백종원·안성재, 나란히 논란 겪고 다시 심사위원석에",
+          "url": "https://www.newsis.com/view/NISX20261229_0003927215",
+          "source": "뉴시스"
+        }
+      ]
+    },
+    {
+      "keyword": "고향사랑기부",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-29T00:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDXLeL9SMgSuCV2funfaROd9MsDqR5uimoVHB0qdUy2j6bRKeNhbJntCvBWtw",
+      "category": "기타",
+      "news": [
+        {
+          "title": "올해가 가기 전에 꼭 챙겨야 할 세제 혜택",
+          "url": "https://story.pay.naver.com/content/4252",
+          "source": "네이버페이 머니스토리"
+        },
+        {
+          "title": "고향사랑기부제 연말정산 마감 임박…12월 31일 밤 11시 30분까지, 20만원 기부 땐 최대 20만4천원 혜택",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855943",
+          "source": "제민일보"
+        },
+        {
+          "title": "롯데멤버스, 고향기부 강화…\"10만원 기부 시 15만원 상당 혜택\"",
+          "url": "https://stock.mk.co.kr/news/view/1224597",
+          "source": "매일경제 마켓"
+        }
+      ]
+    },
+    {
+      "keyword": "추미애",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-29T00:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsXrcccY-QaSUApcFeOgkSDF6EpWDk2ryJcYIBmx5Ob5Un1VpPyjPA4jxvSao",
+      "category": "연예",
+      "news": [
+        {
+          "title": "[신년인터뷰] ⑨ 남종섭 경기도의장 \"지방재정 개선 시급\"",
+          "url": "https://www.yna.co.kr/view/AKR20261223145000061",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "집값 4분의 1로 내 집 마련…도민의 일상 바꾸는 경기도",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02204166645683440&mediaCodeNo=257",
+          "source": "이데일리"
+        },
+        {
+          "title": "[기획] 2027년 고양시민의 삶, 무엇이 달라지나… ‘돌아온 청년기본소득’과 ‘장항동 독립영화관’, 그리고 남은 숙제",
+          "url": "https://www.greened.kr/news/articleView.html?idxno=358781",
+          "source": "녹색경제신문"
         }
       ]
     }
