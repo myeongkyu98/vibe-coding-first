@@ -1,255 +1,255 @@
 {
-  "updatedAt": "2026-12-30T07:43:13.623Z",
+  "updatedAt": "2026-12-30T15:53:02.468Z",
   "summary": [
     {
       "category": "기타",
-      "count": 6
+      "count": 5
     },
     {
       "category": "연예",
-      "count": 2
+      "count": 3
     },
     {
-      "category": "정치·사회",
+      "category": "경제",
       "count": 1
     },
     {
-      "category": "스포츠",
+      "category": "생활·날씨",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "부모",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-30T05:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqHsydRkfV92cClkm37MQhpDRKW3jEp04cEFHjcJztgd0th2unV7mDjTbFr3A",
+      "keyword": "혈당",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-30T13:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRY1hxZkWzSxaB7wT68NMFr1mFWuH2XvZmYKRJu3cbaxq67eAoR0LemvRuc9gc",
       "category": "기타",
       "news": [
         {
-          "title": "“조희대 비판은 왜 안하나” 대학가에 슬슬 ‘불편한 심기’ 드러내는 민주당",
-          "url": "https://www.khan.co.kr/article/202612251459001",
-          "source": "경향신문"
+          "title": "임신성 당뇨 산모, 손끝 대신 팔 센서로 혈당 더 꾸준히 잰다",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011447",
+          "source": "아시아투데이"
         },
         {
-          "title": "\"아빠는 말렸지만\"…부모 만류에도 발언대 선 대학생들",
-          "url": "https://www.newsis.com/view/NISX20261229_0003927680",
-          "source": "뉴시스"
+          "title": "임신성 당뇨 산모, 붙이는 혈당측정기 쓰니…측정 이행률 98%",
+          "url": "https://www.news1.kr/bio/welfare-medical/6402040",
+          "source": "뉴스1"
         },
         {
-          "title": "[무등의 아침] “‘전남대 너마저’ 호남 정치권 충격…탄핵 규탄 참여 열기엔 청년층 ‘분노’ 증폭”",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749592",
-          "source": "KBS 뉴스"
+          "title": "손끝 채혈 대신 센서 스캔…임신성 당뇨 산모 치료 만족도 높였다",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03040566645683440&mediaCodeNo=257",
+          "source": "이데일리"
         }
       ]
     },
     {
-      "keyword": "박나래",
+      "keyword": "올리브영",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-30T06:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUSdUHI2ho0cKec_YScR0JgFo5YPGgkRzW4hsa9gunanpoO5yt7GlYyqe95nA",
+      "startedAt": "2026-12-30T14:50:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWkRTy_bBRze55dK03A6WM_LXNz3ZQZ_m_SrlpDAjGiSqnXNruF4t0MBU_zqo",
       "category": "기타",
       "news": [
         {
-          "title": "\"술잔에 맞아\" 박나래 ‘매니저 갑질’ 무혐의…‘주사이모’ 의혹은?",
-          "url": "https://news.jtbc.co.kr/article/NB12335494",
-          "source": "JTBC"
-        },
-        {
-          "title": "“술잔 던져 다쳤다”던 전 매니저들…박나래, 1년 만에 특수폭행 ‘무혐의’",
-          "url": "https://www.munhwa.com/article/11642338",
-          "source": "문화일보"
-        },
-        {
-          "title": "박나래 '매니저 갑질' 불기소…미등록 기획사 운영은 기소유예",
-          "url": "https://www.yna.co.kr/view/AKR20261230093000004",
-          "source": "연합뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "2026 mbc 방송연예대상",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-30T05:20:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO4jwff-hZSfcHEaO1DXxm6E0_1hT7-Uf6ZiuTNYHTj_2v0CxkZSt3A0Yffo8",
-      "category": "연예",
-      "news": [
-        {
-          "title": "출연료 전액 쾌척 김민, 신인상 받고 ‘묵언 소감’ 왜?",
-          "url": "https://www.donga.com/news/Society/article/all/20261230/135288271/1",
-          "source": "동아일보"
-        },
-        {
-          "title": "‘신인상’ 김민, 뒤늦은 수상 소감 “깜빡하고 들어갔다” [2026 MBC 방송연예대상]",
-          "url": "https://www.mk.co.kr/news/broadcasting-service/12245531",
-          "source": "매일경제"
-        },
-        {
-          "title": "\"최민수 좋아해서\"…김민, 신인상 받고 말없이 퇴장한 이유는",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261230105043sSX",
-          "source": "연합뉴스TV"
-        }
-      ]
-    },
-    {
-      "keyword": "동해선",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-30T05:20:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGgEBnn6XDgBEPu-njrJqnNbWwqIsV4VPoT22HuLDz4HGOx9txavqGqUM2a1w",
-      "category": "기타",
-      "news": [
-        {
-          "title": "부·울·경 광역철도 경주까지 확장…북울산~아화 47.9㎞ 복선전철 확정",
-          "url": "https://www.etoday.co.kr/news/view/2667029",
-          "source": "이투데이"
-        },
-        {
-          "title": "[패트롤]경주시-칠곡군-달서구-신용보증기금-계명대-대구보건대",
-          "url": "https://m.ekn.kr/view.php?key=20261230020099492",
-          "source": "에너지경제신문"
-        },
-        {
-          "title": "경주~울산 광역전철 국가계획 반영…동남권 광역 교통망 구축 탄력",
-          "url": "https://www.dtnews24.com/news/articleView.html?idxno=819119",
-          "source": "디트NEWS24"
-        }
-      ]
-    },
-    {
-      "keyword": "배우",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-30T06:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkigS8XjuYviwTu5_6ze8KJPO7AGiEJdBeT4j_dxGtU7ACE6hNGWkVo036r3U",
-      "category": "연예",
-      "news": [
-        {
-          "title": "[사진]김혜윤, '체포하겠어'",
-          "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/HEYGKYTEGFQWMZDEGQ4TQYTCGI/",
-          "source": "Chosunbiz"
-        },
-        {
-          "title": "[포토] ‘고딩형사’, 새해 첫 코미디는 우리가",
-          "url": "https://www.mk.co.kr/news/photos/12246103",
-          "source": "매일경제"
-        },
-        {
-          "title": "있지 신류진, 배우로 인사",
-          "url": "https://mobile.newsis.com/photo/NISI20261230_0021582372",
-          "source": "뉴시스"
-        }
-      ]
-    },
-    {
-      "keyword": "서경석",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-30T06:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcFbbYFMWB8HeFnznIIOW_KNakwDjUqN_TiGWKLPpSQUlk-zB-jXnwEASLihQ",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "‘육사 수석·서울대’ 서경석, 14세 딸 공부 안 시키는 이유…“알아서 하게 둬”",
-          "url": "https://sports.donga.com/ent/article/all/20261230/135289226/1",
-          "source": "스포츠동아"
-        },
-        {
-          "title": "‘육사→서울대’ 서경석 “공부, 유전·노력보다 절실함” (‘신여성’)",
-          "url": "https://www.mk.co.kr/news/broadcasting-service/12245701",
-          "source": "매일경제"
-        },
-        {
-          "title": "서경석, 육사 수석 입학 두 달 만에 자퇴…\"평생 군인을 할 자신이 없더라고요\" ('롤링썬더')",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/HE4TAMJWHE4DSNBZMJQTAMRWGE/",
-          "source": "조선일보"
-        }
-      ]
-    },
-    {
-      "keyword": "전재수",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-30T06:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGU7_IyrxUzTxspAyZ-TCHQxUvDIix4LAV_hrvgdZToghm8w8SzXMhl0shjTs",
-      "category": "기타",
-      "news": [
-        {
-          "title": "국민 4명 중 3명 \"해수부 부산 이전, 긍정적 효과 기대\"",
-          "url": "https://www.yna.co.kr/view/AKR20261229129300051",
+          "title": "중남미 공략하는 K-소비재…산관학 포럼서 전략 공유",
+          "url": "https://www.yna.co.kr/view/AKR20261230033800003",
           "source": "연합뉴스"
         },
         {
-          "title": "올해 부산시정 성과는…통합LCC 본사 유치·북극항로 운항",
-          "url": "https://stock.mk.co.kr/news/view/1224667",
-          "source": "매일경제 마켓"
+          "title": "K뷰티 브랜드 쏟아질수록 웃는 ODM…덩치 커진 인디는 유통도 직접",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451863",
+          "source": "연합인포맥스"
         },
         {
-          "title": "“해양수도 성과, 시민 일자리·삶의 변화로 잇겠다”",
-          "url": "https://www.hankookilbo.com/news/article/A2026123009370001251",
+          "title": "5000원짜리가 이 정도였어?…160만개 팔린 다이소 '대박템' [2026 트렌드워치 ①]",
+          "url": "https://www.hankyung.com/article/202612274373i",
+          "source": "한국경제"
+        }
+      ]
+    },
+    {
+      "keyword": "김신영",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-30T13:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZmZZDOnpKO8h9jDtu3UBuio41QWccejVGNbheylvrQakLYdPLH9oF7lKXkQQ",
+      "category": "연예",
+      "news": [
+        {
+          "title": "'MBC 방송연예대상' 김신영, 故 전유성 언급하며 울컥 \"하늘에서 보고 계실 것\"",
+          "url": "https://www.hankookilbo.com/news/article/A2026123000070002729",
           "source": "한국일보"
+        },
+        {
+          "title": "[ET포토] 류혜영, '화려한 헤어 스타일'",
+          "url": "https://www.etnews.com/20261229000483",
+          "source": "전자신문"
+        },
+        {
+          "title": "리센느 원이, 신인상 받자 '삼촌' 이선민 포착..눈물 그렁그렁 [2026 MBC 연예대상]",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MFRDIZJQMQZTIYLFGY3TGNJWHA/",
+          "source": "Chosunbiz"
         }
       ]
     },
     {
-      "keyword": "나주시",
+      "keyword": "지석진",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-30T05:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQObFTm8_lhmgGKk3VeGR0EwNsjWTf0-iJH9zCytWGnERsSBtwF2VQ3GTEXgUY",
-      "category": "기타",
+      "startedAt": "2026-12-30T13:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRstPdZr_N3poablWRGHVuGF-Hq0hbzO88CZIY4t2w_5mFF4yq4zNqKnjGfKik",
+      "category": "연예",
       "news": [
         {
-          "title": "[패트롤] 나주시-화순군-고흥군-보성군",
-          "url": "https://www.ekn.kr/web/view.php?key=20261230026029591",
-          "source": "에너지경제신문"
+          "title": "아묻따밴드×전현무×주우재, 흥과 열정이 폭발하는 축하무대 ♬ (ft. 차태현)",
+          "url": "https://programs.sbs.co.kr/enter/2026entertainment/clip/91170/OC485450309",
+          "source": "programs.sbs.co.kr"
         },
         {
-          "title": "명칭 사라졌던 나주 영산포읍…45년 만에 부활했다",
-          "url": "https://www.mk.co.kr/news/politics/12245988",
-          "source": "매일경제"
+          "title": "[ET포토] 지석진, '인자한 미소'",
+          "url": "https://www.etnews.com/20261230000486",
+          "source": "전자신문"
         },
         {
-          "title": "나주 영산포읍 45년만에 부활···관련 조례 공포",
-          "url": "https://www.joongdo.co.kr/web/view.php?key=20261231010010269",
-          "source": "중도일보"
+          "title": "\"김광규가 더러운 세상이라고\" 이서진, 예능인상 수상에 '급'폭로 [2026 SBS 연예대상]",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/MY3DGMLDMY3DSMBZMIZGIN3DME/",
+          "source": "Chosunbiz"
         }
       ]
     },
     {
-      "keyword": "미래",
+      "keyword": "시그널",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-30T06:30:00.000Z",
+      "startedAt": "2026-12-30T14:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCRqLmM8IwcrinrbAVmfSQuWERACkMfgyD5ofFVkgNSjgqMS2X-pRdxXTByJw",
+      "category": "연예",
+      "news": [
+        {
+          "title": "김혜수, 조진웅 논란 딛고 10년 만에 완주…\"끝내 전하지 못하는 말도 있지만\"",
+          "url": "https://www.chosun.com/entertainments/celebrity/2026/12/30/GRRWGNLDGQ4GMNTGMFSTCNLBHE/",
+          "source": "조선일보"
+        },
+        {
+          "title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
+          "url": "https://www.yna.co.kr/view/AKR20261229036800005",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "10년 기다린 '시그널2', IP 활용 가능성 넓혔지만 배우 리스크 숙제",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=05644886645683440&mediaCodeNo=257",
+          "source": "이데일리"
+        }
+      ]
+    },
+    {
+      "keyword": "한양증권",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-30T14:10:00.000Z",
       "picture": "",
       "category": "기타",
       "news": []
     },
     {
-      "keyword": "lakers vs rockets",
+      "keyword": "고독사",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2026-12-30T05:50:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfzonKIGhyKM778dZo5igQn51PdAfI5E9KVet3SAfyYoc9cYdmdryiivKgioQ",
-      "category": "스포츠",
+      "startedAt": "2026-12-30T13:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYMkKiNckeqnt9C3pJhDfmiSZ84VHcP5moy4ewI2H_cuY7jmst7g-4uCr-OTw",
+      "category": "기타",
       "news": [
         {
-          "title": "Luka Doncic cleared to return as Lakers host Rockets on Tuesday night",
-          "url": "https://m.dongqiudi.com/en/news/552014",
-          "source": "懂球帝"
+          "title": "고독사 4000명 처음 넘어, 하루 11명꼴…5060男이 절반",
+          "url": "https://www.donga.com/news/Society/article/all/20261230/135292105/1",
+          "source": "동아일보"
         },
         {
-          "title": "The Los Angeles Lakers surge past Houston with third-quarter dominance.",
-          "url": "https://www.nba.com/inside-the-game/blueprint/0022600470/postgame",
-          "source": "NBA.com"
+          "title": "[사설]연 4000명 넘어선 고독사, 국가와 공동체가 돌아봐야 할 세밑",
+          "url": "https://www.hankookilbo.com/news/article/A2026123014120005248",
+          "source": "한국일보"
         },
         {
-          "title": "How to Watch Houston Rockets vs. Los Angeles Lakers - Holiday Hoops on NBC (Dec. 29)",
-          "url": "https://www.aol.com/articles/watch-houston-rockets-vs-los-161702000.html",
-          "source": "AOL.com"
+          "title": "작년 고독사 4천명 넘어…70대 이상 노인 17% 이상 늘어",
+          "url": "https://www.yna.co.kr/view/AKR20261230052700530",
+          "source": "연합뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "lck",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-30T13:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1cYpLxDngVMM_tZn62mEaWFSRsT20GyNvh0o9Wv_IOZ2JwUVdYIgNX1lMEt0",
+      "category": "기타",
+      "news": [
+        {
+          "title": "Dplus KIA's Independent Sale Falls Through... Expulsion From League Confirmed",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008917217",
+          "source": "SBS 뉴스"
+        },
+        {
+          "title": "Dplus Kia Fails Self-Sale, LCK Steps In to Handle Slot Sale",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008917142",
+          "source": "news.sbs.co.kr"
+        },
+        {
+          "title": "Behind Korea’s esports glory, players struggle to get paid",
+          "url": "https://www.koreaherald.com/article/10984269",
+          "source": "The Korea Herald"
+        }
+      ]
+    },
+    {
+      "keyword": "비상식량",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-30T13:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZnf2wH6qSxVdJhPULAbEwJnd4fYvJUmvyvTu0kodrFCv_S_pC-95TsumWYpg",
+      "category": "경제",
+      "news": [
+        {
+          "title": "청와대 “디지털 재난 대비 비상식량 비축 권고할 상황 아냐”",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8750922",
+          "source": "KBS 뉴스"
+        },
+        {
+          "title": "'AI 둠스데이 온다'…생존가방 싸는 세계",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01846646645683768&mediaCodeNo=257",
+          "source": "이데일리"
+        },
+        {
+          "title": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
+          "url": "https://www.hankyung.com/article/202612302293i",
+          "source": "한국경제"
+        }
+      ]
+    },
+    {
+      "keyword": "노바크 조코비치",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-30T13:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTghtVX0OD1fImLTMXMxVuTZBXB_HvGY4as2h8dm_F86WDW_DBNJZIr9gMXS8",
+      "category": "생활·날씨",
+      "news": [
+        {
+          "title": "곧 40살 조코비치, 나이를 거슬러 식스 킹스 슬램 결승행",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8751284",
+          "source": "KBS 뉴스"
+        },
+        {
+          "title": "조코비치, 사우디 테니스 이벤트 대회 결승행…무세티와 격돌",
+          "url": "https://www.yna.co.kr/view/AKR20261229064000007",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "무세티, 알카라스 잡고 식스 킹스 결승 진출",
+          "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261229_0002334842&provider_id=&cID=&type=Main&catg=&idx=7",
+          "source": "뉴시스"
         }
       ]
     }
