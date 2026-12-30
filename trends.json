@@ -1,255 +1,271 @@
 {
-  "updatedAt": "2026-12-30T15:53:02.468Z",
+  "updatedAt": "2026-12-30T21:54:00.492Z",
   "summary": [
     {
+      "category": "스포츠",
+      "count": 6
+    },
+    {
       "category": "기타",
-      "count": 5
+      "count": 2
     },
     {
-      "category": "연예",
-      "count": 3
-    },
-    {
-      "category": "경제",
+      "category": "IT·과학",
       "count": 1
     },
     {
-      "category": "생활·날씨",
+      "category": "경제",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "혈당",
+      "keyword": "권희동",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-30T13:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRY1hxZkWzSxaB7wT68NMFr1mFWuH2XvZmYKRJu3cbaxq67eAoR0LemvRuc9gc",
-      "category": "기타",
+      "startedAt": "2026-12-30T20:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJmYTce6jojy11CnFCP3oBrnKUaea8eH8Ak0imbFQlERZDoSKsPufZiyprFw8",
+      "category": "스포츠",
       "news": [
         {
-          "title": "임신성 당뇨 산모, 손끝 대신 팔 센서로 혈당 더 꾸준히 잰다",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011447",
-          "source": "아시아투데이"
+          "title": "박건우, NC와 4년 60억 비FA 다년계약‥2031년까지 동행",
+          "url": "https://imnews.imbc.com/news/2026/sports/article/10004199_36946.html",
+          "source": "MBC 뉴스"
         },
         {
-          "title": "임신성 당뇨 산모, 붙이는 혈당측정기 쓰니…측정 이행률 98%",
-          "url": "https://www.news1.kr/bio/welfare-medical/6402040",
-          "source": "뉴스1"
-        },
-        {
-          "title": "손끝 채혈 대신 센서 스캔…임신성 당뇨 산모 치료 만족도 높였다",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=03040566645683440&mediaCodeNo=257",
-          "source": "이데일리"
-        }
-      ]
-    },
-    {
-      "keyword": "올리브영",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-30T14:50:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWkRTy_bBRze55dK03A6WM_LXNz3ZQZ_m_SrlpDAjGiSqnXNruF4t0MBU_zqo",
-      "category": "기타",
-      "news": [
-        {
-          "title": "중남미 공략하는 K-소비재…산관학 포럼서 전략 공유",
-          "url": "https://www.yna.co.kr/view/AKR20261230033800003",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "K뷰티 브랜드 쏟아질수록 웃는 ODM…덩치 커진 인디는 유통도 직접",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451863",
-          "source": "연합인포맥스"
-        },
-        {
-          "title": "5000원짜리가 이 정도였어?…160만개 팔린 다이소 '대박템' [2026 트렌드워치 ①]",
-          "url": "https://www.hankyung.com/article/202612274373i",
-          "source": "한국경제"
-        }
-      ]
-    },
-    {
-      "keyword": "김신영",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-30T13:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZmZZDOnpKO8h9jDtu3UBuio41QWccejVGNbheylvrQakLYdPLH9oF7lKXkQQ",
-      "category": "연예",
-      "news": [
-        {
-          "title": "'MBC 방송연예대상' 김신영, 故 전유성 언급하며 울컥 \"하늘에서 보고 계실 것\"",
-          "url": "https://www.hankookilbo.com/news/article/A2026123000070002729",
-          "source": "한국일보"
-        },
-        {
-          "title": "[ET포토] 류혜영, '화려한 헤어 스타일'",
-          "url": "https://www.etnews.com/20261229000483",
-          "source": "전자신문"
-        },
-        {
-          "title": "리센느 원이, 신인상 받자 '삼촌' 이선민 포착..눈물 그렁그렁 [2026 MBC 연예대상]",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MFRDIZJQMQZTIYLFGY3TGNJWHA/",
-          "source": "Chosunbiz"
-        }
-      ]
-    },
-    {
-      "keyword": "지석진",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-30T13:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRstPdZr_N3poablWRGHVuGF-Hq0hbzO88CZIY4t2w_5mFF4yq4zNqKnjGfKik",
-      "category": "연예",
-      "news": [
-        {
-          "title": "아묻따밴드×전현무×주우재, 흥과 열정이 폭발하는 축하무대 ♬ (ft. 차태현)",
-          "url": "https://programs.sbs.co.kr/enter/2026entertainment/clip/91170/OC485450309",
-          "source": "programs.sbs.co.kr"
-        },
-        {
-          "title": "[ET포토] 지석진, '인자한 미소'",
-          "url": "https://www.etnews.com/20261230000486",
-          "source": "전자신문"
-        },
-        {
-          "title": "\"김광규가 더러운 세상이라고\" 이서진, 예능인상 수상에 '급'폭로 [2026 SBS 연예대상]",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/MY3DGMLDMY3DSMBZMIZGIN3DME/",
-          "source": "Chosunbiz"
-        }
-      ]
-    },
-    {
-      "keyword": "시그널",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-30T14:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCRqLmM8IwcrinrbAVmfSQuWERACkMfgyD5ofFVkgNSjgqMS2X-pRdxXTByJw",
-      "category": "연예",
-      "news": [
-        {
-          "title": "김혜수, 조진웅 논란 딛고 10년 만에 완주…\"끝내 전하지 못하는 말도 있지만\"",
-          "url": "https://www.chosun.com/entertainments/celebrity/2026/12/30/GRRWGNLDGQ4GMNTGMFSTCNLBHE/",
+          "title": "원태인 놓쳤지만 빈손 철수는 안했다? 일주일만에 370억 쏟아부은 대반전",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/31/GEYTOOBVMJSWMNJUGJSGKYRUG4/",
           "source": "조선일보"
         },
         {
-          "title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
-          "url": "https://www.yna.co.kr/view/AKR20261229036800005",
+          "title": "프로야구 NC, 박건우와 4년 총액 60억원에 비FA 다년계약",
+          "url": "https://www.yna.co.kr/view/AKR20261230099700007",
+          "source": "연합뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "삼전 닉스",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-30T20:40:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "애플, 삼성전자 모바일 D램 가격 30% 인상 합의…개장전 '약보합'",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=05566166645683768",
+          "source": "마켓인"
+        },
+        {
+          "title": "\"메모리 가격 너무 올라 안 산다\"…업계 '저사양' 선호에 낸드 역풍",
+          "url": "https://www.mk.co.kr/news/business/12246319",
+          "source": "매일경제"
+        },
+        {
+          "title": "트렌드포스 \"내년 1Q D램 계약가격 상승 3~8%로 둔화\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451878",
+          "source": "연합인포맥스"
+        }
+      ]
+    },
+    {
+      "keyword": "문화일보",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-30T20:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJxpYJM54gERbda9cQlKBNglLjN1MELKHHzhTCB-5X-kmoE8hV0-48vU_lgKw",
+      "category": "기타",
+      "news": [
+        {
+          "title": "[속보]국민 64.8% “탄핵규탄 대학생 공감”…58.6% “탄핵 철회”-조원씨앤아이",
+          "url": "https://www.munhwa.com/article/11642155",
+          "source": "문화일보"
+        },
+        {
+          "title": "曺탄핵 대학가 비판에 공감 64.8%…소추철회 58.6%·유지 39.0%[조원씨앤아이]",
+          "url": "https://www.yna.co.kr/view/AKR20261230117000001",
           "source": "연합뉴스"
         },
         {
-          "title": "10년 기다린 '시그널2', IP 활용 가능성 넓혔지만 배우 리스크 숙제",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=05644886645683440&mediaCodeNo=257",
+          "title": "민주당에 등 돌린 40·50대, ‘탄핵 철회·헌재 기각’ 우세 [여론 뒤집기]",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03486646645683768&mediaCodeNo=257",
           "source": "이데일리"
         }
       ]
     },
     {
-      "keyword": "한양증권",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-30T14:10:00.000Z",
-      "picture": "",
-      "category": "기타",
-      "news": []
-    },
-    {
-      "keyword": "고독사",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-30T13:50:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYMkKiNckeqnt9C3pJhDfmiSZ84VHcP5moy4ewI2H_cuY7jmst7g-4uCr-OTw",
-      "category": "기타",
-      "news": [
-        {
-          "title": "고독사 4000명 처음 넘어, 하루 11명꼴…5060男이 절반",
-          "url": "https://www.donga.com/news/Society/article/all/20261230/135292105/1",
-          "source": "동아일보"
-        },
-        {
-          "title": "[사설]연 4000명 넘어선 고독사, 국가와 공동체가 돌아봐야 할 세밑",
-          "url": "https://www.hankookilbo.com/news/article/A2026123014120005248",
-          "source": "한국일보"
-        },
-        {
-          "title": "작년 고독사 4천명 넘어…70대 이상 노인 17% 이상 늘어",
-          "url": "https://www.yna.co.kr/view/AKR20261230052700530",
-          "source": "연합뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "lck",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-30T13:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1cYpLxDngVMM_tZn62mEaWFSRsT20GyNvh0o9Wv_IOZ2JwUVdYIgNX1lMEt0",
-      "category": "기타",
-      "news": [
-        {
-          "title": "Dplus KIA's Independent Sale Falls Through... Expulsion From League Confirmed",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008917217",
-          "source": "SBS 뉴스"
-        },
-        {
-          "title": "Dplus Kia Fails Self-Sale, LCK Steps In to Handle Slot Sale",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008917142",
-          "source": "news.sbs.co.kr"
-        },
-        {
-          "title": "Behind Korea’s esports glory, players struggle to get paid",
-          "url": "https://www.koreaherald.com/article/10984269",
-          "source": "The Korea Herald"
-        }
-      ]
-    },
-    {
-      "keyword": "비상식량",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-30T13:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZnf2wH6qSxVdJhPULAbEwJnd4fYvJUmvyvTu0kodrFCv_S_pC-95TsumWYpg",
+      "keyword": "에코프로",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-30T20:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToJayO-O7ytOnMpQVbna1SjMGjaRWbk9ebsfynwE1ea03aoRr9aWneZtBM4g",
       "category": "경제",
       "news": [
         {
-          "title": "청와대 “디지털 재난 대비 비상식량 비축 권고할 상황 아냐”",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8750922",
-          "source": "KBS 뉴스"
+          "title": "에코프로머티, 폐장일 18.42% 급등…이틀간 주가 34% 상승",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856304",
+          "source": "제민일보"
         },
         {
-          "title": "'AI 둠스데이 온다'…생존가방 싸는 세계",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01846646645683768&mediaCodeNo=257",
-          "source": "이데일리"
-        },
-        {
-          "title": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
-          "url": "https://www.hankyung.com/article/202612302293i",
+          "title": "개미들 버티길 잘했네…\"8만원 주식이 11만원 됐다\" 환호 [분석+]",
+          "url": "https://www.hankyung.com/article/2026123015636",
           "source": "한국경제"
+        },
+        {
+          "title": "[장중수급포착] 에코프로비엠, 외국인 6일 연속 순매수행진... 주가 +7.85%",
+          "url": "https://www.newspim.com/news/view/20261230000624",
+          "source": "뉴스핌"
         }
       ]
     },
     {
-      "keyword": "노바크 조코비치",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-30T13:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTghtVX0OD1fImLTMXMxVuTZBXB_HvGY4as2h8dm_F86WDW_DBNJZIr9gMXS8",
-      "category": "생활·날씨",
+      "keyword": "aston villa vs liverpool",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-30T20:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShfBRoRK13AHySegEHnSI4e4edDxGghr_xzfLQUwxHjlyb7xxCK-Uz68BPZDI",
+      "category": "스포츠",
       "news": [
         {
-          "title": "곧 40살 조코비치, 나이를 거슬러 식스 킹스 슬램 결승행",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8751284",
+          "title": "(SAMA LIVE FREE) Aston Villa vs. Liverpool – EPL Match Center 30 Dec, 2026",
+          "url": "https://steady.page/en/soccer-match/posts/88c5378d-c09f-4d83-b726-fce12581df95",
+          "source": "Steady"
+        },
+        {
+          "title": "(OFFICIAL-PPV TV)™]Crystal Palace vs AFC Bournemouth 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ Ｆ",
+          "url": "https://steady.page/en/epl-live-tv/posts/312e8ae9-9c2a-4b71-bd19-e75367e0d4df",
+          "source": "Steady"
+        },
+        {
+          "title": "~!@Premier League 2026-27 – 𝐋𝐢𝐯𝐞 𝐅𝐨𝐨𝐭𝐛𝐚𝐥𝐥: Liverpool vs As",
+          "url": "https://steady.page/en/allsportsneworks/posts/ba3ac06f-f18e-45f0-9697-b86f3d3701d8",
+          "source": "Steady"
+        }
+      ]
+    },
+    {
+      "keyword": "프리미어리그 순위",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-30T20:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsZpdiPj-2Ia2S7byPNqecwwjbY-exEZhRc9UJ9LCKYgtmkPKEv4-cK3Tyml8",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "맨유, 시즌 첫 무실점 승리…50일 만에 강등권 탈출",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8750143",
           "source": "KBS 뉴스"
         },
         {
-          "title": "조코비치, 사우디 테니스 이벤트 대회 결승행…무세티와 격돌",
-          "url": "https://www.yna.co.kr/view/AKR20261229064000007",
-          "source": "연합뉴스"
+          "title": "‘돌아온 탕아’ 래시퍼드, 2년만에 맨유 유니폼 입고 골",
+          "url": "https://www.donga.com/news/Sports/article/all/20261229/135280081/2",
+          "source": "동아일보"
         },
         {
-          "title": "무세티, 알카라스 잡고 식스 킹스 결승 진출",
-          "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261229_0002334842&provider_id=&cID=&type=Main&catg=&idx=7",
-          "source": "뉴시스"
+          "title": "[오피셜]충격 '공식발표' 떴다! '17위' 맨유 부상 OUT 심각…마테우스 쿠냐→리산드로 마르티네스→마타이스 더 리흐트 '누가 출전할 수 있을지 미지수'",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/29/GUYTQYLFMUYTKNZVG4YGIZRUGI/",
+          "source": "조선일보"
+        }
+      ]
+    },
+    {
+      "keyword": "premier league",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-30T20:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK-ZDRo8bj5iO2xHVon_n_3D99q_1QiLEYvkEKirn3zh-fHsLPvPjKkjpNpcY",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt",
+          "source": "BBC"
+        },
+        {
+          "title": "Preview: Crystal Palace vs. Bournemouth - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Premier League - Crystal Palace v AFC Bournemouth",
+          "url": "https://www.reutersconnect.com/item/premier-league-crystal-palace-v-afc-bournemouth/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ1UxTk8wUFY",
+          "source": "Reuters Connect"
+        }
+      ]
+    },
+    {
+      "keyword": "man utd đấu với sunderland",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-30T20:10:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1IgUpoJg6dnA1EGv8PyOiM8x8KAMpI8_Q7EXRQaCfpj5d878SnMghKfLZ3AU",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "Ngoại hạng Anh: Pochettino xác nhận Mount nghỉ vài tuần sau chấn thương trước Nottingham Forest",
+          "url": "https://m.dongqiudi.com/vi/article/100112363",
+          "source": "懂球帝"
+        },
+        {
+          "title": "Rashford thăng hoa, MU bứt phá trong cuộc đua trụ hạng",
+          "url": "https://znews.vn/rashford-thang-hoa-mu-but-pha-trong-cuoc-dua-tru-hang-post1706808.html",
+          "source": "Znews"
+        },
+        {
+          "title": "Trực tiếp Manchester United vs Sunderland: Hết hiệp 1, Manchester United dẫn 1-0",
+          "url": "https://baodanang.vn/truc-tiep-manchester-united-vs-sunderland-het-hiep-1-manchester-united-dan-1-0-3363258.html",
+          "source": "Báo Đà Nẵng"
+        }
+      ]
+    },
+    {
+      "keyword": "송일국",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-30T20:10:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQN3M9Nt_rJhBcisTu6PUX5kaekrWqzGxT5X_eGlJ9q_voizsfajpZaXXpA1zo",
+      "category": "기타",
+      "news": [
+        {
+          "title": "송일국, 故 최불암 '장례 운구' 이어 '대리 수상'까지…\"유족 계신데 왜 나왔는지\" [순간포착]",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/GRQTQYLDMFRTAYLBMJRGGY3DGI/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "故 최불암, 특별감사패…대리 수상 송일국 “많은 아이들의 아버지” [MBC 연기대상]",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12246562",
+          "source": "매일경제"
+        },
+        {
+          "title": "[MBC 연기대상] '영원한 국민 아버지' 故 최불암 추모…송일국 대리 수상",
+          "url": "https://news.tf.co.kr/read/entertain/2407406.htm",
+          "source": "더팩트"
+        }
+      ]
+    },
+    {
+      "keyword": "김민수",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-30T20:10:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3kR9ucb_qwGZt21WfW1fmk6aSSOxJ5Dd_JbfnEyflIuoPwOLJynWchnGjm5o",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "'15경기 무득점→5경기 4골' 김민수, 레인저스서 \"아직 배가 고프다\"",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856083",
+          "source": "제민일보"
+        },
+        {
+          "title": "'1000억 바르사행' 말까지 나왔다…김민수 \"난 아직 배고프다\" 5경기 4골 대폭발",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/30/HFRTANBXMU3DMYJZGNRDSNZTGM/",
+          "source": "조선일보"
+        },
+        {
+          "title": "군대 해결 안 됐는데…韓 축구 미래, 벌써 초대형 이적 가능성 등장! \"김민수, 레인저스에 오래 머물지 않을 것\"",
+          "url": "https://www.xportsnews.com/article/2233538",
+          "source": "엑스포츠뉴스"
         }
       ]
     }
