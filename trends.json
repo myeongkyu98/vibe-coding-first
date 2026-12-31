@@ -1,275 +1,266 @@
 {
-  "updatedAt": "2026-12-31T02:18:00.955Z",
+  "updatedAt": "2026-12-31T10:23:17.822Z",
   "summary": [
     {
       "category": "기타",
-      "count": 4
-    },
-    {
-      "category": "스포츠",
-      "count": 2
+      "count": 6
     },
     {
       "category": "정치·사회",
       "count": 2
     },
     {
-      "category": "연예",
+      "category": "IT·과학",
       "count": 1
     },
     {
-      "category": "경제",
+      "category": "스포츠",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "굿파트너",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "startedAt": "2026-12-31T00:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTEsTF2PDZxJeLibDrFe3jlWrdltMGsVbdaT_byu16u0K90D2b5hQatpHwMQw",
-      "category": "연예",
-      "news": [
-        {
-          "title": "'굿파트너2' 시청률 17.5%·화제성 1위 석권…시즌1 최고 기록까지 0.2%p, 13회 새해 첫날 방송",
-          "url": "http://www.jemin.com/news/articleView.html?idxno=856283",
-          "source": "제민일보"
-        },
-        {
-          "title": "장나라에 김혜윤 붙였더니…17.5% 찍고 20% 넘보는 韓 드라마",
-          "url": "https://www.mk.co.kr/news/culture/12246653",
-          "source": "매일경제"
-        },
-        {
-          "title": "장나라, 박해진에 “그러다 골로 간다” 경고 (굿파트너2)",
-          "url": "https://sports.donga.com/ent/article/all/20261230/135289368/1",
-          "source": "스포츠동아"
-        }
-      ]
-    },
-    {
-      "keyword": "한경",
+      "keyword": "초과근무",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-31T00:40:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzb_56Hli1bJFklyYVd6Wq5Vq_u39XWeV67mQZ1iWacrNaJppT7zGd4sw3o6o",
-      "category": "경제",
-      "news": [
-        {
-          "title": "'6월에 안 팔길 잘했다' 환호…1년새 408% 폭등한 회사",
-          "url": "https://www.hankyung.com/article/2026123018451",
-          "source": "한국경제"
-        },
-        {
-          "title": "538% 수익 vs 98.5% 손실…올해 가장 많이 오른 주식은 대한광통신·안랩",
-          "url": "https://www.newspim.com/news/view/20261230001166",
-          "source": "뉴스핌"
-        },
-        {
-          "title": "2026년 상승률 상위 10종목 : 광통신·전력·보안 강세",
-          "url": "https://contents.premium.naver.com/pokara/pokara61/contents/261231094810392cj",
-          "source": "네이버 프리미엄콘텐츠"
-        }
-      ]
-    },
-    {
-      "keyword": "리그 오브 레전드 챔피언스 코리아",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-31T00:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCKC75QViLbp3St8PZhuvQuOQeg_ltX21H7On9ASREUmI9jT7fieafl4Txw-Y",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "[단독] 디플러스 기아, 자체 매각 실패…LCK 매각 작업 돌입",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917140",
-          "source": "SBS 뉴스"
-        },
-        {
-          "title": "2026 이스포츠 선수 간담회",
-          "url": "https://www.yna.co.kr/view/PYH20261230083400013",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "강유정, e스포츠 체불 논란에 \"전수조사 추진\"",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261230234202xHQ",
-          "source": "연합뉴스TV"
-        }
-      ]
-    },
-    {
-      "keyword": "학생",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-31T00:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvwnAAROXFDpnds3aGcZZNLUHIvQ5iGN_LFHx8l17LvTZ-dVEAEpH9NLS2fpY",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "한파 속 10시간 만에 5000명 모였다… 경상국립대도 대법원장 탄핵 규탄",
-          "url": "https://www.chosun.com/national/regional/2026/12/31/DFV6EZATJNDD3O2YR42V42WVDE/",
-          "source": "조선일보"
-        },
-        {
-          "title": "전주대, '대법원장 탄핵반대' 결의…군산대·우석대는 무산(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261231001051055",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "26세대, 그들이 분노하고 원하는 가치는",
-          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950291.html",
-          "source": "뉴데일리"
-        }
-      ]
-    },
-    {
-      "keyword": "총학생회",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2026-12-30T23:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQARsSJQZDkAOJl2itTQb6Oof2dxr51hikAqVvh6YguC6MCs-vS5uJkG9M_Iw",
+      "startedAt": "2026-12-31T07:40:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgBa4HQP1nWtuHmdoXxOqbP-mT4pU7gmzzrywTjcJu4AukdT5myVis1YeSGRc",
       "category": "기타",
       "news": [
         {
-          "title": "[사설] 제주대 학생들이 보여준 ‘진짜 탄핵’의 원칙",
-          "url": "https://www.chosun.com/opinion/editorial/2026/12/31/PYSO2V33MFEBDNUKNHDUPX5BRY/",
-          "source": "조선일보"
+          "title": "[단독]공무원 초과근무 인증, 1시간→2시간 완화...\"현장 불만 반영\"",
+          "url": "https://www.mt.co.kr/policy/2026/12/30/2026123015402031950",
+          "source": "머니투데이"
         },
         {
-          "title": "제주대 총학생회장 탄핵됐다···조희대 탄핵 규탄 결의안에 ‘규탄’ 표현 뺐다가 역풍",
-          "url": "https://www.khan.co.kr/article/202612301000001",
-          "source": "경향신문"
-        },
-        {
-          "title": "[한라일보 저녁잇슈] 2026년 12월 30일 제주뉴스",
-          "url": "https://app.ihalla.com/article.php?aid=1798619368794554121",
-          "source": "한라일보"
+          "title": "초과근무 1일 4시간 상한 폐지…월 57시간은 유지",
+          "url": "https://news.jkn.co.kr/post/1199853",
+          "source": "재경일보"
         }
       ]
     },
     {
-      "keyword": "북구",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2026-12-31T00:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOGoNDrofVf2W_fhtp1d3zaBMZRsESF4Wm873cunepK-UcaAZm813fDFQpYzg",
-      "category": "정치·사회",
+      "keyword": "김흥국",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-31T09:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4XYnofINvnvuWR_SVY6kcn8uDaLW0Mb3fdFt8WjqvfIokS7LN54H2k83FPvw",
+      "category": "기타",
       "news": [
         {
-          "title": "대구북구, 교통사고 잦은 교차로 4곳 개선…3.7억 투입",
-          "url": "https://www.newsis.com/view/NISX20261230_0003929495",
+          "title": "몰라보게 달라진 김흥국…남궁옥분 “자기 자리 잃어 안타까워” 싸늘한 여론",
+          "url": "https://www.mk.co.kr/news/culture/12247017",
+          "source": "매일경제"
+        },
+        {
+          "title": "'내란나비 오명' 김흥국, 극심한 탈모에 부은 얼굴 안타까운 근황..\"일자리 잃어\" [핫피플]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GBQTIYJYGYZGINRUMZSTOMJQMI/",
+          "source": "조선일보"
+        },
+        {
+          "title": "'정치 활동 중단 선언' 김흥국, 얼굴 부쩍 달라져…\"안타까워\"",
+          "url": "https://www.newsis.com/view/NISX20261231_0003931465",
           "source": "뉴시스"
-        },
-        {
-          "title": "대구 북구, 교통사고 잦은 교차로 손보고 도로 안전도 높였다",
-          "url": "https://www.pressian.com/pages/articles/2026123012134536704",
-          "source": "프레시안"
-        },
-        {
-          "title": "대구광역시 북구, 북구청네거리 외 3개소 교통환경 대폭 개선… 구민 생활 속 안심 통행 기반 구축",
-          "url": "https://www.mhns.co.kr/news/articleView.html?idxno=774070",
-          "source": "더쎈뉴스"
         }
       ]
     },
     {
-      "keyword": "타일러 오스틴",
+      "keyword": "홍수",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-31T09:00:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUyiX_hxDa0xeWsvCCMYN_UGJZ7XGUYyn874UiKG1quNPrTYfBWRPJ5vYqj0Q",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "[단독] 네팔 대홍수 실종 한국인 9명 중 2명 시신 확인…넉 달 만 수습",
+          "url": "https://news.jtbc.co.kr/article/NB12335690",
+          "source": "JTBC"
+        },
+        {
+          "title": "외교부 \"네팔 홍수 실종 한국인 9명 중 2명 시신 신원 확인\"",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10004495_36911.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "‘네팔홍수 실종자’ 한국인 2명 시신 찾았다…넉달만에 가족 품으로",
+          "url": "https://www.mk.co.kr/news/world/12246964",
+          "source": "매일경제"
+        }
+      ]
+    },
+    {
+      "keyword": "승리",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-31T08:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGpoB5k5Ss2s1odVPQsT4tyV30aP3pPUW0mPw0OCMpPsVV_lyybsUfVz6EXAA",
+      "category": "기타",
+      "news": [
+        {
+          "title": "아내 만삭인데…\"승리, 매주 유흥업소 다녔다\" 버닝썬 추가 폭로",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/31/2026123110593753150",
+          "source": "머니투데이"
+        },
+        {
+          "title": "승리 새 증언 나왔다…6억 파티에 모인 사람들, 버닝썬 연결고리?",
+          "url": "https://news.jtbc.co.kr/article/NB12335705",
+          "source": "JTBC"
+        },
+        {
+          "title": "승리, 만삭 아내 출산 앞두고..\"유흥업소 주3회 방문·생일파티 6억\" 폭로 등장 [스타이슈]",
+          "url": "https://www.starnewskorea.com/star/2026/12/31/2026123113543560412",
+          "source": "스타뉴스"
+        }
+      ]
+    },
+    {
+      "keyword": "골든스테이트 워리어스 대 휴스턴 로키츠",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-31T07:10:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRw0Wy5jWFgNpcFOwGpJacM5v4fu3OsskFSFNrjTVHxxFpHC0A4eOPXlmyCqCc",
+      "category": "기타",
+      "news": [
+        {
+          "title": "Warriors 106-105 Rockets (Dec 30, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910225",
+          "source": "ESPN"
+        },
+        {
+          "title": "Fantastic Finish: Warriors escape Rockets in thrilling fashion",
+          "url": "https://www.nba.com/watch/video/fantastic-finish-warriors-escape-rockets-in-thrilling-fashion",
+          "source": "NBA.com"
+        },
+        {
+          "title": "Yaxel Lendeborg, Warriors grind out 106-105 victory over Rockets",
+          "url": "https://www.goldenstateofmind.com/general/114509/yaxel-lendeborg-warriors-grind-out-106-105-victory-over-rockets",
+          "source": "Golden State Of Mind"
+        }
+      ]
+    },
+    {
+      "keyword": "배스킨라빈스",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-31T08:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR75p2XrGXds3t2S2l8XPHLqaaSOFdnqjHpJAUFQUzFx1E-hU72Q5P7U_P3Aco",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "배스킨라빈스, 1월 신제품에 초콜릿·츄러스 조합 적용",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612310954084228204ead0791_12",
+          "source": "로이슈"
+        },
+        {
+          "title": "배스킨라빈스, 새해 첫 이달의 맛 '초코 빠삭 츄러스' 출시",
+          "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256508",
+          "source": "넥스트데일리"
+        },
+        {
+          "title": "배스킨라빈스, '초코 빠삭 츄러스'→삼립, 옥천 단호박 디저트 출시",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=793872",
+          "source": "싱글리스트"
+        }
+      ]
+    },
+    {
+      "keyword": "경기일보",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-31T00:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRO91aRxcOtVBtmk7HMzwoToYC2pu91_E5wm6bp7A7SH3TV5tNgW-XWzdf3LRc",
+      "startedAt": "2026-12-31T08:20:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR06jYs5MkUFRbyOfyDuH-mBvo17uXhewwrsE_M3SSDGX0SGsl6Dquc2W_8nPA",
       "category": "스포츠",
       "news": [
         {
-          "title": "'깜짝, 미국 복귀' 홈런타자 오스틴, 아시아 떠나 친정팀 양키스와 마이너 계약…우타자 1루 백업 기대",
-          "url": "https://www.chosun.com/sports/world-baseball/2026/12/31/G44DKOJSMEYDCOJUMY2WENDCGE/",
-          "source": "조선일보"
+          "title": "[오늘의 운세/12월 31일]",
+          "url": "https://www.donga.com/news/Culture/article/all/20261231/135294600/2",
+          "source": "동아일보"
         },
         {
-          "title": "데뷔전에서 저지와 백투백 홈런 때렸던 유망주, 친정 양키스 컴백",
-          "url": "https://www.mk.co.kr/news/sports/12245929",
-          "source": "매일경제"
+          "title": "2026년 12월 30일, 오늘의 띠별 운세 [인포그래픽]",
+          "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251687",
+          "source": "시선뉴스"
         },
         {
-          "title": "\"아시아 안 가요\" 깜짝뉴스, KBO행 그저 루머였다, 고환암 이겨낸 거포 친정 뉴욕 양키스 '전격 복귀'",
-          "url": "https://www.sportschosun.com/baseball/2026-12-30/202612300100173970012963",
-          "source": "스포츠조선"
+          "title": "[오늘의 운세] 2026년 12월 31일 별자리 운세",
+          "url": "https://www.ytn.co.kr/_ln/0121_202612310000000002",
+          "source": "YTN"
         }
       ]
     },
     {
-      "keyword": "이상일",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-31T01:00:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz5iDudMq3l-aUICRQxL7m5zD1txYkNWAr859vPcjQvAjnqqz4Uwu0hjdRI0w",
+      "keyword": "항공기",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-31T07:20:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q",
       "category": "기타",
       "news": [
         {
-          "title": "용인시, 민선 9기 공약사업 206건 확정",
-          "url": "https://www.yna.co.kr/view/AKR20261231049700061",
+          "title": "아메리칸항공, 상승…여객기 이번주 첫 쿠바 영공 통과",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01423526645684096",
+          "source": "마켓인"
+        },
+        {
+          "title": "美공습에 닫혔던 쿠바 하늘길 다시 열린다…美항공기도 통과 재개",
+          "url": "https://www.news1.kr/world/latin-america/6403841",
+          "source": "뉴스1"
+        },
+        {
+          "title": "미군 하바나 공습 이후 아메리칸항공그룹 항공기, 쿠바 상공 첫 통과",
+          "url": "https://kr.investing.com/news/economy-news/article-2221108",
+          "source": "Investing.com 한국어"
+        }
+      ]
+    },
+    {
+      "keyword": "international adoption",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-31T08:40:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVvMhqc7kZdodQ51b7Rn-xkwiDqQ_9Jx3umjyGEdCEYACpJ_AyilWKxHyVBXY",
+      "category": "기타",
+      "news": [
+        {
+          "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+          "url": "https://www.bbc.com/news/articles/cqkggzx1818ro",
+          "source": "BBC"
+        },
+        {
+          "title": "South Korea’s foreign adoptions fall to 0 for the first time in decades",
+          "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156",
+          "source": "AP News"
+        },
+        {
+          "title": "South Korea curbs adoption",
+          "url": "https://www.yahoo.com/news/world/articles/south-korea-curbs-adoption-170531193.html",
+          "source": "Yahoo"
+        }
+      ]
+    },
+    {
+      "keyword": "보신각",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-31T08:20:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmxwBRB3WQsznA0hJ2XyJu_-Grc9pjzyoArLDr-EHw81KGajX2mC1G2GSeFyU",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "韓총리, 전국 한파·대설 예보에 \"취약계층 보호에 만전\"",
+          "url": "https://www.yna.co.kr/view/AKR20261231105300001",
           "source": "연합뉴스"
         },
         {
-          "title": "용인특례시, 민선 9기 공약사업 206건 실천계획 확정·공개",
-          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340572",
-          "source": "인천일보"
+          "title": "경찰, 연말연시 행사 안전 관리에 1만 2천 명 배치",
+          "url": "https://imnews.imbc.com/replay/2026/nw1700/article/10004502_36981.html",
+          "source": "MBC 뉴스"
         },
         {
-          "title": "용인특례시, 공세탑실·풍1동 골목형상점가 지정…총 39곳으로 확대",
-          "url": "https://www.kyeonggi.com/article/20261229580185",
-          "source": "경기일보"
-        }
-      ]
-    },
-    {
-      "keyword": "happy new year",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-31T00:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUzH8aDNMqdw5MJI_ZWckqcruTRM2ebBI8zcMMPoz-t6wrjbQ8k3HibEjMje8",
-      "category": "기타",
-      "news": [
-        {
-          "title": "Weekend Outlook: Happy New Year!",
-          "url": "https://www.iberkshires.com/story/84818/Weekend-Outlook-Happy-New-Year-.html",
-          "source": "iBerkshires.com"
-        },
-        {
-          "title": "North Adams: Fresh Start theme planned for First Friday",
-          "url": "https://www.berkshireeagle.com/community-news/north-adams-fresh-start-theme-planned-for-first-friday/5707991",
-          "source": "Berkshire Eagle"
-        },
-        {
-          "title": "Happy New Year? Why you feel sad on New Year's Eve",
-          "url": "https://www.usatoday.com/story/life/health-wellness/mental-health/why-do-i-feel-so-sad-on-new-years-eve/93024855007/",
-          "source": "USA Today"
-        }
-      ]
-    },
-    {
-      "keyword": "광주광역시",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-31T00:30:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTp4ViCdisvHib3od6GwEu9rEODG59Nt_L0EX72y6Fm5NwvXSe82UQRo4mqV18",
-      "category": "기타",
-      "news": [
-        {
-          "title": "울산시, '고유가 피해지원금 집행' 우수기관에 선정",
-          "url": "https://www.yna.co.kr/view/AKR20261231026200057",
-          "source": "연합뉴스"
-        },
-        {
-          "title": "장성군, 행안부 지역사랑상품권 운영 평가 ‘최우수’선정",
-          "url": "https://www.viva100.com/article/20261230500205",
-          "source": "브릿지경제"
-        },
-        {
-          "title": "진천군, 민생경제 3개 분야 우수 평가…특교세 5억 원 확보",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797325",
-          "source": "국제뉴스"
+          "title": "‘제야의 종’ 보러 간다면…오늘 오후 6시부터 보신각 일대 13시간 차량 통제",
+          "url": "https://www.donga.com/news/Society/article/all/20261231/135297157/1",
+          "source": "동아일보"
         }
       ]
     }
