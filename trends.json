@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T18:29:45.779Z",
+  "updatedAt": "2027-01-01T00:06:28.402Z",
   "summary": [
     {
       "category": "기타",
-      "count": 6
+      "count": 5
     },
     {
       "category": "연예",
       "count": 2
     },
     {
-      "category": "생활·날씨",
-      "count": 1
+      "category": "스포츠",
+      "count": 2
     },
     {
       "category": "경제",
@@ -20,236 +20,252 @@
   ],
   "items": [
     {
-      "keyword": "새해 첫날",
-      "traffic": "200000+",
-      "trafficValue": 200000,
-      "startedAt": "2026-12-31T15:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtzmada2fW1I8nfmWpKzvWUQTyBsXpf--1Y5WLmRuWQ4XUkhMeLLHrZiT0UKE",
-      "category": "생활·날씨",
+      "keyword": "공연",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2026-12-31T22:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSU2LZ6qz_C2bSV67yvnNXm92HtdyWWxYYCxrWLB9S7VdjSc4mp6wmeJHtK_J4",
+      "category": "연예",
       "news": [
         {
-          "title": "새해 연휴 꽁꽁… 서울 오늘 체감 영하 23도",
-          "url": "https://www.donga.com/news/Society/article/all/20261231/135300750/2",
-          "source": "동아일보"
+          "title": "“비 미얀마 공연 취소하라”…논란 속 새해맞이 공연 진행",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8753449",
+          "source": "KBS 뉴스"
         },
         {
-          "title": "[날씨] 새해 첫날부터 한파 기승…강추위 속 서쪽 폭설",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101015321A3y",
-          "source": "연합뉴스TV"
+          "title": "가수 비, ‘군부 미화’ 공연 출연 강행… 유엔 보고관 “피 묻은 돈 받았다”",
+          "url": "https://www.chosun.com/international/us/2027/01/01/B2GAD4CVOBDVXH2DYMTW5RKIHI/",
+          "source": "조선일보"
         },
         {
-          "title": "경기도, 연말연시 강설·강추위에 '비상 1단계' 가동",
-          "url": "https://www.yna.co.kr/view/AKR20261231096700061",
-          "source": "연합뉴스"
+          "title": "비, '공연취소' 항의에도 미얀마行..소속사 '연락두절'[Oh!쎈 이슈]",
+          "url": "https://www.koreadaily.com/article/20261230175853152",
+          "source": "미주중앙일보"
         }
       ]
     },
     {
-      "keyword": "주가",
+      "keyword": "골프",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "startedAt": "2026-12-31T15:30:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvU3RtFvobKiAUJKime8k9sFoDvwwMTRV_t8g32RvmfIgrGFccA_fr5aO1yt8",
+      "startedAt": "2026-12-31T21:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiSL8Lws6DAsiLerRkvzvq0LC0jxj28krUtWGzAsTSNf1RE84Ki84VPIUbsbM",
+      "category": "스포츠",
+      "news": [
+        {
+          "title": "'양처럼 세계 초원을 누빈다'…'양띠 골프스타'",
+          "url": "https://view.asiae.co.kr/article/2026123110324832121",
+          "source": "아시아경제"
+        },
+        {
+          "title": "2026년 큰 성장, 2027년이 더 기대되는 '양띠 골퍼' 김민선7… \"내년 LPGA 데뷔, 더 과감하게 도전해보겠다\"",
+          "url": "https://www.smartbizn.com/news/articleView.html?idxno=163900",
+          "source": "스마트비즈"
+        },
+        {
+          "title": "[신년기획①] ‘일본여자골프는 왜 강해졌나’ 코스 세팅에서 시작된 변화",
+          "url": "https://www.widesports.co.kr/news/articleView.html?idxno=31813",
+          "source": "와이드스포츠"
+        }
+      ]
+    },
+    {
+      "keyword": "노현정",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2026-12-31T22:20:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGbaaHyzSpsGQP_JeZz-YN3aP9O-dqILGvxURSiaax95pgl9VYaoEP-vNZ03U",
+      "category": "연예",
+      "news": [
+        {
+          "title": "‘현대家 며느리’ 노현정, 은퇴 20년 만에 전격 복귀… 유튜버 된다",
+          "url": "https://www.chosun.com/entertainments/celebrity/2026/12/29/MQ2DINZTGE2WKN3FMEYDOYRZGQ/",
+          "source": "조선일보"
+        },
+        {
+          "title": "[티조챗] '재벌 며느리' 왜 유튜버 됐나…집에 회사까지 넘어간 '현대 노현정' 행보 '화제'",
+          "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190119.html",
+          "source": "TV조선뉴스"
+        },
+        {
+          "title": "현대家 결혼 후 방송 떠났던 노현정…20년 만에 '깜짝 행보'",
+          "url": "https://www.hankyung.com/article/202612298893H",
+          "source": "한국경제"
+        }
+      ]
+    },
+    {
+      "keyword": "유현조",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-31T22:30:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfJ30x0KMSk21SEDCJ3iICQ_bB0-yBEAP8stgBN0MnGOz3GBG2hBFKM9zL_zY",
+      "category": "기타",
+      "news": [
+        {
+          "title": "\"일단 부딪혀볼래요\" 닥공여왕의 LPGA 출사표",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01118486648593456&mediaCodeNo=257",
+          "source": "이데일리"
+        },
+        {
+          "title": "[A-포커스] 그린 적중률 1위와 최저타수 1위, 왜 달랐을까",
+          "url": "https://www.asportstv.kr/news/articleView.html?idxno=2545",
+          "source": "https://www.asportstv.kr/"
+        },
+        {
+          "title": "[오늘의 운세/1월 1일]",
+          "url": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
+          "source": "동아일보"
+        }
+      ]
+    },
+    {
+      "keyword": "나스닥 100",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2026-12-31T22:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6W-gWcyqsJoPi5RE0xPbiNWvIqlre-LJ0YPjZheD0Xqjm07yST3oKHjMRLw4",
       "category": "경제",
       "news": [
         {
-          "title": "中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/",
-          "source": "조선일보"
+          "title": "\"타임폴리오 美지수 액티브 ETF, 4년 연속 비교지수 수익률 상회\"",
+          "url": "https://www.yna.co.kr/view/AKR20261231075000008",
+          "source": "연합뉴스"
         },
         {
-          "title": "스페이스X, 램리서치, 크라우드스트라이크 外",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01823686645684096",
-          "source": "마켓인"
+          "title": "환율에 갇힌 美 증시 수익률…타임폴리오, 종목 교체로 '돌파'",
+          "url": "https://www.fnnews.com/news/202612311505335799",
+          "source": "파이낸셜뉴스"
         },
         {
-          "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
-          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958",
-          "source": "YTN 사이언스"
+          "title": "타임폴리오 'TIME 미국나스닥100·S&P500액티브 ETF', 4년 연속 비교지수 상회",
+          "url": "https://core.asiae.co.kr/article/2026123110562260684",
+          "source": "아시아경제"
         }
       ]
     },
     {
-      "keyword": "황정음",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "startedAt": "2026-12-31T15:00:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDa7C-GewEMxqeFN9-rnU_TTbpUU-d0haRoi4dSZwptWrxfwYiqr792JMzR0M",
-      "category": "기타",
-      "news": [
-        {
-          "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
-          "url": "https://www.sedaily.com/article/20133108",
-          "source": "서울경제"
-        },
-        {
-          "title": "황정음, '예쁜 후배들' 속출에 위기감 \"내가 제일 예쁜줄..연기로 승부해야\"",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/HFSGEMZZGQ3WIY3GHA4TANJVMQ/",
-          "source": "Chosunbiz"
-        },
-        {
-          "title": "황정음, 두 아들 키우다 빠진 살…그 두 아들과 네 끼 먹고 다시 찌웠다",
-          "url": "https://www.mk.co.kr/news/entertain/12246625",
-          "source": "매일경제"
-        }
-      ]
-    },
-    {
-      "keyword": "new year's day",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-31T16:10:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6W7TjwsA3HnaUghWr93Y84YzxYHoltBhQSLRLShVt6YHY-BNBxAC-JtAL5Z8",
-      "category": "기타",
-      "news": [
-        {
-          "title": "Retailers and Banks Adjust Hours for New Year's Eve 2026",
-          "url": "https://cwibc.co.id/en/new-years-eve-store-hours-2026",
-          "source": "cwibc.co.id"
-        },
-        {
-          "title": "What’s open and closed on New Year’s Day 2027?",
-          "url": "https://www.livenowfox.com/news/stores-open-closed-new-years-day-2027",
-          "source": "LiveNOW from FOX"
-        },
-        {
-          "title": "Is Walmart open on New Year’s Day 2027? Store hours & more",
-          "url": "https://www.al.com/news/2026/12/is-walmart-open-on-new-years-day-2027-store-hours-more.html",
-          "source": "AL.com"
-        }
-      ]
-    },
-    {
-      "keyword": "이상미",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-31T15:20:00.000Z",
-      "picture": "",
-      "category": "기타",
-      "news": []
-    },
-    {
-      "keyword": "디스패치",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2026-12-31T15:10:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk",
-      "category": "연예",
-      "news": [
-        {
-          "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
-          "url": "https://www.mk.co.kr/news/entertain/12246832",
-          "source": "매일경제"
-        },
-        {
-          "title": "2027년 1월 1일 디스패치 첫 열애설 주인공은? 역대 커플·보도 시간 보니",
-          "url": "https://www.ajunews.com/view/20261229151851100",
-          "source": "아주경제"
-        },
-        {
-          "title": "디스패치 2027년 신년 열애 보도, 공식 예고 없어",
-          "url": "https://www.jejutwn.com/news/article.html?no=466252",
-          "source": "제주교통복지신문"
-        }
-      ]
-    },
-    {
-      "keyword": "오늘",
+      "keyword": "이경실",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2026-12-31T15:10:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc",
+      "startedAt": "2026-12-31T22:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4kH-xPgYY6swtMh_plzX8kKdDGN5JpYV3U-RY7tEd5Q3B-_zs9CxRxdSz07M",
       "category": "기타",
       "news": [
         {
-          "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
-          "url": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
-          "source": "조선일보"
+          "title": "이경실, '코 성형' 전 사진 보니..확 달라진 분위기 \"콧방울 달라\"",
+          "url": "https://www.sportschosun.com/entertainment/2026-12-31/202612310100180600013664",
+          "source": "스포츠조선"
         },
         {
-          "title": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
-          "url": "https://www.namdonews.com/news/articleView.html?idxno=933500",
-          "source": "남도일보"
+          "title": "이경실, 22세 코 성형 전 사진 공개… 이번엔 “광대를 좀 깎을까요?” 폭탄 발언",
+          "url": "https://www.bntnews.co.kr/article/view/bnt202612310229",
+          "source": "bnt뉴스"
         },
         {
-          "title": "[부산일보 오늘의 운세]2027년 1월 2일(음 11월 25일)",
-          "url": "https://www.busan.com/view/busan/view.php?code=2026123113313135957",
-          "source": "부산일보"
+          "title": "이경실, 코 성형했다…수술 전 20대 사진 쿨하게 공개 \"콧방울 달라\" (마이스킨)",
+          "url": "https://www.xportsnews.com/article/2234245",
+          "source": "엑스포츠뉴스"
         }
       ]
     },
     {
-      "keyword": "멜론",
+      "keyword": "강성형",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-31T15:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfV24L4ikwM-GcD4uRdbLG9tjU-BAzGLCBCcgZuRkSlTWSY0mYTj5J4MtpeQA",
-      "category": "기타",
+      "startedAt": "2026-12-31T23:00:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7aKLAvWmHJUy1_3Wx5avgPC6Hku3MYtqduyYwuGuvUTL7E0nd_Nwe9Cm1rFY",
+      "category": "스포츠",
       "news": [
         {
-          "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
-          "url": "https://www.mk.co.kr/news/hot-issues/12246671",
-          "source": "매일경제"
-        },
-        {
-          "title": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=856149",
+          "title": "‘서브 1위·통산 5868득점’ 황연주 은퇴식…도로공사, 현대건설 꺾고 5연승",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856601",
           "source": "제민일보"
         },
         {
-          "title": "김설현 \"아직도 민희에서 벗어나지 못해\"..명장면은 '군부대 공연신'",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MYYDGYJZGUZWMYJRMJTGGMLBME/",
-          "source": "조선일보"
+          "title": "[사진]문정원, '승리가 보인다'",
+          "url": "https://biz.chosun.com/sports/sports_photo/2026/12/31/GVSDEMJYMU4GIOBQHA3TMZTDHE/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "'2027년을 향해'",
+          "url": "https://nwww.newsis.com/view/NISI20261231_0002339038",
+          "source": "뉴시스"
         }
       ]
     },
     {
-      "keyword": "이찬원",
+      "keyword": "새해 첫날 인사",
       "traffic": "200+",
       "trafficValue": 200,
-      "startedAt": "2026-12-31T15:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628",
+      "startedAt": "2026-12-31T23:00:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrmEXHUPtWAS_8k81eUoULeCK19RbndtBptb9rC8KmfMjRPhoT_QrhcJHLaLc",
       "category": "기타",
       "news": [
         {
-          "title": "마스터 예심 眞에 권태하... 장르 파괴 \"국보급 목소리\"",
-          "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
-          "source": "조선일보"
+          "title": "[영상구성] 정미년 새해가 밝았습니다…새해 인사",
+          "url": "https://www.yna.co.kr/view/MYH20270101003900038",
+          "source": "연합뉴스"
         },
         {
-          "title": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
-          "url": "https://www.etoday.co.kr/news/view/2667350",
-          "source": "이투데이"
+          "title": "2027년 희망찬 새출발...스타들의 신년인사",
+          "url": "https://www.ytn.co.kr/_cs/_ln_0106_202701010715481270_005.html",
+          "source": "YTN"
         },
         {
-          "title": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
-          "url": "https://www.mk.co.kr/news/entertain/12247555",
-          "source": "매일경제"
+          "title": "\"새해 카톡 뭐라고 보내지?\"…부모님부터 직장 상사·친구까지 대상별 인사말",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798034",
+          "source": "국제뉴스"
         }
       ]
     },
     {
-      "keyword": "이도현",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2026-12-31T15:10:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQudsjvs-DirILQfc3396Ty25uT_-EBTPYPIUsAN6gB3jHjbC4CmOtZevNKSsM",
-      "category": "연예",
+      "keyword": "s&p 500",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2026-12-31T22:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTro5Q1B8iC7V8L9mHDoDRUH6KJD7oWCGZJvQJwIYB90dInHltKVuA8G_S7PqI",
+      "category": "기타",
       "news": [
         {
-          "title": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
-          "url": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/",
-          "source": "조선일보"
+          "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9499905/your-sp-500-index-fund-doesnt-own-spacex-or-anthropic-heres-my-estimate-of-the-cost-so-far-on-every-10000/",
+          "source": "The Globe and Mail"
         },
         {
-          "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
-          "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
-          "source": "YTN"
+          "title": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.",
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA-Q/pressreleases/9444113/spacex-is-worth-2-trillion-but-isn-t-in-the-sp-500-here-s-what-it-needs-to-get-in/",
+          "source": "The Globe and Mail"
         },
         {
-          "title": "고우진, 영화 ‘남벌’ 합류… 조승연과 형제 호흡",
-          "url": "https://sports.donga.com/ent/article/all/20261229/135287503/1",
-          "source": "스포츠동아"
+          "title": "SpaceX, worth about $2 trillion, cannot join the S&P 500 before June 12, 2027",
+          "url": "https://primexbt.com/news/spacex-worth-about-2-trillion-cannot-join-the-sp-500-before-june-12-2027",
+          "source": "PrimeXBT"
+        }
+      ]
+    },
+    {
+      "keyword": "오산시",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "startedAt": "2026-12-31T22:50:00.000Z",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPWqnnEPcN8FsYuClJMCHnoop0YUK0vooNCbbCoWclB6Q_BqlvA3qwQ_JcjjM",
+      "category": "기타",
+      "news": [
+        {
+          "title": "오산시, 세외수입 담당자 27명 실무교육…부과·징수 역량 강화",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=727368",
+          "source": "뉴스타운"
+        },
+        {
+          "title": "삼척시 민원처리 우수부서·공무원 포상",
+          "url": "https://www.kado.net/news/articleView.html?idxno=2093944",
+          "source": "강원도민일보"
+        },
+        {
+          "title": "오산시, 세외수입 업무 담당자 27명 실무교육…부과·징수 오류 줄인다",
+          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436219",
+          "source": "웹이코노미"
         }
       ]
     }
