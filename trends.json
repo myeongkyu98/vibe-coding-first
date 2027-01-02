@@ -1,281 +1,237 @@
 {
-  "updatedAt": "2027-01-02T03:11:22.278Z",
+  "updatedAt": "2027-01-02T11:11:41.716Z",
   "summary": [
     {
       "category": "기타",
-      "count": 3
+      "count": 7
     },
     {
-      "category": "경제",
+      "category": "IT·과학",
       "count": 2
     },
     {
       "category": "정치·사회",
-      "count": 2
-    },
-    {
-      "category": "연예",
-      "count": 1
-    },
-    {
-      "category": "생활·날씨",
-      "count": 1
-    },
-    {
-      "category": "스포츠",
       "count": 1
     }
   ],
   "items": [
     {
-      "keyword": "박보영",
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "startedAt": "2027-01-02T01:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYGyhvT2pjiunrG0XxLWe0DSwQJa2oYXVEQHdVJtBRX1R71YoGmeM3wQnkvgM",
-      "category": "연예",
-      "news": [
-        {
-          "title": "박보영♥공명 열애설..2027년 첫 커플 \"크리스마스 이브도 함께\"",
-          "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/MVSGGOLCGEYGCOJVMIZTEZLFGM/",
-          "source": "조선일보"
-        },
-        {
-          "title": "배우 박보영, 4살 연하 공명과 열애설…새해 첫 커플 탄생 ’주목’",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20270102114235sHV",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "[단독] \"진짜, 멍뭉커플이 탄생했다\"…박보영♥공명, 연상연하 데이트",
-          "url": "https://www.dispatch.co.kr/2352929",
-          "source": "디스패치"
-        }
-      ]
-    },
-    {
-      "keyword": "비트코인",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "startedAt": "2027-01-02T01:40:00.000Z",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLskA785L5WtvW-O0mYfZ4IwenM9g1s_huXnO4OCcdK86Bfx27X80OpBapD1g",
-      "category": "경제",
-      "news": [
-        {
-          "title": "양자컴퓨터 대비 나선 블록체인…기존 지갑도 보호될까 [e가상자산]",
-          "url": "https://www.etoday.co.kr/news/view/2667466",
-          "source": "이투데이"
-        },
-        {
-          "title": "비트코인 웨이스톤, 양자 대응 새 주소에도 기존 서명 허용…개발진 한발 물러섰다",
-          "url": "http://www.jemin.com/news/articleView.html?idxno=856647",
-          "source": "제민일보"
-        },
-        {
-          "title": "스트래티지·코인베이스, 양자컴퓨팅 우려 완화에 개장전↑",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03919606645684096",
-          "source": "마켓인"
-        }
-      ]
-    },
-    {
-      "keyword": "추경호",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2027-01-02T01:40:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlwaZiFdCJLNu6ImXH3hnhExxl6ACdVqPpg1f90AZ2Sj39xpAwrVo1tgvLtpo",
+      "keyword": "정동원",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "startedAt": "2027-01-02T08:30:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzHWrBtv-YeK0wIRT0ASBc-cwuF0pc3oF3luRJQrzW1j4r_GxD7PSwGqRGG_c",
       "category": "기타",
       "news": [
         {
-          "title": "[동정] 추경호 대구광역시장",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798920",
-          "source": "국제뉴스"
+          "title": "군 복무 중인 정동원, 새해 팬들에게 인사…\"제 자리에서 건강하게 잘 지낼게요\"",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000102597",
+          "source": "전남일보|진일보"
         },
         {
-          "title": "[신년사] 추경호 \"민생경제 살려 살림살이 나아지게 할 것\"",
-          "url": "https://www.news1.kr/local/daegu-gyeongbuk/6402800",
-          "source": "뉴스1"
+          "title": "'해병대 입대' 정동원 맞아? 176cm 늠름한 캡틴 코리아..전역까지 단 7개월",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/MI2TMOJUMZSDKYRSMVSGGZJRHA/",
+          "source": "Chosunbiz"
         },
         {
-          "title": "[2026 송년사] 추경호 대구시장 “시민이 행복하고 청년이 꿈꾸는 대구 만들겠다”",
-          "url": "https://www.newscj.com/news/articleView.html?idxno=3462172",
-          "source": "천지일보"
+          "title": "‘해병대 상병’ 정동원, 군복 셀카 공개…한층 늠름해진 모습",
+          "url": "https://www.mk.co.kr/news/hot-issues/12248023",
+          "source": "매일경제"
         }
       ]
     },
     {
-      "keyword": "강원도민일보",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "startedAt": "2027-01-02T01:30:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkJVxVtYHra_MNBooOqqdb078iD_SqMuyyLnApW4nYaW7ZPH1WxlaVckRhugw",
-      "category": "생활·날씨",
+      "keyword": "ตรวจหวย",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2027-01-02T08:40:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnPitGO9BCRaN2ramY6YIrGEEElTZq7N0cEqkd5l8cNcgoH50qQLOcOwSoNrs",
+      "category": "기타",
       "news": [
         {
-          "title": "영하 14도에도 36만명 몰려…2027년 ‘정미년’ 첫날 풍경",
-          "url": "https://news.jtbc.co.kr/article/NB12335886",
-          "source": "JTBC"
+          "title": "สถิติหวยงวดปีใหม่ 2 มกราคม และ 30 ธันวาคม ย้อนหลัง 20 ปี ก่อนหวยออก 2/1/70",
+          "url": "https://www.sanook.com/news/9916686/",
+          "source": "Sanook"
         },
         {
-          "title": "춘천에 솟아오르는 일출",
-          "url": "https://www.yna.co.kr/view/PYH20270101054700062",
+          "title": "ลอตเตอรี่พลัส แตกอีก 54 ล้าน! ผู้โชคดีถูกรางวัลที่ 1 ทั้งหมดมีจำนวน 7 คน รวม 9 ใบ",
+          "url": "https://today.line.me/th/v3/article/LXoYylM",
+          "source": "LINE TODAY"
+        },
+        {
+          "title": "ตรวจหวย-สลากกินแบ่งรัฐบาล งวดประจำวันที่ 2 ม.ค.70",
+          "url": "https://ejan.co/en/lotto/news-2-70",
+          "source": "อีจัน"
+        }
+      ]
+    },
+    {
+      "keyword": "ces",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "startedAt": "2027-01-02T07:50:00.000Z",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjK_EQ_CeYhx_525yDe4NAP0mzAbfDGIkhjC6X6QA3A-w4l_i1AhVjYeodY-A",
+      "category": "IT·과학",
+      "news": [
+        {
+          "title": "What to expect at CES 2027",
+          "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+          "source": "The Verge"
+        },
+        {
+          "title": "2027 will be the year of the AI gadget",
+          "url": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?syn-25a6b1a6=1",
+          "source": "Financial Times"
+        },
+        {
+          "title": "Humanoid Robots Will Take Over CES 2027. The 1 Stock I'd Buy Before the Show -- and the 1 I'd Avoid.",
+          "url": "https://www.fool.com/investing/2027/01/01/humanoid-robots-will-take-over-ces-2027-the-1-stock-id-buy-before-the-show-and-the-1-id-avoid/",
+          "source": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "keyword": "영종도",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "startedAt": "2027-01-02T08:30:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdEmsc-dAnGNAfFM63oPWB416XmVjraEyRb-pw7uXMH77MF4hXSSg_oPyrank",
+      "category": "정치·사회",
+      "news": [
+        {
+          "title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
+          "url": "https://www.yna.co.kr/view/AKR20270102011800065",
           "source": "연합뉴스"
         },
         {
-          "title": "강추위 뚫고 솟은 새해 첫 해‥\"올해 행복하길\"",
-          "url": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004717_37004.html",
+          "title": "한밤중 인천 영종도 복합리조트서 불‥다친 사람 없어",
+          "url": "https://imnews.imbc.com/news/2027/society/article/10004788_36918.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "인천 영종 복합리조트 전시시설 화재…외벽 그을리고 분전함 불타",
+          "url": "https://www.kyeonggi.com/article/20270102580020",
+          "source": "경기일보"
+        }
+      ]
+    },
+    {
+      "keyword": "보험",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2027-01-02T09:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzAmOr6dXdwAqrfZtgBfkIlEDbZYp24G1KJvDjA_NASWPfC1r03e652LJRWE4",
+      "category": "기타",
+      "news": [
+        {
+          "title": "새해 18세 청년 첫 국민연금 보험료 지원…군 복무기간 가입 인정",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979113",
+          "source": "대한민국 정책브리핑"
+        },
+        {
+          "title": "우유팩 분리배출부터 혼인신고 지원금까지…2027년 달라지는 생활 정보",
+          "url": "https://www.khan.co.kr/article/202701011100001",
+          "source": "경향신문"
+        },
+        {
+          "title": "[영상] “연차 이틀 쓰고 9일 쉰다”…2027년 직장인이 알아야 할 변화들",
+          "url": "https://www.kyeonggi.com/article/20261231580163",
+          "source": "경기일보"
+        }
+      ]
+    },
+    {
+      "keyword": "한동훈",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "startedAt": "2027-01-02T09:30:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOMeRyZcB_l0VoY7U2HqiFbsjYsPNHihbfIpZgOXV3UVkGxNO6qBig_2YfOiY",
+      "category": "기타",
+      "news": [
+        {
+          "title": "장동혁 “당 살만하니 나가라 하는것, 韓 복당해도 재징계”",
+          "url": "https://www.donga.com/news/Politics/article/all/20270101/135304503/2",
+          "source": "동아일보"
+        },
+        {
+          "title": "“장동혁의 194㎞ 행진, 한동훈을 죽이러 가는 길이었다”",
+          "url": "https://weekly.khan.co.kr/article/202701021747001",
+          "source": "주간경향"
+        },
+        {
+          "title": "윤상현 \"국민의힘, '계엄 사과' 청년 요구에 분명히 답해야\"",
+          "url": "https://imnews.imbc.com/news/2027/politics/article/10004698_36911.html",
           "source": "MBC 뉴스"
         }
       ]
     },
     {
-      "keyword": "밀워키 대 필라데피아",
+      "keyword": "무역수지",
       "traffic": "500+",
       "trafficValue": 500,
-      "startedAt": "2027-01-02T01:20:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1Cvm5fyrofMu-kIOqKDwU441ZXFlUWRe2Kfhr-URq7X2Z_RlBHJl3o74PNTw",
-      "category": "기타",
+      "startedAt": "2027-01-02T08:50:00.000Z",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbAUtfRLJQw6Gzw_b2XFqPhz3LPJDpz9ITRlaNtv0cFz4IiCy10Uv61s7wHYY",
+      "category": "IT·과학",
       "news": [
         {
-          "title": "76ers at Bucks: New Year's Day Game Preview and Injury Report",
-          "url": "https://sixers.com/news/sixers-at-bucks-game-preview-injury-report-and-how-to-watch-01-01-27",
-          "source": "NBA.com"
+          "title": "물건 팔아 돈 벌던 일본이 달라졌다…310조 흑자 전망 나온 이유",
+          "url": "https://www.hankyung.com/article/2027010257937",
+          "source": "한국경제"
         },
         {
-          "title": "Sixers look to complete successful road trip in Milwaukee",
-          "url": "https://www.libertyballers.com/76ers-game-previews/104876/philadelphia-76ers-sixers-look-finish-off-successful-road-trip-milwaukee-bucks-nba",
-          "source": "Liberty Ballers"
-        },
-        {
-          "title": "Edgeceombe out for Sixers-Bucks following Booker's flagrant foul",
-          "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/vj-edgecombe-injury-update-devin-booker-flagrant-foul-sixers-vs-bucks/777981/",
-          "source": "NBC Sports Philadelphia"
-        }
-      ]
-    },
-    {
-      "keyword": "부사관",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2027-01-02T01:50:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwrGPKlmv70dIOhfrlY0_0KQIrGtgewgfyTTvjlZB6gVVmpF_CrXqUGWKFitM",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "하사 1호봉 월평균 보수 300만 원 넘긴다…동원훈련비도 13만 원",
-          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979125&pWise=sub&pWiseSub=R6",
-          "source": "대한민국 정책브리핑"
-        },
-        {
-          "title": "2박 3일 동원훈련 참가비 약 13만 원…올해부터 바뀌는 병역 제도",
-          "url": "https://mobile.kbs.co.kr/news/view.do?ncd=8753591",
-          "source": "KBS 뉴스"
-        },
-        {
-          "title": "[새해 달라지는 것 - 국방·병무]초급 장교·부사관 보수, 공무원보다 높은 5.9% ↑",
-          "url": "https://www.khan.co.kr/article/202612312024005",
-          "source": "경향신문"
-        }
-      ]
-    },
-    {
-      "keyword": "송미령",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "startedAt": "2027-01-02T01:40:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXZUH5KtiuBcUfT0TZqmdnRXzWCObxzY3EPWjZh0MuvyJcKSlfGgNAC7qX-_0",
-      "category": "정치·사회",
-      "news": [
-        {
-          "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
-          "url": "https://www.yna.co.kr/view/AKR20261231082300030",
+          "title": "\"日 무역수지 6년연속 적자…올해 경상수지 최대 흑자 전망\"",
+          "url": "https://www.yna.co.kr/view/AKR20270102031200073",
           "source": "연합뉴스"
         },
         {
-          "title": "[2027 신년사] 농식품부 장관 “농지 조사 후속 조치, 영농 활동 지장 없도록”",
-          "url": "https://biz.chosun.com/policy/policy_sub/2027/01/01/EHNYC5HU7VFOTF64BIQDOMC2Z4/",
-          "source": "Chosunbiz"
-        },
-        {
-          "title": "[신년사] 19세기 농정철학 꺼내 든 송미령 장관…“농업환경 변해도 본질 그대로”",
-          "url": "https://www.metroseoul.co.kr/article/20270101500078",
-          "source": "메트로신문"
+          "title": "[글로벌 이슈 & 분석]일본 무역수지 6년 연속 적자…“반도체 소부장 집중 한계, 한국과 대조적”",
+          "url": "https://www.koreapost.co.kr/news/articleView.html?idxno=90965",
+          "source": "코리아포스트 한글판"
         }
       ]
     },
     {
-      "keyword": "광명시",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2027-01-02T02:00:00.000Z",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgcLQ76fPGK-0eOkqJV57VOmmgquvsfZFq9-KaTgxWMio9Lpv1V-ONUSG9oMw",
-      "category": "스포츠",
-      "news": [
-        {
-          "title": "롯데 옮기면 프로야구 5개 팀이 돔 안방",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.22002010432",
-          "source": "국제신문"
-        },
-        {
-          "title": "스포츠·공연 복합형 돔구장 건립 후보지, 부산·인천 선정",
-          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979126&pWise=main&pWiseMain=A5",
-          "source": "대한민국 정책브리핑"
-        },
-        {
-          "title": "북항에 대형 돔구장 건립…사업비 등 관건",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8753696",
-          "source": "KBS 뉴스"
-        }
-      ]
-    },
-    {
-      "keyword": "익산시",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "startedAt": "2027-01-02T01:30:00.000Z",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFQWfith1nSnL5a8LPVrNU6QB-aozv5EuTtilzvlH8QgzspDz23V4jpqeLsmQ",
+      "keyword": "별이 빛나는 밤",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2027-01-02T10:00:00.000Z",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5vT8eoX7LgyvTHa1oQkvbHbb7mTMwdmMTcsAScDvVELhdFDiCYNClAkGYNNQ",
       "category": "기타",
       "news": [
         {
-          "title": "익산서 둔기에 맞은 여성 2명 사상…유력 용의자 사망",
-          "url": "https://www.yna.co.kr/view/AKR20270101008900055",
-          "source": "연합뉴스"
+          "title": "반 고흐 ‘별이 빛나는 밤’에 페인트 테러… 전시 중단",
+          "url": "https://www.chosun.com/culture-life/culture_general/2027/01/02/HVAIXMOO5VGG3JLX5ILPC3B6LA/",
+          "source": "조선일보"
         },
         {
-          "title": "새해 앞두고 외국인 여성 2명 피습…유력 용의자, 숨진 채 발견",
-          "url": "https://www.kyeonggi.com/article/20270101580003",
-          "source": "경기일보"
+          "title": "고흐 ‘별이 빛나는 밤’에 페인트 투척… 전시 잠정 중단",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3463047",
+          "source": "천지일보"
         },
         {
-          "title": "전북 익산서 불법체류자가 둔기 휘둘러…여성 2명 사상",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919083",
-          "source": "SBS 뉴스"
+          "title": "\"애들이 죽고 있다\"…반 고흐 '별이 빛나는 밤' 페인트 테러 당해",
+          "url": "https://view.asiae.co.kr/article/2027010219104321070",
+          "source": "아시아경제"
         }
       ]
     },
     {
-      "keyword": "군수산업",
+      "keyword": "부산광역시",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "startedAt": "2027-01-02T09:40:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
+    },
+    {
+      "keyword": "채종협",
       "traffic": "100+",
       "trafficValue": 100,
-      "startedAt": "2027-01-02T01:20:00.000Z",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRY3YWRldg0QqLLV5Rb7c7VnBRYmU_dARXMtwGNxSPRuCrJKw7zd1AoomnlM8",
-      "category": "경제",
-      "news": [
-        {
-          "title": "한국 vs 일본, ‘20조’ 방산 시장서 격돌?…나토가 日에 조달 협상 제안한 이유 [밀리터리+]",
-          "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261228601020",
-          "source": "나우뉴스"
-        },
-        {
-          "title": "日 수출 18배 확대 목표, 유럽 수출 빗장 풀어…K 방산 '긴장'",
-          "url": "https://www.news1.kr/industry/general-industry/6398519",
-          "source": "뉴스1"
-        },
-        {
-          "title": "[일본 방산 대전환] 일본 정부, 600명 방산기구·금융 투입…미쓰비시중공업·오스탈 앞세워 한국 20조 원과 다른 길",
-          "url": "https://www.g-enews.com/article/Politics/2026/12/202612241752067392fbbec65dfb_1",
-          "source": "글로벌이코노믹"
-        }
-      ]
+      "startedAt": "2027-01-02T09:00:00.000Z",
+      "picture": "",
+      "category": "기타",
+      "news": []
     }
   ]
 }
